@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "us-news-digest"
+version = "0.1.0"
+description = "每日美国政商、科技与美股核心资讯中文摘要网站（无数据库、文件存储、静态发布）"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "Jinja2>=3.1",
+    "PyYAML>=6.0",
+    "beautifulsoup4>=4.12",
+    "openai>=1.40",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

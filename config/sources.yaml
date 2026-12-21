@@ -1,0 +1,43 @@
+default_headers:
+  User-Agent: "Feedfetcher-Google; (+http://www.google.com/feedfetcher.html)"
+  Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8"
+
+sources:
+  - id: axios
+    name: Axios
+    category: politics_business
+    url: "https://api.axios.com/feed/"
+    enabled: true
+    priority: 1
+
+  - id: techcrunch
+    name: TechCrunch
+    category: tech
+    url: "https://techcrunch.com/feed/"
+    enabled: true
+    priority: 1
+
+  - id: the_verge
+    name: The Verge
+    category: tech
+    url: "https://www.theverge.com/rss/index.xml"
+    enabled: true
+    priority: 1
+
+  - id: cnbc_markets
+    name: CNBC Markets
+    category: markets
+    url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    enabled: true
+    priority: 1
+    headers:
+      User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+  - id: cnbc_top
+    name: CNBC Top News
+    category: markets
+    url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+    enabled: true
+    priority: 2
+    headers:
+      User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"

@@ -1,0 +1,50 @@
+site:
+  title: "美国核心资讯日报"
+  subtitle: "Axios 政商 · TechCrunch / The Verge 科技与 AI · CNBC 美股快讯"
+  timezone: "Asia/Shanghai"
+  footer_note: "每日精选主流英文财经科技信源，中文导读摘要 + 原文直达。"
+
+categories:
+  - key: politics_business
+    name: "政商信息"
+    description: "华盛顿政策、监管动向与政商博弈（Axios）"
+    max_items: 6
+    candidate_limit: 25
+  - key: tech
+    name: "科技信息"
+    description: "前沿 AI、硅谷科技巨头与创投动态（TechCrunch / The Verge）"
+    max_items: 8
+    candidate_limit: 30
+  - key: markets
+    name: "美股信息"
+    description: "美股大盘、宏观数据、美联储与财报快讯（CNBC）"
+    max_items: 6
+    candidate_limit: 25
+
+pipeline:
+  # 考虑中美 12--13 小时的时差，默认保留近 36 小时内发布且未在前几日收录的新闻
+  window_hours: 36
+  title_similarity_threshold: 0.62
+  seen_retention_days: 7
+  noise_keywords:
+    - "sponsored"
+    - "best deals"
+    - "gift guide"
+    - "promo code"
+    - "coupon"
+    - "how to watch"
+    - "podcast:"
+    - "newsletter:"
+
+fetcher:
+  timeout_seconds: 15
+  max_retries: 2
+  max_workers: 5
+
+llm:
+  provider: "auto"
+  openai_model: "gpt-4o-mini"
+  anthropic_model: "claude-3-5-haiku-latest"
+  temperature: 0.2
+  timeout_seconds: 60
+  max_retries: 2

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% if digest %}{{ digest.date }} · {% endif %}{{ site.title or '美国核心资讯日报' }}</title>
+  <meta name="description" content="{{ site.subtitle or '每日美国政商、科技与美股核心资讯中文摘要' }}" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='17' font-family='sans-serif' font-weight='bold' fill='%23ffffff'%3E美%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="{{ base_path }}assets/style.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand">
+        <div class="brand-kicker">US BRIEFING · DAILY DIGEST</div>
+        <h1 class="brand-title">
+          <a href="{{ base_path }}index.html">{{ site.title or '美国核心资讯日报' }}</a>
+        </h1>
+        <p class="brand-subtitle">{{ site.subtitle }}</p>
+      </div>
+
+      <div class="masthead-controls">
+        {% if archive_dates %}
+        <label class="date-picker" aria-label="选择历史日期">
+          <span class="control-label">日期归档</span>
+          <select id="dateSelect" data-base-path="{{ base_path }}">
+            {% for d in archive_dates %}
+            <option value="{{ d.date }}" {% if d.date == current_date %}selected{% endif %}>
+              {{ d.label }}（{{ d.total }} 条）
+            </option>
+            {% endfor %}
+          </select>
+        </label>
+        {% endif %}
+
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="切换明暗主题">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-text">切换主题</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="meta-strip">
+      <div class="container meta-strip-inner">
+        <div class="meta-left">
+          <span class="meta-pill meta-date">{{ date_label }}</span>
+          {% if generated_label %}
+          <span class="meta-item">更新于 {{ generated_label }}（北京时间）</span>
+          {% endif %}
+          {% if digest %}
+          <span class="meta-item">今日精选 <strong>{{ digest.total_items }}</strong> 条</span>
+          {% endif %}
+        </div>
+        {% if digest and total_sources > 0 %}
+        <div class="meta-right">
+          <span class="status-dot {% if failed_sources %}status-warn{% else %}status-ok{% endif %}"></span>
+          <span class="meta-item">
+            信源在线 {{ ok_sources }}/{{ total_sources }}
+            {% if failed_sources %}
+            （异常：{% for fs in failed_sources %}{{ fs.source_name }}{% if not loop.last %}、{% endif %}{% endfor %}）
+            {% endif %}
+          </span>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    {% if digest %}
+    <section class="overview-grid" aria-label="频道概览">
+      {% for sec in sections %}
+      <button type="button" class="overview-card cat-{{ sec.key }}" data-jump-cat="{{ sec.key }}">
+        <div class="overview-top">
+          <span class="overview-name">{{ sec.name }}</span>
+          <span class="overview-count">{{ sec.entries|length }} 条</span>
+        </div>
+        <p class="overview-desc">{{ sec.description }}</p>
+      </button>
+      {% endfor %}
+    </section>
+
+    <section class="toolbar" aria-label="筛选与检索">
+      <div class="filter-tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-filter="all">全部频道</button>
+        {% for sec in sections %}
+        <button type="button" class="tab-btn" data-filter="{{ sec.key }}">{{ sec.name }}</button>
+        {% endfor %}
+        <button type="button" class="tab-btn tab-headline" data-filter="headline">仅看头条</button>
+      </div>
+
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索中文摘要、关键词、英文标题或来源…" autocomplete="off" />
+        <button id="clearSearch" type="button" class="clear-btn" hidden>清空</button>
+      </div>
+    </section>
+
+    <div id="emptyFilterState" class="empty-state" hidden>
+      <p>没有匹配当前筛选条件的新闻条目。</p>
+      <button id="resetFilters" type="button" class="reset-btn">重置筛选</button>
+    </div>
+
+    {% for sec in sections %}
+    <section class="category-section cat-{{ sec.key }}" id="sec-{{ sec.key }}" data-section-cat="{{ sec.key }}">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent" aria-hidden="true"></span>
+          <h2>{{ sec.name }}</h2>
+          <span class="section-badge">{{ sec.entries|length }} 条精选</span>
+        </div>
+        <p class="section-desc">{{ sec.description }}</p>
+      </div>
+
+      {% if sec.entries %}
+      <div class="cards-grid">
+        {% for item in sec.entries %}
+        <article
+          class="news-card {% if item.importance == 'headline' %}is-headline{% endif %}"
+          data-cat="{{ sec.key }}"
+          data-importance="{{ item.importance }}"
+          data-search="{{ (item.title_zh ~ ' ' ~ item.summary_zh ~ ' ' ~ item.title_en ~ ' ' ~ item.source_name ~ ' ' ~ (item.tags|join(' ')))|lower }}"
+        >
+          <div class="card-meta">
+            <div class="card-badges">
+              {% if item.importance == 'headline' %}
+              <span class="badge-headline">头条</span>
+              {% endif %}
+              <span class="badge-source">{{ item.source_name }}</span>
+            </div>
+            {% if item.published_cst %}
+            <time class="card-time" datetime="{{ item.published_at }}">{{ item.published_cst }}</time>
+            {% endif %}
+          </div>
+
+          <h3 class="card-title">
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title_zh }}</a>
+          </h3>
+
+          <p class="card-summary">{{ item.summary_zh }}</p>
+
+          <p class="card-original" title="原始英文标题">{{ item.title_en }}</p>
+
+          <div class="card-footer">
+            <div class="card-tags">
+              {% for tag in item.tags %}
+              <span class="tag-chip">{{ tag }}</span>
+              {% endfor %}
+            </div>
+            <a class="read-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
+              查看原文 <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="empty-section">当日该频道暂无新增主要资讯。</div>
+      {% endif %}
+    </section>
+    {% endfor %}
+    {% else %}
+    <section class="empty-state">
+      <h2>尚未生成新闻摘要</h2>
+      <p>请先运行 <code>python run.py publish</code> 拉取最新 RSS 并生成当日简报。</p>
+    </section>
+    {% endif %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>{{ site.footer_note or '每日精选主流英文财经科技信源，中文导读摘要 + 原文直达。' }}</p>
+      <p class="footer-sub">
+        所有内容仅展示导读摘要，点击「查看原文」直达源站阅读完整报道。
+        {% if digest and digest.llm_provider %}
+        · 摘要引擎：{{ digest.llm_provider }} ({{ digest.llm_model }})
+        {% endif %}
+      </p>
+    </div>
+  </footer>
+
+  <script src="{{ base_path }}assets/app.js"></script>
+</body>
+</html>
