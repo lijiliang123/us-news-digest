@@ -92,6 +92,7 @@ class DigestItem:
     source_id: str
     source_name: str
     published_at: str
+    summary_en: str = ""
     published_cst: str = ""
     importance: str = "featured"
     tags: list[str] = field(default_factory=list)
@@ -111,6 +112,7 @@ class DigestItem:
             title_zh=str(data.get("title_zh", "")),
             summary_zh=str(data.get("summary_zh", "")),
             title_en=str(data.get("title_en", "")),
+            summary_en=str(data.get("summary_en", "")),
             url=str(data.get("url", "")),
             source_id=str(data.get("source_id", "")),
             source_name=str(data.get("source_name", "")),

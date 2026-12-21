@@ -154,6 +154,52 @@ a {
   color: var(--text);
 }
 
+/* Language toggle & bilingual visibility */
+html[data-lang="zh"] .i18n-en {
+  display: none !important;
+}
+
+html[data-lang="en"] .i18n-zh {
+  display: none !important;
+}
+
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.lang-btn:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-muted);
+}
+
+.lang-opt {
+  padding: 1px 4px;
+  border-radius: 4px;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.lang-sep {
+  opacity: 0.45;
+  font-weight: 400;
+}
+
+html[data-lang="zh"] .lang-opt[data-opt="zh"],
+html[data-lang="en"] .lang-opt[data-opt="en"] {
+  color: var(--accent-politics);
+  background: var(--accent-politics-soft);
+}
+
 .theme-btn {
   display: inline-flex;
   align-items: center;
@@ -610,6 +656,18 @@ a {
 
 .footer-inner p {
   margin: 0;
+}
+
+.footer-credit {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px !important;
+}
+
+.footer-note {
+  font-size: 13px;
+  color: var(--text-secondary);
 }
 
 .footer-sub {

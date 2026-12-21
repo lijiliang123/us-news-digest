@@ -177,6 +177,7 @@ def test_summarizer_mock_llm_binds_original_urls_and_validates():
               "idx": 0,
               "title_zh": "AI 芯片初创公司完成 5 亿美元融资",
               "summary_zh": "一家专注推理加速的 AI 芯片初创企业宣布完成 5 亿美元新一轮融资，将用于扩大下一代算力芯片量产与软件生态建设。",
+              "summary_en": "An AI inference chip startup raised $500 million to scale next-generation silicon manufacturing and software tooling.",
               "importance": "headline",
               "tags": ["AI 芯片", "融资", "算力", "多余标签应被截断"]
             },
@@ -205,9 +206,12 @@ def test_summarizer_mock_llm_binds_original_urls_and_validates():
     )
     assert len(curated["tech"]) == 2
     assert curated["tech"][0].url == "https://techcrunch.com/2026/12/21/ai-chip"
+    assert "raised $500 million" in curated["tech"][0].summary_en
     assert curated["tech"][0].tags == ["AI 芯片", "融资", "算力"]
     assert curated["tech"][0].importance == "headline"
     assert curated["tech"][1].url == "https://www.theverge.com/2026/12/21/apple-privacy"
+    # idx=1 未返回 summary_en 时应自动回退原始英文导语
+    assert "New permission prompts added." in curated["tech"][1].summary_en
     assert provider and model
 
 
@@ -294,6 +298,7 @@ def test_storage_and_static_site_builder(tmp_path: Path):
                     title_zh="华盛顿发布最新人工智能监管指引",
                     summary_zh="美国监管机构公布 AI 合规评估框架，要求大型模型企业披露安全测试结果，对云服务与金融科技企业影响显著。",
                     title_en="Washington releases AI oversight guidance",
+                    summary_en="US regulators unveiled an AI compliance framework requiring major model labs to disclose safety evaluations.",
                     url="https://www.axios.com/2026/12/21/ai-guidance",
                     source_id="axios", source_name="Axios", published_at="2026-12-21T00:20:00Z",
                     importance="headline", tags=["AI 监管", "政商"],
@@ -325,6 +330,9 @@ def test_storage_and_static_site_builder(tmp_path: Path):
 
     home_html = (site_dir / "index.html").read_text(encoding="utf-8")
     assert "华盛顿发布最新人工智能监管指引" in home_html
+    assert "US regulators unveiled an AI compliance framework" in home_html
+    assert 'id="langToggle"' in home_html
+    assert "此网页由Thomas_ljl创建，This web is created by Thomas_ljl." in home_html
     assert 'href="https://www.axios.com/2026/12/21/ai-guidance"' in home_html
     assert 'target="_blank"' in home_html
     assert "CNBC Markets" in home_html  # 异常源提示已渲染

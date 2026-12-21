@@ -14,12 +14,36 @@ from .models import CategoryConfig, DailyDigest
 from .storage import list_daily_digests
 
 _WEEKDAYS_ZH = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
+_WEEKDAYS_EN = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+_CATEGORY_EN = {
+    "politics_business": (
+        "Politics & Business",
+        "Washington policy, regulation & political business (Axios)",
+    ),
+    "tech": (
+        "Tech & AI",
+        "Frontier AI, Silicon Valley & venture capital (TechCrunch / The Verge)",
+    ),
+    "markets": (
+        "US Markets",
+        "Wall Street, macro data, Fed & earnings (CNBC)",
+    ),
+}
 
 
 def _format_date_label(date_str: str) -> str:
     try:
         d = datetime.strptime(date_str, "%Y-%m-%d").date()
         return f"{date_str} · {_WEEKDAYS_ZH[d.weekday()]}"
+    except ValueError:
+        return date_str
+
+
+def _format_date_label_en(date_str: str) -> str:
+    try:
+        d = datetime.strptime(date_str, "%Y-%m-%d").date()
+        return f"{date_str} · {_WEEKDAYS_EN[d.weekday()]}"
     except ValueError:
         return date_str
 
@@ -90,27 +114,19 @@ def build_site(
     def _render_digest(digest: DailyDigest | None, is_home: bool) -> str:
         base_path = "./" if is_home else "../"
         sections = []
-        if digest is not None:
-            for cat in categories:
-                entries = digest.categories.get(cat.key) or []
-                sections.append(
-                    {
-                        "key": cat.key,
-                        "name": cat.name,
-                        "description": cat.description,
-                        "entries": entries,
-                    }
-                )
-        else:
-            for cat in categories:
-                sections.append(
-                    {
-                        "key": cat.key,
-                        "name": cat.name,
-                        "description": cat.description,
-                        "entries": [],
-                    }
-                )
+        for cat in categories:
+            entries = (digest.categories.get(cat.key) or []) if digest is not None else []
+            en_name, en_desc = _CATEGORY_EN.get(cat.key, (cat.name, cat.description))
+            sections.append(
+                {
+                    "key": cat.key,
+                    "name": cat.name,
+                    "name_en": en_name,
+                    "description": cat.description,
+                    "description_en": en_desc,
+                    "entries": entries,
+                }
+            )
 
         ok_sources = (
             sum(1 for s in digest.source_status if s.ok) if digest is not None else 0
@@ -126,6 +142,7 @@ def build_site(
             is_home=is_home,
             digest=digest,
             date_label=_format_date_label(digest.date) if digest else "暂无归档",
+            date_label_en=_format_date_label_en(digest.date) if digest else "No Archive",
             generated_label=_format_generated_at(digest.generated_at) if digest else "",
             sections=sections,
             archive_dates=archive_dates,

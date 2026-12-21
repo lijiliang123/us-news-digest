@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-lang="zh">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,28 +14,44 @@
       <div class="brand">
         <div class="brand-kicker">US BRIEFING · DAILY DIGEST</div>
         <h1 class="brand-title">
-          <a href="{{ base_path }}index.html">{{ site.title or '美国核心资讯日报' }}</a>
+          <a href="{{ base_path }}index.html">
+            <span class="i18n-zh">{{ site.title or '美国核心资讯日报' }}</span>
+            <span class="i18n-en">US Core News Daily Digest</span>
+          </a>
         </h1>
-        <p class="brand-subtitle">{{ site.subtitle }}</p>
+        <p class="brand-subtitle">
+          <span class="i18n-zh">{{ site.subtitle }}</span>
+          <span class="i18n-en">Axios Politics &amp; Business · TechCrunch / The Verge Tech &amp; AI · CNBC US Markets</span>
+        </p>
       </div>
 
       <div class="masthead-controls">
         {% if archive_dates %}
         <label class="date-picker" aria-label="选择历史日期">
-          <span class="control-label">日期归档</span>
+          <span class="control-label">
+            <span class="i18n-zh">日期归档</span>
+            <span class="i18n-en">Archive</span>
+          </span>
           <select id="dateSelect" data-base-path="{{ base_path }}">
             {% for d in archive_dates %}
             <option value="{{ d.date }}" {% if d.date == current_date %}selected{% endif %}>
-              {{ d.label }}（{{ d.total }} 条）
+              {{ d.label }}（{{ d.total }}）
             </option>
             {% endfor %}
           </select>
         </label>
         {% endif %}
 
+        <button id="langToggle" class="lang-btn" type="button" aria-label="切换中英文">
+          <span class="lang-opt" data-opt="zh">中文</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-opt" data-opt="en">EN</span>
+        </button>
+
         <button id="themeToggle" class="theme-btn" type="button" aria-label="切换明暗主题">
           <span class="theme-icon" aria-hidden="true">◐</span>
-          <span class="theme-text">切换主题</span>
+          <span class="theme-text i18n-zh">切换主题</span>
+          <span class="theme-text i18n-en">Theme</span>
         </button>
       </div>
     </div>
@@ -43,22 +59,39 @@
     <div class="meta-strip">
       <div class="container meta-strip-inner">
         <div class="meta-left">
-          <span class="meta-pill meta-date">{{ date_label }}</span>
+          <span class="meta-pill meta-date">
+            <span class="i18n-zh">{{ date_label }}</span>
+            <span class="i18n-en">{{ date_label_en }}</span>
+          </span>
           {% if generated_label %}
-          <span class="meta-item">更新于 {{ generated_label }}（北京时间）</span>
+          <span class="meta-item">
+            <span class="i18n-zh">更新于 {{ generated_label }}（北京时间）</span>
+            <span class="i18n-en">Updated {{ generated_label }} (UTC+8)</span>
+          </span>
           {% endif %}
           {% if digest %}
-          <span class="meta-item">今日精选 <strong>{{ digest.total_items }}</strong> 条</span>
+          <span class="meta-item">
+            <span class="i18n-zh">今日精选 <strong>{{ digest.total_items }}</strong> 条</span>
+            <span class="i18n-en"><strong>{{ digest.total_items }}</strong> Curated Stories</span>
+          </span>
           {% endif %}
         </div>
         {% if digest and total_sources > 0 %}
         <div class="meta-right">
           <span class="status-dot {% if failed_sources %}status-warn{% else %}status-ok{% endif %}"></span>
           <span class="meta-item">
-            信源在线 {{ ok_sources }}/{{ total_sources }}
-            {% if failed_sources %}
-            （异常：{% for fs in failed_sources %}{{ fs.source_name }}{% if not loop.last %}、{% endif %}{% endfor %}）
-            {% endif %}
+            <span class="i18n-zh">
+              信源在线 {{ ok_sources }}/{{ total_sources }}
+              {% if failed_sources %}
+              （异常：{% for fs in failed_sources %}{{ fs.source_name }}{% if not loop.last %}、{% endif %}{% endfor %}）
+              {% endif %}
+            </span>
+            <span class="i18n-en">
+              Feeds Online {{ ok_sources }}/{{ total_sources }}
+              {% if failed_sources %}
+              (Issue: {% for fs in failed_sources %}{{ fs.source_name }}{% if not loop.last %}, {% endif %}{% endfor %})
+              {% endif %}
+            </span>
           </span>
         </div>
         {% endif %}
@@ -72,32 +105,66 @@
       {% for sec in sections %}
       <button type="button" class="overview-card cat-{{ sec.key }}" data-jump-cat="{{ sec.key }}">
         <div class="overview-top">
-          <span class="overview-name">{{ sec.name }}</span>
-          <span class="overview-count">{{ sec.entries|length }} 条</span>
+          <span class="overview-name">
+            <span class="i18n-zh">{{ sec.name }}</span>
+            <span class="i18n-en">{{ sec.name_en }}</span>
+          </span>
+          <span class="overview-count">
+            <span class="i18n-zh">{{ sec.entries|length }} 条</span>
+            <span class="i18n-en">{{ sec.entries|length }} items</span>
+          </span>
         </div>
-        <p class="overview-desc">{{ sec.description }}</p>
+        <p class="overview-desc">
+          <span class="i18n-zh">{{ sec.description }}</span>
+          <span class="i18n-en">{{ sec.description_en }}</span>
+        </p>
       </button>
       {% endfor %}
     </section>
 
     <section class="toolbar" aria-label="筛选与检索">
       <div class="filter-tabs" role="tablist">
-        <button type="button" class="tab-btn active" data-filter="all">全部频道</button>
+        <button type="button" class="tab-btn active" data-filter="all">
+          <span class="i18n-zh">全部频道</span>
+          <span class="i18n-en">All</span>
+        </button>
         {% for sec in sections %}
-        <button type="button" class="tab-btn" data-filter="{{ sec.key }}">{{ sec.name }}</button>
+        <button type="button" class="tab-btn" data-filter="{{ sec.key }}">
+          <span class="i18n-zh">{{ sec.name }}</span>
+          <span class="i18n-en">{{ sec.name_en }}</span>
+        </button>
         {% endfor %}
-        <button type="button" class="tab-btn tab-headline" data-filter="headline">仅看头条</button>
+        <button type="button" class="tab-btn tab-headline" data-filter="headline">
+          <span class="i18n-zh">仅看头条</span>
+          <span class="i18n-en">Headlines</span>
+        </button>
       </div>
 
       <div class="search-box">
-        <input id="searchInput" type="search" placeholder="搜索中文摘要、关键词、英文标题或来源…" autocomplete="off" />
-        <button id="clearSearch" type="button" class="clear-btn" hidden>清空</button>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="搜索中文摘要、关键词、英文标题或来源…"
+          data-placeholder-zh="搜索中文摘要、关键词、英文标题或来源…"
+          data-placeholder-en="Search summaries, headlines, keywords or sources…"
+          autocomplete="off"
+        />
+        <button id="clearSearch" type="button" class="clear-btn" hidden>
+          <span class="i18n-zh">清空</span>
+          <span class="i18n-en">Clear</span>
+        </button>
       </div>
     </section>
 
     <div id="emptyFilterState" class="empty-state" hidden>
-      <p>没有匹配当前筛选条件的新闻条目。</p>
-      <button id="resetFilters" type="button" class="reset-btn">重置筛选</button>
+      <p>
+        <span class="i18n-zh">没有匹配当前筛选条件的新闻条目。</span>
+        <span class="i18n-en">No stories match the current filter.</span>
+      </p>
+      <button id="resetFilters" type="button" class="reset-btn">
+        <span class="i18n-zh">重置筛选</span>
+        <span class="i18n-en">Reset Filters</span>
+      </button>
     </div>
 
     {% for sec in sections %}
@@ -105,10 +172,19 @@
       <div class="section-header">
         <div class="section-title-group">
           <span class="section-accent" aria-hidden="true"></span>
-          <h2>{{ sec.name }}</h2>
-          <span class="section-badge">{{ sec.entries|length }} 条精选</span>
+          <h2>
+            <span class="i18n-zh">{{ sec.name }}</span>
+            <span class="i18n-en">{{ sec.name_en }}</span>
+          </h2>
+          <span class="section-badge">
+            <span class="i18n-zh">{{ sec.entries|length }} 条精选</span>
+            <span class="i18n-en">{{ sec.entries|length }} curated</span>
+          </span>
         </div>
-        <p class="section-desc">{{ sec.description }}</p>
+        <p class="section-desc">
+          <span class="i18n-zh">{{ sec.description }}</span>
+          <span class="i18n-en">{{ sec.description_en }}</span>
+        </p>
       </div>
 
       {% if sec.entries %}
@@ -118,12 +194,15 @@
           class="news-card {% if item.importance == 'headline' %}is-headline{% endif %}"
           data-cat="{{ sec.key }}"
           data-importance="{{ item.importance }}"
-          data-search="{{ (item.title_zh ~ ' ' ~ item.summary_zh ~ ' ' ~ item.title_en ~ ' ' ~ item.source_name ~ ' ' ~ (item.tags|join(' ')))|lower }}"
+          data-search="{{ (item.title_zh ~ ' ' ~ item.summary_zh ~ ' ' ~ item.title_en ~ ' ' ~ (item.summary_en or '') ~ ' ' ~ item.source_name ~ ' ' ~ (item.tags|join(' ')))|lower }}"
         >
           <div class="card-meta">
             <div class="card-badges">
               {% if item.importance == 'headline' %}
-              <span class="badge-headline">头条</span>
+              <span class="badge-headline">
+                <span class="i18n-zh">头条</span>
+                <span class="i18n-en">Headline</span>
+              </span>
               {% endif %}
               <span class="badge-source">{{ item.source_name }}</span>
             </div>
@@ -133,12 +212,21 @@
           </div>
 
           <h3 class="card-title">
-            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title_zh }}</a>
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
+              <span class="i18n-zh">{{ item.title_zh }}</span>
+              <span class="i18n-en">{{ item.title_en }}</span>
+            </a>
           </h3>
 
-          <p class="card-summary">{{ item.summary_zh }}</p>
+          <p class="card-summary">
+            <span class="i18n-zh">{{ item.summary_zh }}</span>
+            <span class="i18n-en">{{ item.summary_en or item.title_en }}</span>
+          </p>
 
-          <p class="card-original" title="原始英文标题">{{ item.title_en }}</p>
+          <p class="card-original">
+            <span class="i18n-zh" title="原始英文标题">{{ item.title_en }}</span>
+            <span class="i18n-en" title="Chinese Headline">{{ item.title_zh }}</span>
+          </p>
 
           <div class="card-footer">
             <div class="card-tags">
@@ -147,32 +235,48 @@
               {% endfor %}
             </div>
             <a class="read-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
-              查看原文 <span aria-hidden="true">↗</span>
+              <span class="i18n-zh">查看原文</span>
+              <span class="i18n-en">Read Original</span>
+              <span aria-hidden="true">↗</span>
             </a>
           </div>
         </article>
         {% endfor %}
       </div>
       {% else %}
-      <div class="empty-section">当日该频道暂无新增主要资讯。</div>
+      <div class="empty-section">
+        <span class="i18n-zh">当日该频道暂无新增主要资讯。</span>
+        <span class="i18n-en">No major stories in this category for this date.</span>
+      </div>
       {% endif %}
     </section>
     {% endfor %}
     {% else %}
     <section class="empty-state">
-      <h2>尚未生成新闻摘要</h2>
-      <p>请先运行 <code>python run.py publish</code> 拉取最新 RSS 并生成当日简报。</p>
+      <h2>
+        <span class="i18n-zh">尚未生成新闻摘要</span>
+        <span class="i18n-en">No Digest Available Yet</span>
+      </h2>
+      <p>
+        <span class="i18n-zh">请先运行 <code>python run.py publish</code> 拉取最新 RSS 并生成当日简报。</span>
+        <span class="i18n-en">Run <code>python run.py publish</code> to fetch RSS feeds and build today's digest.</span>
+      </p>
     </section>
     {% endif %}
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>{{ site.footer_note or '每日精选主流英文财经科技信源，中文导读摘要 + 原文直达。' }}</p>
+      <p class="footer-credit">此网页由Thomas_ljl创建，This web is created by Thomas_ljl.</p>
+      <p class="footer-note">
+        <span class="i18n-zh">{{ site.footer_note or '每日精选主流英文财经科技信源，中文导读摘要 + 原文直达。' }}</span>
+        <span class="i18n-en">Daily curated digest of major US politics, tech, AI, and market news with direct links to original reporting.</span>
+      </p>
       <p class="footer-sub">
-        所有内容仅展示导读摘要，点击「查看原文」直达源站阅读完整报道。
+        <span class="i18n-zh">所有内容仅展示导读摘要，点击「查看原文」直达源站阅读完整报道。</span>
+        <span class="i18n-en">Summaries are for quick briefing only. Click "Read Original" to view full articles on the publisher's site.</span>
         {% if digest and digest.llm_provider %}
-        · 摘要引擎：{{ digest.llm_provider }} ({{ digest.llm_model }})
+        · {{ digest.llm_provider }} ({{ digest.llm_model }})
         {% endif %}
       </p>
     </div>

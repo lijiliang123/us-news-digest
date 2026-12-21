@@ -2,6 +2,41 @@
   "use strict";
 
   const root = document.documentElement;
+  const searchInput = document.getElementById("searchInput");
+
+  function applyLang(lang) {
+    const normalized = lang === "en" ? "en" : "zh";
+    root.setAttribute("data-lang", normalized);
+    root.setAttribute("lang", normalized === "en" ? "en" : "zh-CN");
+    if (searchInput) {
+      const ph = searchInput.getAttribute(
+        normalized === "en" ? "data-placeholder-en" : "data-placeholder-zh"
+      );
+      if (ph) searchInput.setAttribute("placeholder", ph);
+    }
+  }
+
+  const urlParams = new URLSearchParams(window.location.search);
+  const queryLang = urlParams.get("lang");
+  const savedLang = localStorage.getItem("us-news-lang");
+  if (queryLang === "en" || queryLang === "zh") {
+    applyLang(queryLang);
+  } else if (savedLang === "en" || savedLang === "zh") {
+    applyLang(savedLang);
+  } else {
+    applyLang("zh");
+  }
+
+  const langToggle = document.getElementById("langToggle");
+  if (langToggle) {
+    langToggle.addEventListener("click", () => {
+      const current = root.getAttribute("data-lang") === "en" ? "en" : "zh";
+      const next = current === "en" ? "zh" : "en";
+      applyLang(next);
+      localStorage.setItem("us-news-lang", next);
+    });
+  }
+
   const savedTheme = localStorage.getItem("us-news-theme");
   if (savedTheme === "dark" || savedTheme === "light") {
     root.setAttribute("data-theme", savedTheme);
@@ -37,7 +72,6 @@
   const tabBtns = Array.from(document.querySelectorAll(".tab-btn"));
   const sections = Array.from(document.querySelectorAll(".category-section"));
   const cards = Array.from(document.querySelectorAll(".news-card"));
-  const searchInput = document.getElementById("searchInput");
   const clearBtn = document.getElementById("clearSearch");
   const emptyState = document.getElementById("emptyFilterState");
   const resetBtn = document.getElementById("resetFilters");

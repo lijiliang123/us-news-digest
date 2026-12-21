@@ -22,7 +22,7 @@ SYSTEM_PROMPT = """你是一位资深财经与科技新闻主编，面向中文�
 2. 严禁编造原文未提及的数据、人物表态或结论；摘要必须严格依据给定的英文标题与导语。
 3. 精选标准：优先宏观政策、监管变化、头部科技/AI 重大发布与融资、美股大盘异动、美联储与重磅财报；剔除琐碎花边、消费导购、重复报道。
 4. 中文排版规范：中文与英文、中文与数字之间保留半角空格（如「OpenAI 发布新模型」），中文使用全角标点，破折号使用「--」。
-5. 每条中文标题不超过 30 字，直出核心事实；中文摘要控制在 80--140 字，说清核心事件与关键影响。
+5. 每条中文标题不超过 30 字，直出核心事实；中文摘要控制在 80--140 字，说清核心事件与关键影响；同时给出 2--3 句精炼英文摘要（summary_en，35--65 词，与中文摘要核心事实一致、忠实原文导语）。
 6. 仅最重磅的 1--2 条标为 "headline"，其余标为 "featured"；每条附 1--3 个简短中文标签。"""
 
 
@@ -52,6 +52,7 @@ def build_category_user_prompt(
         '      "idx": 0,\n'
         '      "title_zh": "中文精炼标题",\n'
         '      "summary_zh": "80--140 字中文核心摘要",\n'
+        '      "summary_en": "2-3 concise English sentences summarizing the core event and impact.",\n'
         '      "importance": "headline",\n'
         '      "tags": ["标签1", "标签2"]\n'
         '    }\n'
@@ -113,6 +114,12 @@ def _build_digest_items_from_llm(
         tags = [str(t).strip() for t in raw_tags if str(t).strip()][:3]
 
         raw = candidates[idx]
+        summary_en = str(entry.get("summary_en", "")).strip()
+        if not summary_en:
+            fallback_en = raw.summary_raw or raw.title
+            summary_en = (
+                fallback_en[:319].rstrip() + "…" if len(fallback_en) > 320 else fallback_en
+            )
         used_idx.add(idx)
         results.append(
             DigestItem(
@@ -121,6 +128,7 @@ def _build_digest_items_from_llm(
                 title_zh=title_zh,
                 summary_zh=summary_zh,
                 title_en=raw.title,
+                summary_en=summary_en,
                 url=raw.url,
                 source_id=raw.source_id,
                 source_name=raw.source_name,
@@ -313,6 +321,7 @@ def summarize_by_rules(
                 title_zh=raw.title,
                 summary_zh=f"【规则直出，未启用中文摘要】{summary}",
                 title_en=raw.title,
+                summary_en=summary,
                 url=raw.url,
                 source_id=raw.source_id,
                 source_name=raw.source_name,
