@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T03:49:40+08:00",
+  "llm_provider": "anthropic",
+  "llm_model": "claude-3-5-haiku-latest",
+  "source_status": [
+    {
+      "source_id": "axios",
+      "source_name": "Axios",
+      "category": "politics_business",
+      "ok": true,
+      "fetched_count": 100,
+      "error": ""
+    },
+    {
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 20,
+      "error": ""
+    },
+    {
+      "source_id": "the_verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 10,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_markets",
+      "source_name": "CNBC Markets",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_top",
+      "source_name": "CNBC Top News",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    }
+  ],
+  "categories": {
+    "politics_business": [
+      {
+        "id": "c23904b1d241",
+        "category": "politics_business",
+        "title_zh": "众议院 331-0 通过法案，收紧中国获取 AI 芯片",
+        "summary_zh": "众议院周一以 331 票对 0 票通过立法，收紧中国获取先进 AI 芯片的渠道；参议院已于周日凌晨一致通过，法案现送交特朗普总统签署。此举源于两党对英伟达芯片在出口限制下仍流入中国的持续审查，显示国会在 AI 芯片出口政策上正施加更大主导权，也凸显特朗普与部分共和党人的分歧。",
+        "title_en": "House sends China chip sales crackdown to Trump's desk",
+        "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-21T21:34:59Z",
+        "summary_en": "The House voted 331-0 to pass legislation cracking down on China's access to advanced AI chips, after the Senate unanimously approved it early Sunday. The bill now heads to President Trump's desk, reflecting bipartisan scrutiny of Nvidia and Congress's push for greater control over AI chip export policy.",
+        "published_cst": "12-22 05:34",
+        "importance": "headline",
+        "tags": [
+          "芯片出口",
+          "国会立法",
+          "对华政策"
+        ]
+      },
+      {
+        "id": "bc45977bc485",
+        "category": "politics_business",
+        "title_zh": "独家：Anthropic 的 AI 放缓承诺被指形同虚设",
+        "summary_zh": "十余名知情人士向 Axios 表示，Anthropic 高调承诺通过推迟模型训练来「放慢前沿」，实则基本流于形式，公司仍在推进可用于加速下一代模型的高级研究。作为业内最强调安全的开发商之一，若其保障措施未真正减缓模型开发，相关研究风险可能远比公开所知更危险。公司周一称已完成一项为期两周的测试，限制使用一款新的内部模型。",
+        "title_en": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+        "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-22T10:10:05Z",
+        "summary_en": "A dozen people close to Anthropic told Axios the company's headline pledge to 'pace the frontier' by delaying model training is largely hollow, as it continues advanced research that will supercharge next-generation models. If its safeguards don't meaningfully slow development, the risks may exceed what's publicly known.",
+        "published_cst": "12-22 18:10",
+        "importance": "headline",
+        "tags": [
+          "AI 安全",
+          "Anthropic",
+          "独家"
+        ]
+      },
+      {
+        "id": "ee67c083614d",
+        "category": "politics_business",
+        "title_zh": "白宫 AI 工作组主张用现有法律应对 AI 风险",
+        "summary_zh": "白宫「超级智能力量」工作组发布备忘录，要求联邦机构协同执行现行法律，并评估是否需要新规，但未对开发 AI 的企业施加新的安全要求。文件列举了数十项现有执法权限。此举出台之际，AI 正被用于诈骗、侵害儿童和攻击关键基础设施，而华盛顿面临通过新立法的压力，如何追究自主机器致害的责任仍是难题。",
+        "title_en": "Trump bets old laws can contain new AI threats",
+        "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-22T17:12:23Z",
+        "summary_en": "The White House's Super Intelligence Force urged federal agencies to jointly enforce existing laws against AI harms and consider whether new rules are needed, without imposing new safety requirements on AI developers. The memo catalogs dozens of existing enforcement powers as pressure grows on Washington to legislate.",
+        "published_cst": "12-23 01:12",
+        "importance": "featured",
+        "tags": [
+          "AI 监管",
+          "白宫",
+          "执法"
+        ]
+      },
+      {
+        "id": "005e8efef571",
+        "category": "politics_business",
+        "title_zh": "独家：共和党动员阻击全国普选票州际协议",
+        "summary_zh": "一项旨在绕开选举人团的全国普选票州际协议正接近成功，促使保守派明年发起新的阻击行动。中期选举「蓝色浪潮」后，民主党明年将控制足够多的州；若亚利桑那、宾夕法尼亚、密歇根、内华达与威斯康星采纳该协议，累计选举人票将达 283 张，届时总统可能由全国普选票决定。",
+        "title_en": "Scoop: GOP mobilizes to save Electoral College",
+        "url": "https://www.axios.com/2026/12/22/national-popular-vote-compact-electoral-college",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-22T10:20:07Z",
+        "summary_en": "A conservative push is mobilizing to stop the National Popular Vote Interstate Compact, which could be within reach next year. If Arizona, Pennsylvania, Michigan, Nevada and Wisconsin join, the compact would reach 283 electoral votes and future presidents would be elected by national popular vote.",
+        "published_cst": "12-22 18:20",
+        "importance": "featured",
+        "tags": [
+          "选举制度",
+          "选举人团",
+          "独家"
+        ]
+      },
+      {
+        "id": "c732c4f363c5",
+        "category": "politics_business",
+        "title_zh": "特朗普将会晤以色列新总理艾森科特，摸底执政稳定性",
+        "summary_zh": "美国官员称，特朗普将在海湖庄园首次会晤以色列总理艾森科特，借此评估其在加沙、黎巴嫩、叙利亚与沙特等地区议题上的立场，以及新政府是否稳固。艾森科特上任不到两周，已面临内塔尼亚胡动员支持者发起的街头抗议。特朗普对 Axios 表示，对此次会面感觉良好。",
+        "title_en": "Trump to size up Eisenkot and his staying power at their first meeting",
+        "url": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-22T17:55:52Z",
+        "summary_en": "Trump meets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago for the first time, seeking to gauge his positions on Gaza, Lebanon, Syria and Saudi Arabia and the stability of his less-than-two-week-old government. Eisenkot already faces street protests mobilized by Benjamin Netanyahu.",
+        "published_cst": "12-23 01:55",
+        "importance": "featured",
+        "tags": [
+          "中东外交",
+          "以色列",
+          "特朗普"
+        ]
+      },
+      {
+        "id": "7bbde1e10bdf",
+        "category": "politics_business",
+        "title_zh": "特朗普称已签约收购红十字会总部，红十字会措手不及",
+        "summary_zh": "特朗普周二称，其总统图书馆与博物馆已签约收购美国红十字会位于华盛顿的总部，主要目的是扩建白宫设施，包括为西翼增加空间。而不到一天前，红十字会才表示将与政府就出售报道进行磋商。此举引发对该交易的法律质疑，以及白宫可能借私人交易扩张的担忧。",
+        "title_en": "Red Cross blindsided by Trump's plan to buy its headquarters",
+        "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-22T18:02:06Z",
+        "summary_en": "Trump said his presidential library and museum signed a contract to buy the American Red Cross's Washington headquarters, mainly to expand White House facilities including the West Wing -- a day after the organization said it would discuss the reported sale. The move raises legal questions.",
+        "published_cst": "12-23 02:02",
+        "importance": "featured",
+        "tags": [
+          "白宫扩建",
+          "红十字会",
+          "法律争议"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "185177abc14d",
+        "category": "tech",
+        "title_zh": "Anthropic 发布新版 Sonnet 与 Opus 模型，强化 3D 能力",
+        "summary_zh": "Anthropic 发布新一代 Sonnet 与 Opus 模型，两款模型在 3D 相关技能上均有增强，官方称定价保持不变。这是该公司在前沿模型竞争中的又一次产品迭代，主打三维能力提升而不提高价格。",
+        "title_en": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-21T19:30:00Z",
+        "summary_en": "Anthropic released new versions of its Sonnet and Opus models, touting enhanced 3D capabilities, with pricing unchanged for both. The refresh is the lab's latest model update as competition among frontier AI developers intensifies.",
+        "published_cst": "12-22 03:30",
+        "importance": "headline",
+        "tags": [
+          "Anthropic",
+          "大模型发布",
+          "AI"
+        ]
+      },
+      {
+        "id": "2167129a8f63",
+        "category": "tech",
+        "title_zh": "Google 承认 AI 搜索使点击访问网站的流量大幅下降",
+        "summary_zh": "Google 在一篇已被删除的 Google Cloud 博客中承认，其 AI 搜索功能正让「远更少的人」点击进入被引用信息的来源网站。该文由两位 Google 代表于 12 月 15 日发布，经 Search Engine Roundtable 发现并报道，凸显 AI 摘要对出版商流量的冲击。",
+        "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-22T13:27:18Z",
+        "summary_en": "In a now-deleted Google Cloud blog post dated December 15, Google representatives acknowledged that 'far fewer people' are clicking through to the sources behind its AI search features. The admission underscores mounting pressure on publishers as AI summaries absorb web traffic.",
+        "published_cst": "12-22 21:27",
+        "importance": "headline",
+        "tags": [
+          "Google",
+          "AI 搜索",
+          "内容生态"
+        ]
+      },
+      {
+        "id": "9767a819e45b",
+        "category": "tech",
+        "title_zh": "FTC 起诉 Roblox，指控其就儿童安全误导家长",
+        "summary_zh": "美国联邦贸易委员会（FTC）在犹他州联邦法院对 Roblox 提起诉讼，指控该平台误导家长，让家长误以为能够阻止孩子与成年人及性侵者接触。诉讼直指平台儿童安全防护机制的实际效果。",
+        "title_en": "FTC sues Roblox for allegedly deceiving parents about child safety",
+        "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-22T16:36:21Z",
+        "summary_en": "The FTC sued Roblox in Utah federal court on Monday, alleging the platform deceived parents about their ability to prevent children from connecting with adults and sexual predators. The case targets the company's child-safety claims and protections.",
+        "published_cst": "12-23 00:36",
+        "importance": "featured",
+        "tags": [
+          "Roblox",
+          "FTC",
+          "监管诉讼"
+        ]
+      },
+      {
+        "id": "4c4137f7e110",
+        "category": "tech",
+        "title_zh": "微软 CEO 批评 AI 实验室制造网络安全危机再从中获利",
+        "summary_zh": "微软 CEO Satya Nadella 在个人博客发文，批评 AI 实验室不仅制造了网络安全危机，还从自己造成的危机中获利。该表态出现在外界对 AI 模型被用于网络攻击与防御的争论升温之际。",
+        "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-21T21:55:48Z",
+        "summary_en": "In an essay on his personal blog Sunday, Microsoft CEO Satya Nadella admonished AI labs not only for creating a cybersecurity crisis but for cashing in on crises of their own making. His comments land amid heated debate over AI's role in cyber offense and defense.",
+        "published_cst": "12-22 05:55",
+        "importance": "featured",
+        "tags": [
+          "微软",
+          "网络安全",
+          "AI 治理"
+        ]
+      },
+      {
+        "id": "55d207cb0ca7",
+        "category": "tech",
+        "title_zh": "Meta 的 AI 助手 Muse 在印度遭遇反垄断投诉",
+        "summary_zh": "Meta 的 AI 助手 Muse 在 WhatsApp 上线数日后，印度一家非营利组织请求竞争监管机构予以阻止，除非 Meta 允许竞争对手的 AI 助手接入。此事将 WhatsApp 上 AI 助手的分发开放性问题推向监管层面。",
+        "title_en": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-22T13:33:18Z",
+        "summary_en": "Days after Meta's Muse debuted on WhatsApp, an Indian nonprofit asked the country's competition regulator to block it unless rival AI assistants are also allowed on the platform. The challenge opens an antitrust front over AI distribution on WhatsApp.",
+        "published_cst": "12-22 21:33",
+        "importance": "featured",
+        "tags": [
+          "Meta",
+          "反垄断",
+          "印度市场"
+        ]
+      },
+      {
+        "id": "84fa61836dd1",
+        "category": "tech",
+        "title_zh": "OpenAI 放宽网络安全用途的模型限制并推出新模型",
+        "summary_zh": "面对企业客户的抱怨，OpenAI 放宽了模型在网络安全用途上的限制，并发布一款新的网络安全模型，旨在帮助防御方更快修补系统。该调整回应了安全从业者此前反映模型能力难以用于正当防御的反馈。",
+        "title_en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-21T21:35:40Z",
+        "summary_en": "Facing enterprise complaints, OpenAI loosened restrictions on its models for cybersecurity work and released a new cybersecurity-focused model designed to help defenders patch systems faster. The move responds to security professionals who said guardrails blocked legitimate defensive use.",
+        "published_cst": "12-22 05:35",
+        "importance": "featured",
+        "tags": [
+          "OpenAI",
+          "网络安全",
+          "企业服务"
+        ]
+      },
+      {
+        "id": "7bba4c2ac99c",
+        "category": "tech",
+        "title_zh": "Uber 与文远知行将自动驾驶合作拓展至伦敦",
+        "summary_zh": "Uber 与文远知行（WeRide）将自动驾驶车辆合作扩展至伦敦，WeRide 预计在未来数周内把其 GXR 自动驾驶车型投放当地。这是自动驾驶企业借 Uber 平台进入更多海外城市的又一动作。",
+        "title_en": "Uber and WeRide expand self-driving vehicle partnership to London",
+        "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-22T17:21:13Z",
+        "summary_en": "Uber and WeRide are expanding their self-driving vehicle partnership to London, with WeRide expected to bring its GXR autonomous vehicles to the city in the coming weeks. The tie-up extends the autonomous driving firm's overseas rollout.",
+        "published_cst": "12-23 01:21",
+        "importance": "featured",
+        "tags": [
+          "Uber",
+          "自动驾驶",
+          "出海"
+        ]
+      },
+      {
+        "id": "649f4c9ce040",
+        "category": "tech",
+        "title_zh": "数学家要求 OpenAI 等公开数学成果的证明过程",
+        "summary_zh": "在 OpenAI 与 Anthropic 宣称解决若干重大数学难题后，数学界要求其遵循「公开演算过程」这一学科基本规范。报道指出，两家公司似乎不愿展示推导细节，甚至未妥善发布其最新发现。",
+        "title_en": "Mathematicians challenge OpenAI to show their receipts",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-22T19:43:10Z",
+        "summary_en": "OpenAI and Anthropic claim to have solved some of the world's biggest mathematics problems, but mathematicians say they are reluctant to follow the field's cardinal rule of showing their work. Some discoveries were not even properly announced, The Verge reports.",
+        "published_cst": "12-23 03:43",
+        "importance": "featured",
+        "tags": [
+          "OpenAI",
+          "AI 研究",
+          "学术规范"
+        ]
+      }
+    ],
+    "markets": [
+      {
+        "id": "4b1d78c762db",
+        "category": "markets",
+        "title_zh": "纳指五连涨终结，芯片股因新出口限制法案承压",
+        "summary_zh": "纳斯达克指数五个交易日来首次下跌，芯片股因美国国会通过的新一轮出口限制法案而承压。此前周一标普 500 指数延续涨势，录得自 2025 年 4 月以来最大四日涨幅。在假期缩短的交易周中，市场情绪转向谨慎。",
+        "title_en": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+        "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-22T19:17:01Z",
+        "summary_en": "The Nasdaq fell for the first time in five sessions, with chip stocks pressured by a newly passed congressional bill tightening export restrictions. The decline follows Monday's rally, when the S&P 500 extended its largest four-day gain since April 2025 in a holiday-shortened trading week.",
+        "published_cst": "12-23 03:17",
+        "importance": "headline",
+        "tags": [
+          "美股大盘",
+          "芯片出口管制",
+          "纳斯达克"
+        ]
+      },
+      {
+        "id": "d4093173f913",
+        "category": "markets",
+        "title_zh": "标普下调英伟达评级：出口违规与高管监督缺失构成风险",
+        "summary_zh": "标普下调英伟达信用评级，理由是潜在的出口管制违规与正在进行的调查，以及高管层监督不足。标普表示，公司财务基本面依然强劲，但上述因素构成信用下行风险。此举正值国会通过收紧芯片出口管制法案、芯片股承压之际。",
+        "title_en": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+        "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-22T18:25:04Z",
+        "summary_en": "S&P cut Nvidia's credit rating, citing potential export-control violations, ongoing investigations and insufficient executive oversight. The agency said Nvidia's financial fundamentals remain strong but those issues pose downside credit risks, as chip stocks react to new U.S. export restriction legislation.",
+        "published_cst": "12-23 02:25",
+        "importance": "headline",
+        "tags": [
+          "英伟达",
+          "信用评级",
+          "出口管制"
+        ]
+      },
+      {
+        "id": "0c87e662f466",
+        "category": "markets",
+        "title_zh": "10 年期美债收益率维持 5% 上方，市场等待关键通胀数据",
+        "summary_zh": "美国国债收益率周二变动不大，10 年期收益率继续维持在 5% 上方。投资者正等待一份关键通胀指标，以判断后续利率路径，而本周因假期交易日缩短。此前美股已连续多日强劲上涨，债市走向受到关注。",
+        "title_en": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+        "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-22T18:40:49Z",
+        "summary_en": "U.S. Treasury yields were little changed Tuesday, with the 10-year yield holding above 5% as investors awaited a key inflation gauge in a holiday-shortened trading week. The data is being watched for signals on the path of interest rates after several strong days for stocks.",
+        "published_cst": "12-23 02:40",
+        "importance": "featured",
+        "tags": [
+          "美债收益率",
+          "通胀数据",
+          "宏观"
+        ]
+      },
+      {
+        "id": "6a4d4f0d88f4",
+        "category": "markets",
+        "title_zh": "SAP 拟以约 30 亿美元收购 Pigment，加码 AI 布局",
+        "summary_zh": "据消息人士向 CNBC 透露，SAP 将以约 30 亿美元收购规划软件公司 Pigment，以在人工智能领域追赶竞争对手。在投入数百亿美元搭建云业务组合后，这家软件巨头正打开钱包，寻求在 AI 市场扮演更大角色。",
+        "title_en": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+        "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-22T16:32:32Z",
+        "summary_en": "SAP is acquiring planning software firm Pigment for about $3 billion, a source said, as the German software maker seeks to catch up in artificial intelligence. After spending tens of billions of dollars building its cloud portfolio, SAP is now opening its wallet to play a bigger role in AI.",
+        "published_cst": "12-23 00:32",
+        "importance": "featured",
+        "tags": [
+          "SAP",
+          "AI 并购",
+          "企业软件"
+        ]
+      },
+      {
+        "id": "43ac8228786a",
+        "category": "markets",
+        "title_zh": "Capital One 将以约 9.93 亿美元收购 Cars.com",
+        "summary_zh": "Capital One 宣布将以约 9.93 亿美元收购汽车平台 Cars.com，交易将把 Capital One Auto 的产品组合扩展至 Auto Navigator 与 Dealer Navigator 之外。该收购为该行的汽车金融业务增添一个新的线上汽车交易入口。",
+        "title_en": "Capital One to buy Cars.com for about $993 million",
+        "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+        "source_id": "cnbc_markets",
+        "source_name": "CNBC Markets",
+        "published_at": "2026-12-21T21:05:55Z",
+        "summary_en": "Capital One agreed to buy Cars.com for about $993 million, expanding Capital One Auto's portfolio beyond its Auto Navigator and Dealer Navigator products. The deal adds an online auto marketplace to the bank's automotive business.",
+        "published_cst": "12-22 05:05",
+        "importance": "featured",
+        "tags": [
+          "Capital One",
+          "并购",
+          "汽车金融"
+        ]
+      },
+      {
+        "id": "046888d9321a",
+        "category": "markets",
+        "title_zh": "美财政部与 IRS 限制部分移民税收抵免退款，或影响 70 万报税人",
+        "summary_zh": "特朗普政府限制部分移民获取四项可退还税收抵免，包括儿童税收抵免与劳动所得税抵免，美国国税局与财政部已就此出台规定。据估计，最多约 70 万名报税人可能受到影响。",
+        "title_en": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+        "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-22T18:18:48Z",
+        "summary_en": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and the earned income tax credit, under new IRS and Treasury rules. Up to 700,000 filers could be affected.",
+        "published_cst": "12-23 02:18",
+        "importance": "featured",
+        "tags": [
+          "税收政策",
+          "IRS",
+          "监管"
+        ]
+      }
+    ]
+  }
+}
