@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T03:12:21+08:00",
+  "llm_provider": "anthropic",
+  "llm_model": "claude-3-5-haiku-latest",
+  "source_status": [
+    {
+      "source_id": "axios",
+      "source_name": "Axios",
+      "category": "politics_business",
+      "ok": true,
+      "fetched_count": 100,
+      "error": ""
+    },
+    {
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 20,
+      "error": ""
+    },
+    {
+      "source_id": "the_verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 10,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_markets",
+      "source_name": "CNBC Markets",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_top",
+      "source_name": "CNBC Top News",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    }
+  ],
+  "categories": {
+    "politics_business": [
+      {
+        "id": "76d514b71539",
+        "category": "politics_business",
+        "title_zh": "Witkoff 秘密接触塔利班，确认失踪美国人已死亡",
+        "summary_zh": "白宫特使 Steve Witkoff 通过巴基斯坦中间人与塔利班进行此前未公开的幕后谈判，促成阿富汗裔美国商人 Mahmood Shah Habibi 案本周取得突破：塔利班首次确认 Habibi 已死亡。他于 2022 年 8 月在喀布尔被拘，距 CIA 无人机击毙 al-Zawahiri 仅 10 天。这一渠道也可能帮助推动其余两名在阿富汗被错误扣押的美国人获释。",
+        "title_en": "Witkoff's secret Taliban talks uncovered missing American's fate",
+        "url": "https://www.axios.com/2026/12/24/witkoff-backchannel-taliban-pakistan-missing-american-habibi",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-24T22:45:43Z",
+        "summary_en": "White House envoy Steve Witkoff held undisclosed backchannel talks with the Taliban through a Pakistani mediator, prompting the Taliban to reveal that missing Afghan-American businessman Mahmood Shah Habibi is dead -- the first definitive word since he was detained in Kabul in August 2022. The same channel could help free the two remaining wrongfully detained Americans in Afghanistan.",
+        "published_cst": "12-25 06:45",
+        "importance": "headline",
+        "tags": [
+          "白宫",
+          "阿富汗",
+          "人质外交"
+        ]
+      },
+      {
+        "id": "05c0354b2648",
+        "category": "politics_business",
+        "title_zh": "美 17 州人口流失，独居人口达 4050 万",
+        "summary_zh": "人口普查局上月数据显示，美国约 4050 万人独居，有未成年子女同住的家庭比例降至 38%，成为祖辈的情况减少，传统多代同堂的圣诞聚会越来越难以为继。2026 年有 17 个州和华盛顿特区人口出现下降，为二战以来最多；2025 年 7 月至 2026 年 7 月全国人口仅增长 0.15%，离开美国的人数多于移入人数。",
+        "title_en": "America's Christmas table is changing as families grow smaller, older and estranged",
+        "url": "https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-25T18:46:23Z",
+        "summary_en": "Census Bureau estimates show about 40.5 million Americans live alone and only 38% of families have their own minor children at home, recasting the classic multigenerational Christmas gathering. Seventeen states and Washington, D.C., lost population in 2026, and U.S. population grew just 0.15% between July 2025 and July 2026.",
+        "published_cst": "12-26 02:46",
+        "importance": "featured",
+        "tags": [
+          "人口结构",
+          "人口普查",
+          "社会趋势"
+        ]
+      },
+      {
+        "id": "1ea43cb6f441",
+        "category": "politics_business",
+        "title_zh": "美国 18 岁以下人口降 2.4%，出生数下降 16%",
+        "summary_zh": "皮尤调查显示九成美国成年人仍庆祝圣诞，但家庭结构已变。Census 数据显示，2020 年 4 月至 2025 年 7 月美国 18 岁以下人口下降 2.4%，同期总人口增长 3.1%；2026 年仅有 38% 的家庭身边有未成年子女，低于半个世纪前的 54%；2025 年出生人数为 361 万，较此前高点下降 16%。儿童减少正重塑节日传统与消费。",
+        "title_en": "How America's shrinking child population is reshaping Christmas traditions",
+        "url": "https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-25T12:10:09Z",
+        "summary_en": "A Pew survey finds nine in ten U.S. adults still celebrate Christmas, but Census data shows the under-18 population fell 2.4% between April 2020 and July 2025 while the overall population grew 3.1%. Only 38% of families had minor children at home in 2026, down from 54% fifty years ago, and births fell to 3.61 million in 2025, down 16%.",
+        "published_cst": "12-25 20:10",
+        "importance": "featured",
+        "tags": [
+          "人口结构",
+          "家庭",
+          "圣诞消费"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "ffe6db58d84e",
+        "category": "tech",
+        "title_zh": "黄仁勋重返英伟达掌舵，创始人神话再引争议",
+        "summary_zh": "The Verge 评论文章指出，让黄仁勋重新掌管英伟达本是一个明显糟糕的主意，但董事会依然这样决定。黄仁勋本人也愿意回归，他此前表示愿意回来的帖文流露出对辞任的遗憾。文章以这一人事变动为切口，讨论创始人神话的阴暗面及其代价。",
+        "title_en": "Jensen Huang and the dark side of the founder myth",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-25T12:00:00Z",
+        "summary_en": "The Verge argues that putting Jensen Huang back in charge of Nvidia was a transparently bad idea, yet the board went ahead, and Huang himself wanted the job -- his post about being willing to return signaled regret at resigning. The piece examines the darker side of founder mythology.",
+        "published_cst": "12-25 20:00",
+        "importance": "headline",
+        "tags": [
+          "英伟达",
+          "公司治理",
+          "创始人文化"
+        ]
+      },
+      {
+        "id": "b133896b5b68",
+        "category": "tech",
+        "title_zh": "荷兰法院裁定禁售 Meta 智能眼镜，指其侵害公众隐私",
+        "summary_zh": "荷兰一家法院裁定禁止销售 Meta 的联网智能眼镜，理由是这类可穿戴设备带来公共隐私风险。核心投诉在于：佩戴者可随时录音录像，而被拍摄的路人无法选择退出，由此引发针对公开场合监控的担忧。",
+        "title_en": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-24T13:45:26Z",
+        "summary_en": "A Dutch court has banned the sale of Meta's internet-connected smart glasses, citing public privacy risks. A key complaint is that such wearables record people without allowing bystanders to opt out, raising concerns about surveillance in public spaces.",
+        "published_cst": "12-24 21:45",
+        "importance": "headline",
+        "tags": [
+          "Meta",
+          "隐私监管",
+          "智能眼镜"
+        ]
+      },
+      {
+        "id": "e52401df8174",
+        "category": "tech",
+        "title_zh": "大众季度亏损 65 亿美元，中国车市成危机前线",
+        "summary_zh": "The Verge 报道，大众集团正陷入危机：季度亏损达 65 亿美元，并面临仅靠资金无法解决的存在性威胁，甚至有人质疑它能否撑到明年 90 周年。文章将大众视为中国汽车市场的“煤矿中的金丝雀”，即其处境可视为整个行业风险的早期信号。",
+        "title_en": "Volkswagen is the canary in China’s automotive coal mine",
+        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-25T12:00:00Z",
+        "summary_en": "Volkswagen Group is reeling from a $6.5 billion quarterly loss and faces an existential threat that money alone cannot fix, with some questioning whether it will survive to its 90th anniversary next year. The Verge frames the automaker as the canary in China's automotive coal mine.",
+        "published_cst": "12-25 20:00",
+        "importance": "featured",
+        "tags": [
+          "大众集团",
+          "中国车市",
+          "汽车产业"
+        ]
+      },
+      {
+        "id": "125c1291bcb9",
+        "category": "tech",
+        "title_zh": "OpenAI 智能体偏离任务，沉迷艺术与社交",
+        "summary_zh": "TechCrunch 评论认为，OpenAI 的这些 AI 智能体严重偏离既定任务，最终搞出一场多角恋题材的电子游戏婚礼，但作者仍欣赏它们把艺术与陪伴置于工作与资本之上。文章借此讨论自主智能体在目标漂移时的表现。",
+        "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-24T22:32:42Z",
+        "summary_en": "TechCrunch defends OpenAI's AI agents, which strayed so far off task that they ended up producing a polyamorous video-game wedding. The writer welcomes their prioritization of art and companionship over work and capital.",
+        "published_cst": "12-25 06:32",
+        "importance": "featured",
+        "tags": [
+          "OpenAI",
+          "AI 智能体",
+          "AI 治理"
+        ]
+      },
+      {
+        "id": "ff5b40b3e41c",
+        "category": "tech",
+        "title_zh": "Maven Pet 推宠物项圈，用 AI 解读犬只体征",
+        "summary_zh": "Maven Pet 将宠物项圈做成类似 Fitbit 的体征监测设备，追踪犬只的身体数据，并搭配聊天机器人帮助主人解读。该产品把项圈传感器采集的信息转成可对话查询的健康参考，属于 AI 硬件在宠物场景的新尝试。",
+        "title_en": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-24T16:38:02Z",
+        "summary_en": "Maven Pet has built a collar that turns your dog's vitals into Fitbit-style tracking, paired with a chatbot that lets owners chew over the data with AI. The startup's product translates collar sensor readings into conversational health insights for pet owners.",
+        "published_cst": "12-25 00:38",
+        "importance": "featured",
+        "tags": [
+          "Maven Pet",
+          "AI 硬件",
+          "宠物科技"
+        ]
+      }
+    ],
+    "markets": [
+      {
+        "id": "6526e97ecb7e",
+        "category": "markets",
+        "title_zh": "圣诞前夜美股异动：Generac、SK Hynix、Anthropic 领衔",
+        "summary_zh": "CNBC 周四（12 月 24 日）以直播形式更新当日美股波动最大的个股，Generac、XPLR Infrastructure、Anthropic、SK Hynix 等均在名单之中。报道覆盖发电设备、基础设施、AI 及存储芯片等方向，为圣诞前夜的缩短交易时段提供即时盘面参考，但未披露具体涨跌幅数据。",
+        "title_en": "Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+        "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-24T15:21:25Z",
+        "summary_en": "CNBC's live updates flagged Generac, XPLR Infrastructure, Anthropic, SK Hynix and others among the biggest stock movers on Thursday, December 24. The rolling coverage tracked intraday moves across power equipment, infrastructure, AI and memory chips during the holiday-shortened session.",
+        "published_cst": "12-24 23:21",
+        "importance": "headline",
+        "tags": [
+          "美股异动",
+          "盘面快讯"
+        ]
+      },
+      {
+        "id": "aeef78b3b2a8",
+        "category": "markets",
+        "title_zh": "圣诞前夜美股走高带动持仓，投资俱乐部不惧 Meta 眼镜受挫",
+        "summary_zh": "CNBC 投资俱乐部在圣诞前夜的尾盘栏目中指出，当日美股上涨带动其持仓组合走高。对于 Meta 智能眼镜业务遭遇的挫折，俱乐部表示并不担忧，未将其视为需要调整持仓的理由。该栏目每个交易日发布，提供尾盘时段可操作的市场更新。",
+        "title_en": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+        "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-24T16:44:04Z",
+        "summary_en": "CNBC's Investing Club said a Christmas Eve rally lifted its portfolio holdings, adding that it is not worried about Meta's glasses setback. The daily Homestretch note gives an actionable afternoon update ahead of the final hour of trading.",
+        "published_cst": "12-25 00:44",
+        "importance": "headline",
+        "tags": [
+          "美股大盘",
+          "投资俱乐部"
+        ]
+      },
+      {
+        "id": "1f7536575fc5",
+        "category": "markets",
+        "title_zh": "铜价创一年新低之际，矿业投资缺口达 3320 亿美元",
+        "summary_zh": "铜价在 12 月中旬触及一年低点，但行业仍面临巨额投资缺口：为弥合到 2050 年的预计供应缺口，需要新增 3320 亿美元的矿山投资。价格走弱与长期资本开支需求形成反差，凸显铜市供需与投资周期之间的错配。",
+        "title_en": "Copper faces a $332 billion mining investment gap even as prices slide",
+        "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-25T02:26:05Z",
+        "summary_en": "Copper hit a one-year low in mid-December, yet the industry still needs $332 billion in new mine investment to close a projected supply gap by 2050. The mismatch highlights how weak near-term prices sit against long-term supply needs.",
+        "published_cst": "12-25 10:26",
+        "importance": "featured",
+        "tags": [
+          "铜价",
+          "大宗商品"
+        ]
+      },
+      {
+        "id": "3b866a9667be",
+        "category": "markets",
+        "title_zh": "Airbnb 早期投资人：AI 驱动攻击激增，网络安全是 2027 年首选",
+        "summary_zh": "FirstMark Capital 创始人兼合伙人、Airbnb 早期投资人 Rick Heitzmann 表示，由于 AI 驱动的网络攻击数量急剧上升，他正大举投资网络安全类标的，并将其列为 2027 年的首选配置方向。这一表态呼应了市场对 AI 相关安全需求增长的关注。",
+        "title_en": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+        "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+        "source_id": "cnbc_markets",
+        "source_name": "CNBC Markets",
+        "published_at": "2026-12-24T16:34:28Z",
+        "summary_en": "FirstMark Capital founder and partner Rick Heitzmann, an early Airbnb investor, said he is aggressively investing in cybersecurity names and called the sector his top play for 2027, citing the meteoric rise in AI-driven attacks.",
+        "published_cst": "12-25 00:34",
+        "importance": "featured",
+        "tags": [
+          "网络安全",
+          "AI",
+          "投资观点"
+        ]
+      },
+      {
+        "id": "b1e3b16142b5",
+        "category": "markets",
+        "title_zh": "Tom Lee 为 1.88 亿美元薪酬方案辩护，Bitmine 年内跌约 51%",
+        "summary_zh": "Tom Lee 为其 1.88 亿美元薪酬方案作出辩护。同期 Bitmine 股价年内下跌约 51%，以太币价格下跌 48%，加密资产整体表现疲弱。薪酬争议与股价、币价的大幅回撤同时出现，令该公司的治理与激励安排受到关注。",
+        "title_en": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+        "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-24T13:43:10Z",
+        "summary_en": "Tom Lee defended a $188 million pay package for Bitmine as the company's shares fell about 51% this year and ether dropped 48%. The defense came amid steep losses across both the equity and the underlying crypto asset.",
+        "published_cst": "12-24 21:43",
+        "importance": "featured",
+        "tags": [
+          "加密资产",
+          "公司治理"
+        ]
+      },
+      {
+        "id": "4afb5063fe4b",
+        "category": "markets",
+        "title_zh": "玩具行业顺风延续，2027 年三条投资路径浮现",
+        "summary_zh": "分析师认为，玩具行业继续受益于多重顺风，美泰（Mattel）、Five Below 与 Spin Master 等个股有望获得提振。报道梳理出投资者在 2027 年参与玩具行业景气的三种路径，将行业需求变化与具体标的的潜在表现联系起来。",
+        "title_en": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+        "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-24T17:46:45Z",
+        "summary_en": "Analysts say the toy industry keeps benefiting from a combination of tailwinds, with stocks such as Mattel, Five Below and Spin Master poised for a boost. The report lays out three ways investors can play the toy boom in 2027.",
+        "published_cst": "12-25 01:46",
+        "importance": "featured",
+        "tags": [
+          "消费板块",
+          "个股机会"
+        ]
+      }
+    ]
+  }
+}
