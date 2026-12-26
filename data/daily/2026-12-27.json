@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T01:55:51+08:00",
+  "llm_provider": "anthropic",
+  "llm_model": "claude-3-5-haiku-latest",
+  "source_status": [
+    {
+      "source_id": "axios",
+      "source_name": "Axios",
+      "category": "politics_business",
+      "ok": true,
+      "fetched_count": 100,
+      "error": ""
+    },
+    {
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 20,
+      "error": ""
+    },
+    {
+      "source_id": "the_verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 10,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_markets",
+      "source_name": "CNBC Markets",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_top",
+      "source_name": "CNBC Top News",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    }
+  ],
+  "categories": {
+    "politics_business": [
+      {
+        "id": "7005b18c0c34",
+        "category": "politics_business",
+        "title_zh": "AI 法案激增，国会承认「跟不上」并拟扩编",
+        "summary_zh": "Axios 获悉，AI 已令国会山的法案数量出现「爆炸式」增长，国会需大幅扩招才能跟上节奏。众议院行政委员会候任主席 Joe Morelle 表示，将显著增加立法顾问办公室人手，「他们实在跟不上想法的爆发」。国会图书馆数据显示，近年提交法案数量已从 2017--2018 年的略低于 9000 件，升至 2025--2026 年的逾 13500 件，AI 的普及正迫使国会重新思考机构如何运转。",
+        "title_en": "Congress \"literally can't keep up\" with all the AI bills",
+        "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-26T12:00:12Z",
+        "summary_en": "AI has triggered an explosion of bills on Capitol Hill, and Congress says it cannot keep pace. Incoming House Administration Committee chair Joe Morelle told Axios the Office of Legislative Counsel will dramatically expand hiring. Bills introduced jumped from just under 9,000 in 2017-2018 to more than 13,500 in 2025-2026, per the Library of Congress.",
+        "published_cst": "12-26 20:00",
+        "importance": "headline",
+        "tags": [
+          "国会",
+          "AI 立法",
+          "监管"
+        ]
+      },
+      {
+        "id": "3e8b48bd55cc",
+        "category": "politics_business",
+        "title_zh": "白领不再担心被 AI 取代，转而焦虑「谁来背锅」",
+        "summary_zh": "白领对 AI 取代岗位的恐惧正在降温，但对「AI 智能体出错后由谁担责」的讨论迅速升温。Axios 获得的 The Know 未公开数据显示，2026 年二季度到三季度，白领中关于被 AI 取代的讨论下降 47.4%，而关于 AI 智能体失误问责的讨论上升 40.6%。这类焦虑正成为企业全面押注 AI 转型的新阻碍。",
+        "title_en": "Workers don't want to be AI's fall guy",
+        "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-26T11:30:07Z",
+        "summary_en": "White-collar workers are worrying less about being replaced by AI and more about who takes the blame when an AI agent fails. Previously unpublished data shared with Axios from The Know shows job-replacement discussion fell 47.4% from Q2 to Q3 2026, while talk of accountability for AI agent failures rose 40.6%.",
+        "published_cst": "12-26 19:30",
+        "importance": "featured",
+        "tags": [
+          "AI 治理",
+          "职场",
+          "企业转型"
+        ]
+      },
+      {
+        "id": "063efd6b51a5",
+        "category": "politics_business",
+        "title_zh": "中期选举后美国人囤枪，忧心 2027 不确定性",
+        "summary_zh": "2026 年中期选举后，美国出现购枪囤械潮，反映民众对华盛顿政治变动的担忧，以及担心 AI 等技术加速发展超出人类控制。全国射击运动基金会数据显示，11 月调整后的购枪背景审查达 182 万次，同比增长 29%，为 3 月以来最高月度水平。The Reload 编辑 Stephen Gutowski 称，每当不确定性和恐惧上升，人们就会想做点什么。",
+        "title_en": "Americans are arming up for an uncertain 2027",
+        "url": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-26T11:50:09Z",
+        "summary_en": "Americans are stocking up on firearms after the 2026 midterm elections, driven by anxiety over political change in Washington and technology, including AI, moving beyond human control. November saw 1.82 million adjusted firearm background checks, up 29% year over year and the highest monthly level since March.",
+        "published_cst": "12-26 19:50",
+        "importance": "featured",
+        "tags": [
+          "社会情绪",
+          "控枪",
+          "中期选举"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "5033ff6cca0b",
+        "category": "tech",
+        "title_zh": "特朗普政府认证一家公司深海采矿计划",
+        "summary_zh": "特朗普政府正式认证一家公司的深海采矿计划，成为这场关于海底采矿规则之争的最新一步。民主党议员与多国议员批评，在国际谈判尚未完成之际，美方单方面放行矿企开采海底资源，相关监管框架仍存重大争议。",
+        "title_en": "One company says Congress just gave it a green light for deep-sea mining",
+        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-26T13:00:00Z",
+        "summary_en": "The Trump administration has certified one company's plans to mine the deep sea, the latest move in a contentious fight over what rules will govern seabed mining. Democrats and lawmakers from other countries criticized Washington for unilaterally allowing companies to mine while international negotiations remain unfinished.",
+        "published_cst": "12-26 21:00",
+        "importance": "headline",
+        "tags": [
+          "深海采矿",
+          "监管政策",
+          "特朗普政府"
+        ]
+      },
+      {
+        "id": "a1864552dfcf",
+        "category": "tech",
+        "title_zh": "欧洲终于造出世界级电动车：宝马 iX3 实测续航 430 英里",
+        "summary_zh": "The Verge 记者对比试驾宝马 2027 款 iX3 50 xDrive 与奔驰 2027 款 GLC。温和驾驶下，iX3 实际续航达 430 英里，比特斯拉 Model Y Performance 多约 130 英里，可减少充电停留时间；报道并追问这一进步意味着美国消费者要付出什么代价。",
+        "title_en": "Europe finally builds world-class EVs — but will Americans pay the price?",
+        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-26T12:00:00Z",
+        "summary_en": "The Verge tested BMW's 2027 iX3 50 xDrive, which delivered 430 miles of real-world range when driven gently -- about 130 more than a Tesla Model Y Performance. The review, paired with a drive of the 2027 Mercedes-Benz GLC, questions whether these newly competitive European EVs mean Americans will pay the price.",
+        "published_cst": "12-26 20:00",
+        "importance": "featured",
+        "tags": [
+          "电动车",
+          "宝马",
+          "欧洲车市"
+        ]
+      },
+      {
+        "id": "3ef35022b83d",
+        "category": "tech",
+        "title_zh": "TechCrunch 公布 17 家出行航天国防领域顶尖初创",
+        "summary_zh": "TechCrunch 年度 Startup Battlefield 路演竞赛每年吸引数千份申请。本次公布入选 Startup Battlefield 200 的汽车、交通、航天与国防领域完整名单，共 17 家初创公司，并说明各家在技术方向上的特别之处。",
+        "title_en": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-26T16:00:00Z",
+        "summary_en": "TechCrunch's annual Startup Battlefield pitch contest draws thousands of applicants each year. The publication has released the full list of 17 auto, transportation, space and defense startups selected for Startup Battlefield 200, noting what makes each of them notable.",
+        "published_cst": "12-27 00:00",
+        "importance": "featured",
+        "tags": [
+          "创投",
+          "SpaceTech",
+          "初创榜单"
+        ]
+      }
+    ],
+    "markets": [
+      {
+        "id": "8625f1c67801",
+        "category": "markets",
+        "title_zh": "巴菲特遗产正式持有伯克希尔近 30% 投票权",
+        "summary_zh": "沃伦·巴菲特遗产现已成为伯克希尔·哈撒韦相关股份的正式持有人，这批股份对应近 30% 的股东投票权。尽管所有权已完成移交，巴菲特的子女目前仍在公司保持掌控，但报道指出这一格局可能只是暂时的。",
+        "title_en": "Buffett's children remain in control at Berkshire... for now",
+        "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-26T13:52:10Z",
+        "summary_en": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of shareholders' voting power. Buffett's children remain in control at the company for now, with the arrangement potentially temporary.",
+        "published_cst": "12-26 21:52",
+        "importance": "headline",
+        "tags": [
+          "伯克希尔",
+          "巴菲特",
+          "公司治理"
+        ]
+      },
+      {
+        "id": "c0ff1b93c844",
+        "category": "markets",
+        "title_zh": "高盛列出 2027 年「不容忽视」的具吸引力股票",
+        "summary_zh": "高盛点名一批股票，称其在 2027 年具备吸引力，对投资者而言「不容忽视」。报道未展开具体个股与目标价细节，但该行在年末展望中给出了对 2027 年选股方向的核心判断，供投资者参考。",
+        "title_en": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+        "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-26T13:56:32Z",
+        "summary_en": "Goldman Sachs named a host of stocks that it said are compelling in 2027, calling them too attractive to ignore. The bank's picks offer investors a reference point for positioning in the coming year.",
+        "published_cst": "12-26 21:56",
+        "importance": "headline",
+        "tags": [
+          "高盛",
+          "美股",
+          "选股"
+        ]
+      },
+      {
+        "id": "5fc9035df54a",
+        "category": "markets",
+        "title_zh": "美国海军军舰现身古巴近海，打击担忧升温",
+        "summary_zh": "有邮轮乘客在平安夜发现一艘美国海军军舰出现在古巴近海。同一时期，美国官员正评估可能的军事选项，外界对美方是否在该地区发动打击的担忧升温。报道未披露军舰型号与部署目的。",
+        "title_en": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-26T17:15:53Z",
+        "summary_en": "Cruise passengers spotted a U.S. Navy warship off Cuba on Christmas Eve. The sighting came as U.S. officials weighed possible military options, amid growing fears of a strike.",
+        "published_cst": "12-27 01:15",
+        "importance": "featured",
+        "tags": [
+          "地缘政治",
+          "古巴",
+          "美军"
+        ]
+      },
+      {
+        "id": "460f35a96a84",
+        "category": "markets",
+        "title_zh": "首个圣诞停火结束后，俄罗斯以导弹袭击基辅",
+        "summary_zh": "俄罗斯对基辅发动导弹袭击。此前，计划中的三次节日停火中的第一次于格林尼治时间周五 21:01 结束，袭击在停火结束约一小时后被报道，其余停火安排仍待观察。",
+        "title_en": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+        "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-26T17:42:30Z",
+        "summary_en": "Russia pounded Kyiv with missiles shortly after the first of three planned holiday pauses in fighting ended at 2101 GMT on Friday. The attack was reported just over an hour after the ceasefire expired.",
+        "published_cst": "12-27 01:42",
+        "importance": "featured",
+        "tags": [
+          "俄乌冲突",
+          "地缘政治",
+          "停火"
+        ]
+      }
+    ]
+  }
+}
