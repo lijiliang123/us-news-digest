@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T03:12:21+08:00",
+  "updated_at": "2026-12-26T14:21:35+08:00",
   "dates": [
     {
       "date": "2026-12-26",
-      "generated_at": "2026-12-26T03:12:21+08:00",
-      "total": 14,
+      "generated_at": "2026-12-26T14:21:35+08:00",
+      "total": 13,
       "counts": {
-        "politics_business": 3,
+        "politics_business": 2,
         "tech": 5,
         "markets": 6
       }
