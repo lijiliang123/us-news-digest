@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T02:21:55+08:00",
+  "llm_provider": "anthropic",
+  "llm_model": "claude-3-5-haiku-latest",
+  "source_status": [
+    {
+      "source_id": "axios",
+      "source_name": "Axios",
+      "category": "politics_business",
+      "ok": true,
+      "fetched_count": 100,
+      "error": ""
+    },
+    {
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 20,
+      "error": ""
+    },
+    {
+      "source_id": "the_verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 10,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_markets",
+      "source_name": "CNBC Markets",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_top",
+      "source_name": "CNBC Top News",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    }
+  ],
+  "categories": {
+    "politics_business": [
+      {
+        "id": "ad99c1e662dd",
+        "category": "politics_business",
+        "title_zh": "独家：万斯与贝森特致信伊朗 提议数日内直接会谈",
+        "summary_zh": "Axios 获得的信函副本显示，副总统万斯与财长贝森特本月早些时候向伊朗发出书面信息，提议数日内举行直接会谈以避免局势升级。该信息此前未公开，被视为政府打破对伊外交僵局、避免战事重启的最后努力。特朗普称将在新年决定战争下一步，但上周表示不急于动武。",
+        "title_en": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+        "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-27T18:04:56Z",
+        "summary_en": "Vice President Vance and Treasury Secretary Bessent sent Iran a written message earlier this month proposing direct talks \"within days\" to avoid escalation, per a copy obtained by Axios. The previously unreported outreach is a last-ditch effort to break the diplomatic stalemate and avert renewed war; Trump says he will decide next steps in the new year and is in no rush on military action.",
+        "published_cst": "12-28 02:04",
+        "importance": "headline",
+        "tags": [
+          "伊朗",
+          "外交",
+          "白宫"
+        ]
+      },
+      {
+        "id": "8ccddbd2c51b",
+        "category": "politics_business",
+        "title_zh": "AI 不再等你提问：主动发起交互的新时代到来",
+        "summary_zh": "生成式 AI 兴起初期，几乎每次交互都由人类发起；如今 AI 正越来越多地主动开启对话。它已足够聪明、也足够了解用户，能预判需求，从而更有用，但也可能更具侵入性。作者称其 AI 智能体已在儿子申请高中时提示相关会议与截止日期，并主动给出选题建议。",
+        "title_en": "AI is done waiting for your prompts, heralding a new era",
+        "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-27T13:55:38Z",
+        "summary_en": "For years, humans initiated nearly every interaction with generative AI; increasingly, AI is the one starting the conversation. It is smart enough and knows enough about us to anticipate what we want or need -- making it more useful but potentially more intrusive. The author's own AI agents now flag deadlines, meetings and suggest story ideas.",
+        "published_cst": "12-27 21:55",
+        "importance": "headline",
+        "tags": [
+          "AI 智能体",
+          "科技趋势"
+        ]
+      },
+      {
+        "id": "876fce119557",
+        "category": "politics_business",
+        "title_zh": "2026 年癌症治疗迎突破 癌症疫苗成新前沿",
+        "summary_zh": "制药行业 2026 年在多种致命癌症的新药与疫苗研发上取得显著进展，既为患者带来新希望，也为投资者创造机会。癌症疫苗成为有前景的前沿：借助人体免疫系统对抗肿瘤或降低复发风险，个性化与「现成」版本均在推进。Moderna 与默沙东的个性化 mRNA 癌症疫苗被视为年度最大突破。",
+        "title_en": "Cancer treatments leapt forward in 2026",
+        "url": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-27T14:05:22Z",
+        "summary_en": "Pharma made major strides in 2026, developing new medicines and vaccines against some of the deadliest cancers, offering fresh hope to patients and opportunities to investors. Cancer vaccines -- both personalized and \"off-the-shelf\" -- are emerging as a promising frontier, and Moderna and Merck's personalized mRNA vaccine is arguably the year's biggest breakthrough.",
+        "published_cst": "12-27 22:05",
+        "importance": "featured",
+        "tags": [
+          "生物医药",
+          "癌症疫苗",
+          "投资"
+        ]
+      },
+      {
+        "id": "22c6d9eee6c6",
+        "category": "politics_business",
+        "title_zh": "中期选举失利后 共和党女性议员抨击党内「男人俱乐部」",
+        "summary_zh": "共和党女性正质疑本党对推举与提拔女性议员的支持：下届国会共和党女性人数降至 2019 年以来最低。中期选举中共和党女性承担了不成比例的损失，民主党明年女性议员数将创纪录。多名共和党女议员向 Axios 表示，不满不只是人数减少，更在于担任要职者太少，并称党内建制派领导层仍是「男人俱乐部」。",
+        "title_en": "GOP women call out \"boys' club\" after midterm losses",
+        "url": "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-27T14:01:49Z",
+        "summary_en": "Republican women are questioning their party's commitment to electing and elevating female lawmakers as their ranks in Congress shrink to the lowest level since 2019. They bore a disproportionate share of the GOP's midterm losses while Democrats will have a record number of women in Congress, and several told Axios too few hold positions of power.",
+        "published_cst": "12-27 22:01",
+        "importance": "featured",
+        "tags": [
+          "中期选举",
+          "共和党",
+          "国会"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "c35754e170ee",
+        "category": "tech",
+        "title_zh": "亚太年末网络安全警戒升级，支付业遭疑似 AI 辅助攻击",
+        "summary_zh": "亚太地区在 2026 年末进入高度网络安全警戒状态：一起疑似由 AI 辅助实施的攻击波及中国支付行业，同时区域内接连发生多起数据泄露事件，数百万人的个人信息面临风险。报道将 AI 辅助攻击与大规模数据泄露并列为年末主要威胁，反映该地区支付与数据基础设施的安全压力正在上升。",
+        "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-27T17:00:00Z",
+        "summary_en": "The Asia-Pacific region is ending 2026 on high cyber alert. A suspected AI-assisted attack hit China's payment sector, while a string of data breaches exposed the personal information of millions of people across the region.",
+        "published_cst": "12-28 01:00",
+        "importance": "headline",
+        "tags": [
+          "网络安全",
+          "亚太",
+          "数据泄露"
+        ]
+      },
+      {
+        "id": "acb1203b68e3",
+        "category": "tech",
+        "title_zh": "Vodafone 遭网络攻击，称部分客户有限信息受影响",
+        "summary_zh": "移动运营商 Vodafone 宣布，12 月 22 日遭遇的一次网络攻击导致「部分客户的有限信息」被泄露。公司以「有限信息」界定此次事件的影响范围，但未在披露中给出具体受影响客户数量或数据类型。这是年末又一宗针对电信运营商的网络安全事件。",
+        "title_en": "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-27T17:18:49Z",
+        "summary_en": "Mobile carrier Vodafone said a cyberattack on December 22 compromised \"limited information about some customers.\" The company did not disclose further details in the announcement, making it the latest in a run of telecom security incidents at year-end.",
+        "published_cst": "12-28 01:18",
+        "importance": "featured",
+        "tags": [
+          "网络安全",
+          "电信",
+          "Vodafone"
+        ]
+      },
+      {
+        "id": "8f6a8caeaae5",
+        "category": "tech",
+        "title_zh": "中国电动车为何成为美国的「生存级威胁」",
+        "summary_zh": "The Verge 刊发长篇对谈并分析中国电动车产业对美国的冲击。受访者 Michael Dunne 是《Popular Mechanics》传奇汽车间谍 Jim Dunne 之子，在底特律长大，曾随父亲驾「接应车」搜寻伪装测试车；他大学学习中文后迁居中国，长期近距离观察全球汽车业转型。",
+        "title_en": "How China’s EVs became an existential threat to the US",
+        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-27T12:00:00Z",
+        "summary_en": "The Verge examines how China's EV industry became an existential threat to the US auto sector. The piece centers on Michael Dunne, son of legendary Popular Mechanics car spy Jim Dunne, who grew up in Detroit chasing camouflaged prototypes before moving to China.",
+        "published_cst": "12-27 20:00",
+        "importance": "featured",
+        "tags": [
+          "电动车",
+          "中美竞争",
+          "汽车产业"
+        ]
+      },
+      {
+        "id": "6de3175d0fe4",
+        "category": "tech",
+        "title_zh": "创作者经济降温：多数网红财务前景急剧恶化",
+        "summary_zh": "TechCrunch 报道指出，网红（influencer）群体正经历艰难时期：大多数网红的财务前景出现急剧下滑。报道将这一变化概括为创作者经济的整体性降温，但未披露具体收入降幅或受影响人数。",
+        "title_en": "It’s a tough time for influencers",
+        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-26T20:56:38Z",
+        "summary_en": "TechCrunch reports that influencers are facing a difficult stretch, with a sharp downturn in the financial prospects for most of them. The piece frames the shift as a broad cooling across the creator economy.",
+        "published_cst": "12-27 04:56",
+        "importance": "featured",
+        "tags": [
+          "创作者经济",
+          "网红",
+          "行业趋势"
+        ]
+      },
+      {
+        "id": "29ef58278431",
+        "category": "tech",
+        "title_zh": "TechCrunch 公布 Disrupt 创业竞技场 200 强名单",
+        "summary_zh": "TechCrunch 的 Startup Battlefield 创业竞赛每年吸引数千名申请者，现已公布消费、教育科技与社会影响三个赛道的 Startup Battlefield 200 入选企业完整名单，并逐家说明其技术或模式上的特别之处。这是观察早期创投方向的一份年度样本。",
+        "title_en": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-27T16:00:00Z",
+        "summary_en": "TechCrunch's Startup Battlefield pitch contest draws thousands of applicants each year. The publication published the full list of its 200 selectees in the consumer, edtech, and social impact tracks, along with notes on what makes each startup stand out.",
+        "published_cst": "12-28 00:00",
+        "importance": "featured",
+        "tags": [
+          "创投",
+          "初创企业",
+          "教育科技"
+        ]
+      }
+    ],
+    "markets": [
+      {
+        "id": "a65d74756b01",
+        "category": "markets",
+        "title_zh": "圣诞行情预期与芯片出口担忧交织 关注科技以外机会",
+        "summary_zh": "美股年末「圣诞老人行情」的期待正与芯片出口担忧相互碰撞。CNBC 投资组合评论指出，华尔街仍希望年底出现反弹，而其策略持续在科技板块之外寻找机会，以分散配置风险。",
+        "title_en": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+        "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-27T14:17:41Z",
+        "summary_en": "Wall Street is still hoping for a year-end Santa Claus rally, even as chip export concerns weigh on sentiment. CNBC's portfolio commentary says the strategy continues to look for opportunities outside of tech.",
+        "published_cst": "12-27 22:17",
+        "importance": "headline",
+        "tags": [
+          "美股",
+          "年末行情",
+          "芯片出口"
+        ]
+      },
+      {
+        "id": "3e574308b248",
+        "category": "markets",
+        "title_zh": "中国仿款车施压 西方车企陷入两线作战",
+        "summary_zh": "CNBC 报道称，中国外观相似的车型正迫使西方车企在两条战线上应战：比亚迪就路虎卫士的设计权在英国发起挑战，而奇瑞 Jaecoo 7 因外形酷似揽胜极光，已登顶英国新车销量榜。",
+        "title_en": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+        "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-27T06:00:01Z",
+        "summary_en": "Chinese lookalike models are forcing Western automakers to fight on two fronts, CNBC reports. BYD is challenging U.K. design rights for the Land Rover Defender, while Chery's Jaecoo 7, which resembles the Evoque, has topped Britain's new-car charts.",
+        "published_cst": "12-27 14:00",
+        "importance": "featured",
+        "tags": [
+          "汽车",
+          "知识产权",
+          "中欧竞争"
+        ]
+      },
+      {
+        "id": "0fed134e3572",
+        "category": "markets",
+        "title_zh": "伊朗原子能机构主席：核活动强于以往 无意接受核查",
+        "summary_zh": "伊朗原子能组织主席表示，伊朗的核活动「比以往更强」，并称伊朗没有计划允许国际核查人员入境。该表态意味着外部对伊朗核计划的监督仍将受限，相关地缘风险持续存在。",
+        "title_en": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+        "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-27T13:42:06Z",
+        "summary_en": "The head of Iran's Atomic Energy Organization said the country's nuclear activities are 'stronger than before' and that Tehran has no plans to allow in international inspectors. The remarks suggest outside oversight of Iran's nuclear program will remain limited.",
+        "published_cst": "12-27 21:42",
+        "importance": "featured",
+        "tags": [
+          "伊朗",
+          "核问题",
+          "地缘风险"
+        ]
+      },
+      {
+        "id": "7f774d465e2a",
+        "category": "markets",
+        "title_zh": "真主党称一军事指挥官在以色列空袭中身亡",
+        "summary_zh": "真主党表示，其军事指挥官 Abu Issa（本名 Mohammed Ali Sharf）在以色列对黎巴嫩山地区的空袭中身亡。事件发生在以黎边境紧张局势延续之际，市场关注地区风险是否进一步升温。",
+        "title_en": "Israeli military kills Hezbollah commander, group says",
+        "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-27T07:53:10Z",
+        "summary_en": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon. The killing comes amid continuing tensions along the Israel-Lebanon front.",
+        "published_cst": "12-27 15:53",
+        "importance": "featured",
+        "tags": [
+          "中东局势",
+          "以色列",
+          "地缘风险"
+        ]
+      }
+    ]
+  }
+}
