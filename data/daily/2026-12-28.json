@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T02:21:55+08:00",
+  "generated_at": "2026-12-28T15:06:41+08:00",
   "llm_provider": "anthropic",
   "llm_model": "claude-3-5-haiku-latest",
   "source_status": [
@@ -48,17 +48,36 @@
   "categories": {
     "politics_business": [
       {
+        "id": "3c7e04466376",
+        "category": "politics_business",
+        "title_zh": "特朗普警告芯片出口法案或引发第三次世界大战",
+        "summary_zh": "Axios 获取的信息显示，白宫在节日期间代表特朗普向共和党议员发函，警告限制芯片出口的立法可能引发第三次世界大战，称该法案将令中国对台湾的攻击「不可避免」，并声称该岛属于中国，同时要求与参众两院议员召开紧急会议。此举偏离美国长期政策，特朗普把台海风险归咎于国会。",
+        "title_en": "Exclusive: Trump warns chip bill could lead to World War III",
+        "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-27T21:52:33Z",
+        "summary_en": "A holiday message sent on Trump's behalf to Republican lawmakers, obtained by Axios, warns that chip export legislation could lead to World War III and make a Chinese attack on Taiwan 'inevitable.' It asserts the island is part of China and seeks an emergency meeting with House and Senate members -- a departure from longstanding U.S. policy.",
+        "published_cst": "12-28 05:52",
+        "importance": "headline",
+        "tags": [
+          "芯片出口",
+          "中美关系",
+          "国会立法"
+        ]
+      },
+      {
         "id": "ad99c1e662dd",
         "category": "politics_business",
-        "title_zh": "独家：万斯与贝森特致信伊朗 提议数日内直接会谈",
-        "summary_zh": "Axios 获得的信函副本显示，副总统万斯与财长贝森特本月早些时候向伊朗发出书面信息，提议数日内举行直接会谈以避免局势升级。该信息此前未公开，被视为政府打破对伊外交僵局、避免战事重启的最后努力。特朗普称将在新年决定战争下一步，但上周表示不急于动武。",
+        "title_zh": "万斯与贝森特致信伊朗，提议数日内直接会谈",
+        "summary_zh": "Axios 获取的文件显示，副总统万斯与财长贝森特本月早些时候致信伊朗，提议「数日内」举行直接会谈，「以避免局势升级」。这封此前未曝光的信件被视为政府打破外交僵局、避免战事重启的最后努力；特朗普称将在新年决定下一步行动，但上周也表示不急于采取军事行动。",
         "title_en": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
         "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
         "source_id": "axios",
         "source_name": "Axios",
-        "published_at": "2026-12-27T18:04:56Z",
-        "summary_en": "Vice President Vance and Treasury Secretary Bessent sent Iran a written message earlier this month proposing direct talks \"within days\" to avoid escalation, per a copy obtained by Axios. The previously unreported outreach is a last-ditch effort to break the diplomatic stalemate and avert renewed war; Trump says he will decide next steps in the new year and is in no rush on military action.",
-        "published_cst": "12-28 02:04",
+        "published_at": "2026-12-27T19:37:11Z",
+        "summary_en": "Vice President Vance and Treasury Secretary Bessent sent a written message to Iran earlier this month proposing direct talks 'within days' in order 'to avoid escalation,' per Axios. The previously undisclosed message is seen as a last-ditch effort to break the diplomatic stalemate; Trump will decide next steps in the new year.",
+        "published_cst": "12-28 03:37",
         "importance": "headline",
         "tags": [
           "伊朗",
@@ -67,53 +86,73 @@
         ]
       },
       {
+        "id": "8ed55d6b6bb2",
+        "category": "politics_business",
+        "title_zh": "特朗普称不会签署芯片出口法案，但未称将否决",
+        "summary_zh": "特朗普周日表示不会签署针对中国的出口管制法案，而数日前他还称会签署；但他并未表示打算否决，这意味着该法案仍将成为法律。白宫认为该立法可能引发第三次世界大战，担心刺激中国攻击掌握全球几乎所有先进 AI 芯片产能的台湾。法案上周在 Nvidia 丑闻后获国会一致通过，并加强国会对商务部许可决定的监督。",
+        "title_en": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+        "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-27T21:49:17Z",
+        "summary_en": "Trump said Sunday he will not sign the China-focused export control bill, days after saying he would -- but he did not say he would veto it, meaning it still becomes law. The Export Controls Modernization Act passed Congress unanimously last week after the Nvidia scandal and adds congressional oversight of Commerce licensing.",
+        "published_cst": "12-28 05:49",
+        "importance": "featured",
+        "tags": [
+          "出口管制",
+          "芯片",
+          "白宫"
+        ]
+      },
+      {
+        "id": "bada150a84fe",
+        "category": "politics_business",
+        "title_zh": "特朗普宣布拟禁止美国向索马里汇款",
+        "summary_zh": "特朗普周日宣布计划禁止从美国向索马里汇款，以打击欺诈和恐怖主义为由称将签署行政令；他未经证实地指称被挪用的福利资金「经常」流入罪犯、恐怖分子和激进分子之手。此举升级了政府对索马里裔美国人社区的施压，可能切断在美亲属对家人的支持，并加深这个最贫困国家之一的人道危机。",
+        "title_en": "Trump wants to stop Americans from sending money to Somalia",
+        "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-27T20:35:09Z",
+        "summary_en": "Trump announced plans Sunday to ban remittances from the U.S. to Somalia by executive order, citing fraud and terrorism. He alleged without evidence that stolen welfare money sent there funds criminals and extremists -- escalating a crackdown that could cut support for relatives and deepen a humanitarian crisis.",
+        "published_cst": "12-28 04:35",
+        "importance": "featured",
+        "tags": [
+          "移民政策",
+          "行政令",
+          "索马里"
+        ]
+      },
+      {
         "id": "8ccddbd2c51b",
         "category": "politics_business",
-        "title_zh": "AI 不再等你提问：主动发起交互的新时代到来",
-        "summary_zh": "生成式 AI 兴起初期，几乎每次交互都由人类发起；如今 AI 正越来越多地主动开启对话。它已足够聪明、也足够了解用户，能预判需求，从而更有用，但也可能更具侵入性。作者称其 AI 智能体已在儿子申请高中时提示相关会议与截止日期，并主动给出选题建议。",
+        "title_zh": "AI 不再等人提问，开始主动发起对话",
+        "summary_zh": "生成式 AI 兴起数年来，几乎每次交互都由人类发起，而如今 AI 正越来越多地主动开启对话。文章指出，AI 已足够聪明、也足够了解用户，能够预判需求，这可能让它更有用，也更具侵入性；作者的 AI 代理已开始主动提醒会议、截止日期并推荐选题。",
         "title_en": "AI is done waiting for your prompts, heralding a new era",
         "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-27T13:55:38Z",
-        "summary_en": "For years, humans initiated nearly every interaction with generative AI; increasingly, AI is the one starting the conversation. It is smart enough and knows enough about us to anticipate what we want or need -- making it more useful but potentially more intrusive. The author's own AI agents now flag deadlines, meetings and suggest story ideas.",
+        "summary_en": "After years in which humans initiated nearly every generative AI interaction, AI systems are increasingly starting the conversation, anticipating what users might want or need. That could make them considerably more useful but also more intrusive, the author writes, citing agents that proactively flag meetings, deadlines and story ideas.",
         "published_cst": "12-27 21:55",
-        "importance": "headline",
-        "tags": [
-          "AI 智能体",
-          "科技趋势"
-        ]
-      },
-      {
-        "id": "876fce119557",
-        "category": "politics_business",
-        "title_zh": "2026 年癌症治疗迎突破 癌症疫苗成新前沿",
-        "summary_zh": "制药行业 2026 年在多种致命癌症的新药与疫苗研发上取得显著进展，既为患者带来新希望，也为投资者创造机会。癌症疫苗成为有前景的前沿：借助人体免疫系统对抗肿瘤或降低复发风险，个性化与「现成」版本均在推进。Moderna 与默沙东的个性化 mRNA 癌症疫苗被视为年度最大突破。",
-        "title_en": "Cancer treatments leapt forward in 2026",
-        "url": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
-        "source_id": "axios",
-        "source_name": "Axios",
-        "published_at": "2026-12-27T14:05:22Z",
-        "summary_en": "Pharma made major strides in 2026, developing new medicines and vaccines against some of the deadliest cancers, offering fresh hope to patients and opportunities to investors. Cancer vaccines -- both personalized and \"off-the-shelf\" -- are emerging as a promising frontier, and Moderna and Merck's personalized mRNA vaccine is arguably the year's biggest breakthrough.",
-        "published_cst": "12-27 22:05",
         "importance": "featured",
         "tags": [
-          "生物医药",
-          "癌症疫苗",
-          "投资"
+          "人工智能",
+          "AI 代理",
+          "科技趋势"
         ]
       },
       {
         "id": "22c6d9eee6c6",
         "category": "politics_business",
-        "title_zh": "中期选举失利后 共和党女性议员抨击党内「男人俱乐部」",
-        "summary_zh": "共和党女性正质疑本党对推举与提拔女性议员的支持：下届国会共和党女性人数降至 2019 年以来最低。中期选举中共和党女性承担了不成比例的损失，民主党明年女性议员数将创纪录。多名共和党女议员向 Axios 表示，不满不只是人数减少，更在于担任要职者太少，并称党内建制派领导层仍是「男人俱乐部」。",
+        "title_zh": "中期选举失利后，共和党女议员人数降至 2019 年来最低",
+        "summary_zh": "数据显示，共和党女性在中期选举中承担了不成比例的损失，其在国会的席位数将降至 2019 年以来最低；而民主党明年将迎来创纪录数量的女性议员。多位共和党女议员向 Axios 表达对人数缩水、担任权力职位者寥寥的不满，称党内建制派领导层仍是「男权俱乐部」。",
         "title_en": "GOP women call out \"boys' club\" after midterm losses",
         "url": "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-27T14:01:49Z",
-        "summary_en": "Republican women are questioning their party's commitment to electing and elevating female lawmakers as their ranks in Congress shrink to the lowest level since 2019. They bore a disproportionate share of the GOP's midterm losses while Democrats will have a record number of women in Congress, and several told Axios too few hold positions of power.",
+        "summary_en": "Republican women bore a disproportionate share of the GOP's midterm losses, with their numbers in Congress falling to the lowest since 2019 while Democrats head toward a record number of women. Several lawmakers told Axios the party's leadership remains a 'little boys' club' that marginalizes strong women.",
         "published_cst": "12-27 22:01",
         "importance": "featured",
         "tags": [
@@ -125,54 +164,92 @@
     ],
     "tech": [
       {
+        "id": "7f5263816587",
+        "category": "tech",
+        "title_zh": "特朗普警告共和党：芯片出口管制法案或引爆台海冲突",
+        "summary_zh": "据 TechCrunch 报道，代表特朗普发出的信息警告国会共和党人，新的芯片出口管制「可能最终字面意义上引发第三次世界大战」，并称该法案将使对台湾的攻击「不可避免」。这一表态凸显芯片出口政策已成为美国内政与对华科技竞争的交锋点，也为相关立法前景增添变数。",
+        "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-27T22:15:00Z",
+        "summary_en": "A message sent on behalf of President Trump warned congressional Republicans that new chip export controls could \"end up, literally, in World War III\" and that the bill would make an attack on Taiwan \"inevitable.\" The warning underscores how export policy has become a flashpoint in Washington's tech standoff with China.",
+        "published_cst": "12-28 06:15",
+        "importance": "headline",
+        "tags": [
+          "芯片出口管制",
+          "美国政策",
+          "地缘政治"
+        ]
+      },
+      {
+        "id": "20ffc8394e14",
+        "category": "tech",
+        "title_zh": "Google 为 Gemini 加装护栏，防止其削弱加密算法",
+        "summary_zh": "Google 表示正在为 Gemini 模型添加防护机制，防止该模型被用于削弱密码学与加密算法。TechCrunch 指出，以安全为由限制 AI 模型能力，对科技公司而言是一个颇为棘手的决定。此举反映前沿模型在网络安全等双用途能力上正面临更严格的产品层约束。",
+        "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-27T19:32:22Z",
+        "summary_en": "Google said it is adding guardrails to prevent its Gemini model from weakening cryptography, TechCrunch reported. The move comes as tech companies weigh restricting AI model capabilities in the name of safety -- a decision the report describes as a fraught one given dual-use cyber risks.",
+        "published_cst": "12-28 03:32",
+        "importance": "headline",
+        "tags": [
+          "Gemini",
+          "AI 安全",
+          "加密"
+        ]
+      },
+      {
         "id": "c35754e170ee",
         "category": "tech",
-        "title_zh": "亚太年末网络安全警戒升级，支付业遭疑似 AI 辅助攻击",
-        "summary_zh": "亚太地区在 2026 年末进入高度网络安全警戒状态：一起疑似由 AI 辅助实施的攻击波及中国支付行业，同时区域内接连发生多起数据泄露事件，数百万人的个人信息面临风险。报道将 AI 辅助攻击与大规模数据泄露并列为年末主要威胁，反映该地区支付与数据基础设施的安全压力正在上升。",
+        "title_zh": "亚太网络安全警报升级：疑似 AI 辅助攻击波及中国支付业",
+        "summary_zh": "TechCrunch 报道称，亚太地区以高网络安全警戒状态结束 2026 年：一起疑似由 AI 辅助的攻击波及中国支付行业，同时区域内一连串数据泄露事件令数百万人的个人信息面临风险。事件凸显外界对 AI 被用于发动攻击的担忧，以及支付与个人数据防护的薄弱环节。",
         "title_en": "Asia-Pacific ends 2026 on high cyber alert",
         "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-27T17:00:00Z",
-        "summary_en": "The Asia-Pacific region is ending 2026 on high cyber alert. A suspected AI-assisted attack hit China's payment sector, while a string of data breaches exposed the personal information of millions of people across the region.",
+        "summary_en": "Asia-Pacific closed 2026 on high cyber alert as a suspected AI-assisted attack hit China's payment sector, TechCrunch reported. A string of data breaches across the region also put millions of people's personal information at risk, highlighting concerns about AI-enabled attacks.",
         "published_cst": "12-28 01:00",
-        "importance": "headline",
+        "importance": "featured",
         "tags": [
           "网络安全",
-          "亚太",
+          "AI 攻击",
           "数据泄露"
         ]
       },
       {
         "id": "acb1203b68e3",
         "category": "tech",
-        "title_zh": "Vodafone 遭网络攻击，称部分客户有限信息受影响",
-        "summary_zh": "移动运营商 Vodafone 宣布，12 月 22 日遭遇的一次网络攻击导致「部分客户的有限信息」被泄露。公司以「有限信息」界定此次事件的影响范围，但未在披露中给出具体受影响客户数量或数据类型。这是年末又一宗针对电信运营商的网络安全事件。",
+        "title_zh": "Vodafone 证实遭网络攻击，部分客户有限信息受影响",
+        "summary_zh": "移动运营商 Vodafone 宣布，12 月 22 日发生的一起网络攻击波及「部分客户的有限信息」。公司未披露受影响客户数量与数据类型。此事与同期亚太地区多起数据泄露事件叠加，令市场对电信等基础设施企业的安全防护更为关注。",
         "title_en": "Vodafone says cyberattack affected ‘limited information about some customers’",
         "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-27T17:18:49Z",
-        "summary_en": "Mobile carrier Vodafone said a cyberattack on December 22 compromised \"limited information about some customers.\" The company did not disclose further details in the announcement, making it the latest in a run of telecom security incidents at year-end.",
+        "summary_en": "Mobile carrier Vodafone said a cyberattack on December 22 compromised \"limited information about some customers.\" The company did not specify how many customers or what data was affected, adding to regional scrutiny of telecom security.",
         "published_cst": "12-28 01:18",
         "importance": "featured",
         "tags": [
-          "网络安全",
-          "电信",
-          "Vodafone"
+          "Vodafone",
+          "网络攻击",
+          "电信安全"
         ]
       },
       {
         "id": "8f6a8caeaae5",
         "category": "tech",
-        "title_zh": "中国电动车为何成为美国的「生存级威胁」",
-        "summary_zh": "The Verge 刊发长篇对谈并分析中国电动车产业对美国的冲击。受访者 Michael Dunne 是《Popular Mechanics》传奇汽车间谍 Jim Dunne 之子，在底特律长大，曾随父亲驾「接应车」搜寻伪装测试车；他大学学习中文后迁居中国，长期近距离观察全球汽车业转型。",
+        "title_zh": "The Verge 长文：中国电动车如何成美国生存性威胁",
+        "summary_zh": "The Verge 刊发长文，以长期近距离观察全球汽车业的 Michael Dunne 为线索，讲述中国电动车产业如何逐步演变为美国汽车业的「生存性威胁」。文章结合其在底特律的成长背景与赴华学习、工作的经历，还原这场产业转型的一线视角。",
         "title_en": "How China’s EVs became an existential threat to the US",
         "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
         "source_id": "the_verge",
         "source_name": "The Verge",
         "published_at": "2026-12-27T12:00:00Z",
-        "summary_en": "The Verge examines how China's EV industry became an existential threat to the US auto sector. The piece centers on Michael Dunne, son of legendary Popular Mechanics car spy Jim Dunne, who grew up in Detroit chasing camouflaged prototypes before moving to China.",
+        "summary_en": "The Verge profiles Michael Dunne, a longtime close-range observer of the global auto industry, on how China's electric vehicles became an existential threat to the US car industry. The piece draws on his Detroit upbringing and years spent in China to trace the transformation.",
         "published_cst": "12-27 20:00",
         "importance": "featured",
         "tags": [
@@ -184,117 +261,155 @@
       {
         "id": "6de3175d0fe4",
         "category": "tech",
-        "title_zh": "创作者经济降温：多数网红财务前景急剧恶化",
-        "summary_zh": "TechCrunch 报道指出，网红（influencer）群体正经历艰难时期：大多数网红的财务前景出现急剧下滑。报道将这一变化概括为创作者经济的整体性降温，但未披露具体收入降幅或受影响人数。",
+        "title_zh": "报道：多数网红收入前景急剧恶化",
+        "summary_zh": "TechCrunch 报道称，多数网红（influencers）的财务前景出现急剧下滑，创作者经济的变现环境明显转冷。报道将这一变化描述为对其收入预期的显著打击，与此前关于创作者经济高速增长的普遍预期形成反差。",
         "title_en": "It’s a tough time for influencers",
         "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-26T20:56:38Z",
-        "summary_en": "TechCrunch reports that influencers are facing a difficult stretch, with a sharp downturn in the financial prospects for most of them. The piece frames the shift as a broad cooling across the creator economy.",
+        "summary_en": "TechCrunch reports that there has been a sharp downturn in the financial prospects for most influencers. The piece signals a materially tougher environment for the creator economy.",
         "published_cst": "12-27 04:56",
         "importance": "featured",
         "tags": [
           "创作者经济",
           "网红",
-          "行业趋势"
+          "变现"
         ]
       },
       {
         "id": "29ef58278431",
         "category": "tech",
-        "title_zh": "TechCrunch 公布 Disrupt 创业竞技场 200 强名单",
-        "summary_zh": "TechCrunch 的 Startup Battlefield 创业竞赛每年吸引数千名申请者，现已公布消费、教育科技与社会影响三个赛道的 Startup Battlefield 200 入选企业完整名单，并逐家说明其技术或模式上的特别之处。这是观察早期创投方向的一份年度样本。",
+        "title_zh": "TechCrunch 公布创业赛事 200 强消费与教育科技名单",
+        "summary_zh": "TechCrunch 年度路演赛事 Startup Battlefield 每年吸引数千个项目申请。此次公布的是消费、教育科技与社会影响力赛道入选 Startup Battlefield 200 的完整名单，并逐一说明每家入选公司的独特之处，可作为观察早期创业方向的参考。",
         "title_en": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
         "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-27T16:00:00Z",
-        "summary_en": "TechCrunch's Startup Battlefield pitch contest draws thousands of applicants each year. The publication published the full list of its 200 selectees in the consumer, edtech, and social impact tracks, along with notes on what makes each startup stand out.",
+        "summary_en": "TechCrunch published the full list of consumer, edtech and social impact startups selected for Startup Battlefield 200, drawn from thousands of applicants to its annual pitch contest. Each selectee comes with a note on what makes it stand out.",
         "published_cst": "12-28 00:00",
         "importance": "featured",
         "tags": [
-          "创投",
-          "初创企业",
-          "教育科技"
+          "创业投资",
+          "Startup Battlefield",
+          "初创公司"
         ]
       }
     ],
     "markets": [
       {
-        "id": "a65d74756b01",
+        "id": "6ed95ab6bdec",
         "category": "markets",
-        "title_zh": "圣诞行情预期与芯片出口担忧交织 关注科技以外机会",
-        "summary_zh": "美股年末「圣诞老人行情」的期待正与芯片出口担忧相互碰撞。CNBC 投资组合评论指出，华尔街仍希望年底出现反弹，而其策略持续在科技板块之外寻找机会，以分散配置风险。",
-        "title_en": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-        "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-        "source_id": "cnbc_top",
-        "source_name": "CNBC Top News",
-        "published_at": "2026-12-27T14:17:41Z",
-        "summary_en": "Wall Street is still hoping for a year-end Santa Claus rally, even as chip export concerns weigh on sentiment. CNBC's portfolio commentary says the strategy continues to look for opportunities outside of tech.",
-        "published_cst": "12-27 22:17",
+        "title_zh": "特朗普称美联储是美国“最危险敌人” 呼吁降息",
+        "summary_zh": "特朗普公开称，美联储而非中国、俄罗斯或其他任何国家，才是美国“最大且最危险的敌人”，并呼吁降低利率。该表态发布在 2026 年最后一个交易周前，市场关注其对货币政策预期的影响。",
+        "title_en": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+        "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+        "source_id": "cnbc_markets",
+        "source_name": "CNBC Markets",
+        "published_at": "2026-12-28T02:29:02Z",
+        "summary_en": "Trump said the Federal Reserve, not China, Russia or anyone else, is \"our Country's biggest and most dangerous enemy,\" and called for lower interest rates. The remarks put central-bank policy back in focus ahead of the final trading week of 2026.",
+        "published_cst": "12-28 10:29",
         "importance": "headline",
         "tags": [
-          "美股",
-          "年末行情",
-          "芯片出口"
+          "美联储",
+          "特朗普",
+          "利率"
         ]
       },
       {
-        "id": "3e574308b248",
+        "id": "514c3d97ccfd",
         "category": "markets",
-        "title_zh": "中国仿款车施压 西方车企陷入两线作战",
-        "summary_zh": "CNBC 报道称，中国外观相似的车型正迫使西方车企在两条战线上应战：比亚迪就路虎卫士的设计权在英国发起挑战，而奇瑞 Jaecoo 7 因外形酷似揽胜极光，已登顶英国新车销量榜。",
-        "title_en": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-        "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+        "title_zh": "美股期货下跌 年末最后交易周通胀忧虑升温",
+        "summary_zh": "美股股指期货在 2026 年最后一个交易周前走低，通胀担忧持续压制美国市场情绪。与此同时，一项旨在收紧对华技术限制的立法可能加剧全球两大经济体之间的紧张关系，成为投资者关注的政策风险。",
+        "title_en": "Stock futures fall ahead of final trading week of 2026: Live updates",
+        "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-27T06:00:01Z",
-        "summary_en": "Chinese lookalike models are forcing Western automakers to fight on two fronts, CNBC reports. BYD is challenging U.K. design rights for the Land Rover Defender, while Chery's Jaecoo 7, which resembles the Evoque, has topped Britain's new-car charts.",
-        "published_cst": "12-27 14:00",
-        "importance": "featured",
+        "published_at": "2026-12-28T06:07:27Z",
+        "summary_en": "U.S. stock futures fell ahead of the final trading week of 2026, with inflation worries continuing to weigh on the market. Legislation to tighten tech curbs on China could also stoke tensions between the world's two largest economies.",
+        "published_cst": "12-28 14:07",
+        "importance": "headline",
         "tags": [
-          "汽车",
-          "知识产权",
-          "中欧竞争"
+          "美股期货",
+          "通胀",
+          "中美科技"
         ]
       },
       {
-        "id": "0fed134e3572",
+        "id": "4633a6860aaa",
         "category": "markets",
-        "title_zh": "伊朗原子能机构主席：核活动强于以往 无意接受核查",
-        "summary_zh": "伊朗原子能组织主席表示，伊朗的核活动「比以往更强」，并称伊朗没有计划允许国际核查人员入境。该表态意味着外部对伊朗核计划的监督仍将受限，相关地缘风险持续存在。",
-        "title_en": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-        "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+        "title_zh": "特朗普称将让芯片出口管制法案自动成法",
+        "summary_zh": "特朗普表示将不签署而允许出口管制法案生效。根据规则，若他在收到法案后 10 天内既不签署也不否决，该芯片出口法案将自动成为法律。此举涉及美国芯片出口管制安排，可能影响相关科技与半导体贸易。",
+        "title_en": "Trump says he will let export-control bill become law without his signature",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-27T13:42:06Z",
-        "summary_en": "The head of Iran's Atomic Energy Organization said the country's nuclear activities are 'stronger than before' and that Tehran has no plans to allow in international inspectors. The remarks suggest outside oversight of Iran's nuclear program will remain limited.",
-        "published_cst": "12-27 21:42",
+        "published_at": "2026-12-27T22:58:31Z",
+        "summary_en": "Trump said he will let an export-control bill become law without his signature. Under the rules, if he neither signs nor vetoes the legislation within 10 days of receiving it, the chip export bill automatically becomes law.",
+        "published_cst": "12-28 06:58",
         "importance": "featured",
         "tags": [
-          "伊朗",
-          "核问题",
-          "地缘风险"
+          "出口管制",
+          "芯片",
+          "立法"
         ]
       },
       {
-        "id": "7f774d465e2a",
+        "id": "259675d435d8",
         "category": "markets",
-        "title_zh": "真主党称一军事指挥官在以色列空袭中身亡",
-        "summary_zh": "真主党表示，其军事指挥官 Abu Issa（本名 Mohammed Ali Sharf）在以色列对黎巴嫩山地区的空袭中身亡。事件发生在以黎边境紧张局势延续之际，市场关注地区风险是否进一步升温。",
-        "title_en": "Israeli military kills Hezbollah commander, group says",
-        "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+        "title_zh": "美股本周焦点：美联储 12 月会议纪要",
+        "summary_zh": "CNBC 在展望未来一周美股时指出，美联储 12 月会议纪要将是主要事件。投资者将关注纪要释放的政策信号，以判断美联储的利率路径与政策立场，年末最后交易周的市场表现同样受到关注。",
+        "title_en": "2 big things we're watching in the stock market in the week ahead",
+        "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-27T07:53:10Z",
-        "summary_en": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon. The killing comes amid continuing tensions along the Israel-Lebanon front.",
-        "published_cst": "12-27 15:53",
+        "published_at": "2026-12-27T22:30:10Z",
+        "summary_en": "CNBC said the Federal Reserve's December meeting minutes are the main event for the stock market in the week ahead. Investors will watch the release for clues on the policy outlook.",
+        "published_cst": "12-28 06:30",
         "importance": "featured",
         "tags": [
-          "中东局势",
-          "以色列",
-          "地缘风险"
+          "美联储",
+          "会议纪要",
+          "美股"
+        ]
+      },
+      {
+        "id": "8ee457a03d62",
+        "category": "markets",
+        "title_zh": "新加坡起诉英伟达前客户 Megaspeed 涉 1.62 亿美元犯罪所得",
+        "summary_zh": "新加坡对英伟达前客户 Megaspeed 提出指控，指其涉嫌共谋转移 576 台搭载英伟达芯片的服务器，价值 1.6184 亿美元，检方称这些服务器属于犯罪所得。案件涉及约 1.62 亿美元涉嫌犯罪收益。",
+        "title_en": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-28T04:04:59Z",
+        "summary_en": "Singapore charged Megaspeed, a former Nvidia customer, over alleged criminal proceeds. Prosecutors accuse the company of conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that they allege were proceeds of crime.",
+        "published_cst": "12-28 12:04",
+        "importance": "featured",
+        "tags": [
+          "英伟达",
+          "新加坡",
+          "司法"
+        ]
+      },
+      {
+        "id": "5904e8c3acb1",
+        "category": "markets",
+        "title_zh": "全球超级富豪 2027 年投资转向：选择性押注 AI",
+        "summary_zh": "全球最富有的投资者在 2027 年对 AI 投资变得更加挑剔，同时私募信贷引发观点分歧。报道显示，超级富豪正在调整配置策略，在 AI 这一热门领域中有选择地下注。",
+        "title_en": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+        "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-28T06:00:01Z",
+        "summary_en": "The world's wealthiest investors are becoming more selective on AI bets for 2027, while private credit is dividing opinion, CNBC reported. The shift highlights a more discriminating approach to major investment themes among the super rich.",
+        "published_cst": "12-28 14:00",
+        "importance": "featured",
+        "tags": [
+          "AI 投资",
+          "私募信贷",
+          "富豪"
         ]
       }
     ]
