@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T04:38:51+08:00",
+  "llm_provider": "anthropic",
+  "llm_model": "claude-3-5-haiku-latest",
+  "source_status": [
+    {
+      "source_id": "axios",
+      "source_name": "Axios",
+      "category": "politics_business",
+      "ok": true,
+      "fetched_count": 100,
+      "error": ""
+    },
+    {
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 20,
+      "error": ""
+    },
+    {
+      "source_id": "the_verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 10,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_markets",
+      "source_name": "CNBC Markets",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_top",
+      "source_name": "CNBC Top News",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    }
+  ],
+  "categories": {
+    "politics_business": [
+      {
+        "id": "9958bb0b9913",
+        "category": "politics_business",
+        "title_zh": "安理会五常仅美国孤军 英法俄中同批对古巴动武",
+        "summary_zh": "联合国安理会紧急会议上，英法加入俄中行列，拒绝接受华盛顿对周一美国空袭古巴的理由；法俄中明确指该行动违反国际法，即将卸任的秘书长古特雷斯亦持同样判断，并警告军事行动可能「释放无人预期的后果」。美国常驻联合国代表则抨击批评者，美国在五常中陷入孤立。",
+        "title_en": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+        "url": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-29T19:30:26Z",
+        "summary_en": "At an emergency UN Security Council meeting, Britain and France joined Russia and China in rejecting Washington's justification for Monday's U.S. strikes on Cuba. France, Russia and China called the attack a violation of international law, as did outgoing UN Secretary-General António Guterres, who warned military action can unleash unintended consequences. The U.S. stood alone among the five permanent members.",
+        "published_cst": "12-30 03:30",
+        "importance": "headline",
+        "tags": [
+          "古巴",
+          "联合国",
+          "美国外交"
+        ]
+      },
+      {
+        "id": "8d5935e400fe",
+        "category": "politics_business",
+        "title_zh": "AI 五巨头 CEO 将于 2 月 9 日出席众议院听证",
+        "summary_zh": "众议院能源和商业委员会候任主席帕隆（民主党，新泽西州）宣布，Anthropic 的 Amodei、OpenAI 的 Altman、Meta 的扎克伯格、马斯克与谷歌的皮查伊将于 2 月就 AI 议题作证。帕隆称美国民众要求国会为 AI 划定规则，他准备推出有力且可执行的护栏；此举也是他反击党内另设 AI 特别委员会的做法。",
+        "title_en": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+        "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-29T15:57:08Z",
+        "summary_en": "Incoming House Energy and Commerce chair Frank Pallone announced that Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify on AI at a Feb. 9 hearing. Pallone said Congress is ready to deliver strong, enforceable guardrails, a move that also defends his jurisdiction against a proposed select committee on AI.",
+        "published_cst": "12-29 23:57",
+        "importance": "headline",
+        "tags": [
+          "AI 监管",
+          "国会听证",
+          "科技巨头"
+        ]
+      },
+      {
+        "id": "7266a6c71584",
+        "category": "politics_business",
+        "title_zh": "万斯将会晤以色列国安顾问 磋商伊朗下一步",
+        "summary_zh": "据两名直接知情的美国消息人士，副总统万斯周二将在辛辛那提会晤以色列国家安全顾问阿隆，商讨伊朗战争走向。消息人士称，特朗普仍在考虑未来数周重启对伊朗的大规模作战行动；但他上周对 Axios 表示伊朗处境糟糕、自己不急于行动。特朗普与以色列新总理艾森科特上周在海湖庄园同意就伊朗启动战略磋商。",
+        "title_en": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+        "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-29T18:46:27Z",
+        "summary_en": "Vice President Vance is expected to meet Israeli national security adviser Nitzan Alon in Cincinnati on Tuesday to discuss the way forward in the Iran war. Sources say Trump is still weighing resuming major combat operations in Iran within weeks, though he told Axios he is in no rush. Trump and new Israeli PM Gadi Eisenkot agreed last week to convene strategic talks on Iran.",
+        "published_cst": "12-30 02:46",
+        "importance": "featured",
+        "tags": [
+          "伊朗",
+          "美以关系",
+          "白宫"
+        ]
+      },
+      {
+        "id": "0d1c05e7b832",
+        "category": "politics_business",
+        "title_zh": "民主党中期胜选后重推最高法院改革议程",
+        "summary_zh": "民主党重返国会掌权，为数年来遏制最高法院的努力注入新动力。公众对法院的信心已大幅下滑，而法院仍持续扩张自身与白宫权力，国会则让出监管影响力。密歇根州参议员斯洛特金等越来越多民主党人呼吁改革；新一届国会领导层表示将为大法官设立新约束，但能推进到何种程度仍不明朗。",
+        "title_en": "Democrats' Supreme Court reform push gains midterm momentum",
+        "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-29T10:40:06Z",
+        "summary_en": "Democrats' return to power in Congress is reviving a yearslong push to rein in the Supreme Court, whose public confidence has cratered even as it accumulates power. Senator Elissa Slotkin has joined a growing chorus of Democrats seeking reform, and incoming Hill leadership is signaling plans to erect new fences around the justices, though how far they can go remains unclear.",
+        "published_cst": "12-29 18:40",
+        "importance": "featured",
+        "tags": [
+          "最高法院",
+          "民主党",
+          "国会"
+        ]
+      },
+      {
+        "id": "07fa12f63f27",
+        "category": "politics_business",
+        "title_zh": "2027 年市场五大悬念：AI 投资热潮能否延续",
+        "summary_zh": "Axios 梳理 2027 年市场面对的五大待解问题，首要一问是 AI 投资热潮能否延续。科技投资已膨胀至美国 GDP 的 5% 以上，资金涌入数据中心、服务器与电力等配套。巴克莱数据显示，亚马逊、Alphabet、甲骨文、微软、Meta 与 SpaceX 明年资本开支预计达 1.4 万亿美元，2028 年升至 1.55 万亿美元。2026 年股市在 AI 交易的不确定性中震荡收官。",
+        "title_en": "Five key questions the market faces in 2027",
+        "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-29T10:10:08Z",
+        "summary_en": "Axios lays out five big questions for markets in 2027, led by whether the AI investment boom can continue. Tech investment has swelled to more than 5% of U.S. GDP, and Barclays expects $1.4 trillion in capital spending next year from Amazon, Alphabet, Oracle, Microsoft, Meta and SpaceX, rising to $1.55 trillion in 2028, after a wobbly 2026 for stocks.",
+        "published_cst": "12-29 18:10",
+        "importance": "featured",
+        "tags": [
+          "美股",
+          "AI 资本开支",
+          "2027 展望"
+        ]
+      },
+      {
+        "id": "cbbbcc75cc1d",
+        "category": "politics_business",
+        "title_zh": "Anthropic 未披露追踪工具曝光 引发 Claude 退订潮",
+        "summary_zh": "Anthropic 为防强大模型落入不当之手而启用的未披露数据追踪软件曝光后，安全主管、开发者与重度用户愤怒退订 Claude。公司随后关闭该工具，但已在科技与网络安全圈激起强烈反弹，CrowdStrike CEO 库尔茨评论称「信任积累如滴水，流失如山洪」。事件凸显 AI 企业在被要求核查用户使用方式的同时，正前所未有地接触客户电脑。",
+        "title_en": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+        "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-29T10:10:07Z",
+        "summary_en": "Security leaders, developers and power users are canceling Claude subscriptions after the discovery of undisclosed data-tracking software used by Anthropic in its push to keep models out of the wrong hands. The company has disabled the tool, but the uproar has already damaged trust, with CrowdStrike CEO George Kurtz warning that trust is earned in drips and lost in buckets.",
+        "published_cst": "12-29 18:10",
+        "importance": "featured",
+        "tags": [
+          "Anthropic",
+          "AI 隐私",
+          "用户信任"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "5f7be6b405c8",
+        "category": "tech",
+        "title_zh": "Anthropic 移除 Claude 静默扫描设备功能",
+        "summary_zh": "在遭到「间谍软件」指责后，Anthropic 从 Claude 桌面应用中移除一个未披露模块。该模块名为 \"Umber Finch\"，曾被用于静默收集部分用户设备信息；中国开发者 WildVariable 发现它对一台 PC 发起 153 项原生系统查询。事件凸显 AI 助手本地权限与隐私透明度的争议。",
+        "title_en": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-29T11:11:29Z",
+        "summary_en": "Anthropic has removed an undisclosed module from its Claude Desktop app that silently gathered information about some users' devices, following backlash that called the feature \"spyware.\" The \"Umber Finch\" module, uncovered by Chinese developer WildVariable, ran 153 native system queries on his PC. The episode highlights scrutiny of AI assistants' local device access.",
+        "published_cst": "12-29 19:11",
+        "importance": "headline",
+        "tags": [
+          "Anthropic",
+          "隐私争议",
+          "AI 助手"
+        ]
+      },
+      {
+        "id": "410813efb31a",
+        "category": "tech",
+        "title_zh": "索尼被曝用 PlayStation 个人数据训练 AI 数月",
+        "summary_zh": "索尼 12 月 26 日向 PlayStation 用户发出通知，更新隐私政策，允许其使用自动收集的账户个人数据训练 AI 系统。但 The Verge 指出，相关做法可能已持续数月，用户直到上周才被告知，引发对游戏平台数据合规与用户知情权的关注。",
+        "title_en": "PlayStation has been training AI on your personal data for months",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-29T13:57:14Z",
+        "summary_en": "Sony's updated privacy policy, notified to PlayStation owners as of December 26th, allows it to use personal data automatically collected from accounts to train AI systems. The Verge reports the practice may have been underway for months before users were told, raising questions about consent on gaming platforms.",
+        "published_cst": "12-29 21:57",
+        "importance": "headline",
+        "tags": [
+          "索尼",
+          "数据隐私",
+          "AI 训练"
+        ]
+      },
+      {
+        "id": "74533c66aa4e",
+        "category": "tech",
+        "title_zh": "投资人预测 2027 年 AI 使用更便宜、建设更贵",
+        "summary_zh": "AI 投资人与创始人对 2027 年作出预测：模型推理与使用成本继续下降，但基础设施建设投入更昂贵；行业将出现基础设施整合，前沿实验室的定价权承压，进而重塑 AI 公司的竞争方式与投资人的下注方向。",
+        "title_en": "AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-29T15:45:00Z",
+        "summary_en": "AI investors and founders predict that in 2027 intelligence will get cheaper to use while building it gets more expensive. They expect infrastructure consolidation and mounting pressure on frontier labs' pricing power, reshaping how AI companies compete and where investors place their next bets.",
+        "published_cst": "12-29 23:45",
+        "importance": "featured",
+        "tags": [
+          "AI 产业",
+          "成本趋势",
+          "创投"
+        ]
+      },
+      {
+        "id": "05ae997afa85",
+        "category": "tech",
+        "title_zh": "小鹏何小鹏：人形机器人三四年内利润超汽车",
+        "summary_zh": "小鹏汽车创始人兼 CEO 何小鹏对 TechCrunch 表示，预计公司的人形机器人业务将在三到四年内产生超过汽车业务的利润。该表态显示车企正把机器人视为新的增长引擎，但规模化量产与商业化能力仍待验证。",
+        "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-29T20:15:00Z",
+        "summary_en": "XPeng founder and CEO Xiaopeng He told TechCrunch he expects the company's humanoid robotics business to generate more profit than its automotive business within three to four years, signaling that automakers increasingly view robots as a new growth engine.",
+        "published_cst": "12-30 04:15",
+        "importance": "featured",
+        "tags": [
+          "小鹏",
+          "人形机器人",
+          "商业化"
+        ]
+      },
+      {
+        "id": "4ba18e54e15e",
+        "category": "tech",
+        "title_zh": "美国新一届国会将推进大科技与 AI 监管议程",
+        "summary_zh": "The Verge 梳理指出，民主党在 2026 年中期选举中围绕大科技与 AI 监管、问责与可负担性大打议题，其中包括 AI 数据中心推高电价的担忧。1 月 3 日新一届国会就职后，这些主张将首次获得落地机会。",
+        "title_en": "A guide to Congress’ big plans for Big Tech",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-29T13:00:00Z",
+        "summary_en": "Democrats campaigned hard in the 2026 midterms on Big Tech and AI regulation, accountability and affordability, including fears that AI data centers are driving up energy rates. When the new Congress is seated on January 3rd, they get a first chance to turn those pledges into legislation.",
+        "published_cst": "12-29 21:00",
+        "importance": "featured",
+        "tags": [
+          "科技监管",
+          "美国国会",
+          "AI 政策"
+        ]
+      },
+      {
+        "id": "1b541ee49c95",
+        "category": "tech",
+        "title_zh": "英伟达 2023 年以来最大手笔 AI 初创投资盘点",
+        "summary_zh": "过去几年，英伟达凭借膨胀的市值投资了 100 多家 AI 初创公司，覆盖 AI 实验室到机器人等方向。TechCrunch 梳理出这家半导体巨头自 2023 年以来的最大规模投资，反映其以资本构建围绕自身算力的生态布局。",
+        "title_en": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-29T16:05:00Z",
+        "summary_en": "Nvidia has used its ballooning fortunes to invest in more than 100 AI startups in recent years, from AI labs to robotics. TechCrunch ranks the semiconductor giant's largest investments since 2023, showing how capital is being deployed to build an ecosystem around its compute.",
+        "published_cst": "12-30 00:05",
+        "importance": "featured",
+        "tags": [
+          "英伟达",
+          "AI 投资",
+          "半导体"
+        ]
+      },
+      {
+        "id": "b693adb911cd",
+        "category": "tech",
+        "title_zh": "Claude 推出办公套件，被指走向职场流水线化",
+        "summary_zh": "The Verge 评测 Claude 的办公套件：在聊天机器人旁提供可共享文档的编辑器合乎逻辑，适合同步使用 Claude 的职场用户；但评测者在使用过程中感到某种「滑坡」式的不适，担忧工作产出被流水线化、内容趋于平庸。",
+        "title_en": "Claude’s office suite is a logical step toward workplace slopification",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-29T13:00:00Z",
+        "summary_en": "The Verge reviews Claude's office suite, saying a Google Docs-style workspace beside the chatbot makes sense for people who already use Claude at work. Yet the reviewer felt an uneasy slide toward homogenized, low-effort workplace output.",
+        "published_cst": "12-29 21:00",
+        "importance": "featured",
+        "tags": [
+          "Anthropic",
+          "办公软件",
+          "产品评测"
+        ]
+      },
+      {
+        "id": "81ccd875881b",
+        "category": "tech",
+        "title_zh": "Future Ventures 新基金继续押注高风险大目标",
+        "summary_zh": "Future Ventures 的 Steve Jurvetson 与 Maryanna Saenko 因早期投资 SpaceX 为出资人带来可观回报，如今希望入场者众多，但两人仍将新基金保持在较小规模，并投向原子级制造芯片、通用流感疫苗等大赌注。",
+        "title_en": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+        "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-29T19:44:30Z",
+        "summary_en": "Steve Jurvetson and Maryanna Saenko of Future Ventures have made their investors a lot of money, largely thanks to SpaceX. With plenty more people now wanting in, they are keeping the new fund small and pouring it into big swings like atom-made chips and a universal flu vaccine.",
+        "published_cst": "12-30 03:44",
+        "importance": "featured",
+        "tags": [
+          "创投",
+          "Future Ventures",
+          "SpaceX"
+        ]
+      }
+    ],
+    "markets": [
+      {
+        "id": "3e3d268b51fd",
+        "category": "markets",
+        "title_zh": "Google 称攻击者窃取两款 Gemini 模型代码",
+        "summary_zh": "Google 在披露文件中表示，上周一名攻击者利用员工凭证，从测试环境中窃取了两款热门 AI 模型的代码。事件涉及 Gemini 系列模型，公司已就此作出说明。该事件凸显头部 AI 企业模型代码作为核心知识产权，以及内部访问权限管理所面临的安全风险，可能引发市场对 AI 公司安全投入与防护能力的关注。",
+        "title_en": "Google says attacker stole code of Gemini AI models in cyber breach",
+        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-29T19:44:35Z",
+        "summary_en": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week. The disclosure highlights the security risks facing leading AI developers and the sensitivity of model code as intellectual property.",
+        "published_cst": "12-30 03:44",
+        "importance": "headline",
+        "tags": [
+          "Google",
+          "Gemini",
+          "网络安全"
+        ]
+      },
+      {
+        "id": "fe9ea5175717",
+        "category": "markets",
+        "title_zh": "众议院邀 Musk、Altman 等 AI 高管 2 月作证",
+        "summary_zh": "即将出任众议院能源和商业委员会主席的民主党议员 Frank Pallone 周二宣布，Musk、Amodei、Altman、Zuckerberg 等前沿 AI 企业 CEO 将于 2 月出席该委员会听证会。此举预示新一届国会对前沿 AI 的监管审查将升温，听证内容与后续立法取向值得关注。",
+        "title_en": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+        "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-29T19:01:43Z",
+        "summary_en": "Incoming House Energy and Commerce Chairman Frank Pallone said Tuesday that leading frontier AI CEOs -- Musk, Amodei, Altman and Zuckerberg -- would testify before his committee in February. The move signals heightened congressional scrutiny of artificial intelligence.",
+        "published_cst": "12-30 03:01",
+        "importance": "headline",
+        "tags": [
+          "AI 监管",
+          "美国国会",
+          "听证会"
+        ]
+      },
+      {
+        "id": "b4b3a0e6a2d7",
+        "category": "markets",
+        "title_zh": "中国隔夜买入逾 70 万吨美豆，逼近 2500 万吨目标",
+        "summary_zh": "据路透报道，中国隔夜买入逾 70 万公吨美国大豆，使其更接近完成年度采购承诺，逼近 2500 万吨的采购目标。采购节奏加快被视为中美农产品贸易履约进展，对美豆价格走势及美国农业州出口预期构成支撑。",
+        "title_en": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+        "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-29T12:53:48Z",
+        "summary_en": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer to fulfilling its annual commitment and a 25-million-ton purchase target. The buying is watched as a gauge of trade compliance and demand for U.S. crops.",
+        "published_cst": "12-29 20:53",
+        "importance": "featured",
+        "tags": [
+          "中美贸易",
+          "大豆",
+          "农产品"
+        ]
+      },
+      {
+        "id": "84cc7bbb5053",
+        "category": "markets",
+        "title_zh": "Moderna 上诉获胜，免付 13 亿美元专利和解金",
+        "summary_zh": "美国联邦巡回上诉法院推翻了特拉华州联邦法院此前认定相关法律不适用于 Moderna 的裁决，Moderna 因此无需在 Arbutus 专利和解中支付 13 亿美元。判决显著缓解公司现金压力，也是其股价当日异动的重要原因。",
+        "title_en": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
+        "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-29T18:32:46Z",
+        "summary_en": "The U.S. Court of Appeals for the Federal Circuit overturned a Delaware federal court ruling that the law did not apply to Moderna, sparing the company a $1.3 billion payment in an Arbutus patent settlement. The decision eases a major cash liability.",
+        "published_cst": "12-30 02:32",
+        "importance": "featured",
+        "tags": [
+          "Moderna",
+          "专利诉讼",
+          "个股"
+        ]
+      },
+      {
+        "id": "80232005c7ef",
+        "category": "markets",
+        "title_zh": "美航暂停古巴航线至 1 月 2 日，此前 FAA 发布禁令",
+        "summary_zh": "在袭击事件后美国联邦航空管理局（FAA）发布禁令的背景下，美国航空宣布至少暂停古巴航线至 1 月 2 日。该公司运营的美古航线数量多于任何一家美国航司，停飞将影响两地人员往来，并牵动旅行保险理赔与旅游需求。",
+        "title_en": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+        "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-29T11:19:30Z",
+        "summary_en": "American Airlines paused its Cuba flights until at least Jan. 2 after the FAA issued a post-attack ban. American operates more U.S.-Cuba flights than any other U.S. carrier, so the suspension disrupts a key route and related travel demand.",
+        "published_cst": "12-29 19:19",
+        "importance": "featured",
+        "tags": [
+          "航空",
+          "地缘政治",
+          "美国航空"
+        ]
+      },
+      {
+        "id": "9ecb38eb3831",
+        "category": "markets",
+        "title_zh": "八张图回顾 2026 年全球市场：伊朗战争与 AI 热潮",
+        "summary_zh": "CNBC 以八张图表回顾 2026 年全球市场：从原油、航空燃油到英伟达、黄金和政府债券，伊朗战争与 AI 热潮共同重塑了资产定价逻辑。报道梳理了能源冲击、AI 资本开支与避险需求如何主导全年走势。",
+        "title_en": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+        "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-29T12:03:33Z",
+        "summary_en": "Eight charts trace how the Iran war and the AI boom reshaped global markets in 2026, from oil and jet fuel to Nvidia, gold and government bonds. The review shows how an energy shock and AI-driven capital spending dominated asset prices.",
+        "published_cst": "12-29 20:03",
+        "importance": "featured",
+        "tags": [
+          "全球市场",
+          "年度回顾",
+          "AI 与能源"
+        ]
+      }
+    ]
+  }
+}
