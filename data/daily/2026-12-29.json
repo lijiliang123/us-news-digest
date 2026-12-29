@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T07:12:21+08:00",
+  "generated_at": "2026-12-29T15:53:47+08:00",
   "llm_provider": "anthropic",
   "llm_model": "claude-3-5-haiku-latest",
   "source_status": [
@@ -50,14 +50,14 @@
       {
         "id": "3bfeea8a5d45",
         "category": "politics_business",
-        "title_zh": "特朗普下令对古巴攻击无人机设施实施精确打击",
-        "summary_zh": "特朗普周一凌晨在 Truth Social 宣布，美军 F-35 战机摧毁古巴 4 处设施，包括哈瓦那港的军事设施与海军船厂，称古巴在此建造、组装并测试可威胁美国的水陆攻击无人机。国防部长赫格塞思确认共打击 4 个目标。此举被视为美国施压推翻古巴共产党政权的重大--但目前仍属有限--的升级。",
+        "title_zh": "特朗普下令对古巴无人机设施实施“精准打击”",
+        "summary_zh": "特朗普在 Truth Social 宣布，美军 F-35 战机摧毁古巴 4 处设施，包括哈瓦那港的军事设施与海军船厂，称其用于组装可威胁美国的攻击型无人机。这是美国施压推翻古巴政权行动中一次显著但迄今有限的升级。Axios 早在 5 月即报道美方掌握相关情报。",
         "title_en": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
         "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-28T09:03:20Z",
-        "summary_en": "President Trump announced early Monday that U.S. F-35 jets destroyed four Cuban facilities, including the military facility and naval shipyard at Havana's port, where Cuba allegedly built and tested attack drones. Defense Secretary Pete Hegseth confirmed four targets were struck, marking a significant but so far limited escalation in Washington's pressure campaign against Cuba's communist regime.",
+        "summary_en": "President Trump said U.S. F-35 jets destroyed four Cuban facilities, including a military facility and naval shipyard at Havana's port, that he alleged housed attack drone assembly. It marks a significant but so far limited escalation in Washington's pressure campaign against Cuba's weakened communist regime.",
         "published_cst": "12-28 17:03",
         "importance": "headline",
         "tags": [
@@ -69,52 +69,71 @@
       {
         "id": "8ecf0bc62fea",
         "category": "politics_business",
-        "title_zh": "古巴宣布与美国断交，称袭击完全无理",
-        "summary_zh": "古巴总统迪亚斯-卡内尔周一宣布与美国断绝外交关系，称美方空袭是“有限但完全无理的攻击”，美方所用借口“纯属诽谤与虚假”，古巴从未也不会发展用于攻击美国领土的进攻性武器。他表示古巴将采取一切合法措施自卫，但希望“避免军事升级”。外长罗德里格斯也作出回应。",
+        "title_zh": "古巴宣布与美国断交，称袭击“完全无理”",
+        "summary_zh": "古巴总统迪亚斯-卡内尔宣布与美国断绝外交关系，称美方袭击“完全无理”，指其借口“完全是诽谤和虚假”，强调古巴从未研发也不会研发攻击美国领土的进攻性武器。他表示将采取一切合法措施自卫，但希望避免军事升级。古巴外长罗德里格斯也作出回应。",
         "title_en": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
         "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-28T14:47:52Z",
-        "summary_en": "Cuban President Miguel Díaz-Canel said Monday that Havana is severing diplomatic ties with Washington, calling the U.S. airstrikes a limited but completely unjustified attack. He denied Cuba has acquired or developed offensive weapons aimed at U.S. territory and said he wants to prevent a military escalation.",
+        "summary_en": "Cuban President Miguel Díaz-Canel said Havana is severing diplomatic ties with Washington, calling the strikes a 'completely unjustified attack' built on a 'slanderous and false' pretext. He said Cuba has not developed offensive weapons and wants to prevent a military escalation.",
         "published_cst": "12-28 22:47",
         "importance": "headline",
         "tags": [
           "古巴",
-          "外交关系",
-          "美国"
+          "外交",
+          "美古关系"
         ]
       },
       {
         "id": "bb6d7cab36a3",
         "category": "politics_business",
-        "title_zh": "特朗普称已通报国会，议员质疑古巴打击授权",
-        "summary_zh": "特朗普周一称事前已告知国会，并强调行政部门有权“做必须做的事来保护国家”，引发外界对总统战争权力边界的追问。但“八人帮”多名两党议员对是否事先获得通报提出异议，凸显白宫与国会在对外动武授权问题上的分歧。",
+        "title_zh": "特朗普与议员就古巴打击事前通报互相指责",
+        "summary_zh": "特朗普称国会在空袭前已获通报，但“八人帮”多名两党议员提出异议，引发对总统战争权力边界及国会在对外军事行动授权中角色的质疑。特朗普称“这是另一个分支，我们可以做必须做的事来保护国家”，并称保护美国“很简单”。",
         "title_en": "Trump, lawmakers clash over Cuba strike notifications",
         "url": "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-28T17:23:36Z",
-        "summary_en": "Trump and lawmakers clashed Monday over whether Congress was notified before the strikes on Cuba. The president insisted lawmakers were informed and that he can act to protect the country, while multiple members of the bipartisan Gang of Eight pushed back, raising questions about the limits of presidential war powers.",
+        "summary_en": "President Trump insisted Congress was notified before the Cuba strikes, but multiple members of the bipartisan Gang of Eight disputed that, renewing questions about the limits of presidential war powers and Congress's role in authorizing military action abroad.",
         "published_cst": "12-29 01:23",
         "importance": "featured",
         "tags": [
           "国会",
           "战争权力",
-          "特朗普"
+          "古巴"
+        ]
+      },
+      {
+        "id": "400e626dd232",
+        "category": "politics_business",
+        "title_zh": "民主党备好反击方案，拟用立法手段制约对古巴行动",
+        "summary_zh": "众议院议长人选杰弗里斯对党内议员称，必须“用尽一切可用工具”回应特朗普政府对古巴的打击。民主党将于 1 月 3 日重新掌控两院，新一届委员会主席正与参议院协调，下周可能就要求停止敌对行动、切断国防部相关地区行动经费等议案表决。",
+        "title_en": "Inside Democrats' game plan to fight Trump on Cuba",
+        "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-28T23:46:23Z",
+        "summary_en": "House Speaker-designate Hakeem Jeffries told Democrats they must 'use every single tool available' to respond to Trump's Cuba strikes. With Democrats taking both chambers on Jan. 3, committee chairs are weighing votes to end hostilities and cut funding for Pentagon operations in the region.",
+        "published_cst": "12-29 07:46",
+        "importance": "featured",
+        "tags": [
+          "民主党",
+          "国会",
+          "古巴"
         ]
       },
       {
         "id": "1d9dd85714d1",
         "category": "politics_business",
-        "title_zh": "中俄谴责美国对古巴动武，承诺支持哈瓦那",
-        "summary_zh": "中国与俄罗斯政府周一谴责美国对古巴无人机设施的打击，指其违反国际法、侵犯古巴主权与《联合国宪章》宗旨原则，中方表示将支持古巴。特朗普则在记者会上称，古巴让自己被用作外国势力从事间谍等活动的基地；报道指古巴长期为美国的地缘对手提供战略立足点。",
+        "title_zh": "中俄谴责美国打击古巴，承诺支持哈瓦那",
+        "summary_zh": "中国与俄罗斯政府谴责美国对古巴无人机设施的打击，称其违反国际法。中国外交部发言人称，美国再次对主权国家使用武力，严重违反国际法、古巴主权及联合国宪章宗旨和原则。特朗普则称古巴被用作外国势力“间谍和其他威胁活动的基地”。",
         "title_en": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
         "url": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-28T17:38:20Z",
-        "summary_en": "China and Russia roundly condemned Monday's U.S. strikes on Cuban drone facilities, calling them a violation of international law and Cuba's sovereignty, with Beijing pledging support for Havana. Trump said Cuba had allowed itself to be used as a base for espionage and other activities by foreign powers.",
+        "summary_en": "China and Russia condemned the U.S. strikes on Cuban drone facilities as violations of international law, with Beijing saying Washington again used force against a sovereign state. Trump countered that Cuba had allowed itself to serve as a base for foreign espionage and other menacing activities.",
         "published_cst": "12-29 01:38",
         "importance": "featured",
         "tags": [
@@ -126,39 +145,20 @@
       {
         "id": "59c987c31bea",
         "category": "politics_business",
-        "title_zh": "能源分析师质疑白宫所称古巴威胁美国能源",
-        "summary_zh": "美国常驻联合国代表沃尔兹在 X 上称，古巴无人机项目使炼油厂与“重要商业航道”面临风险，并以此辩护打击行动。但能源分析师认为风险很小：美国是全球最大液化天然气出口国，墨西哥湾水域约占美国原油产量的 15%，且拥有全美最集中的炼油设施。",
+        "title_zh": "能源分析师质疑白宫所称古巴威胁美国能源的说辞",
+        "summary_zh": "美方官员称古巴无人机项目威胁美国炼厂与“重要商业航道”，以此作为打击理由。但能源分析师认为风险很小：美国是全球最大液化天然气出口国，墨西哥湾沿岸航运确实靠近古巴，该海域约占美国原油产量 15%，并集中了全美最多炼厂。",
         "title_en": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
         "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-28T17:53:58Z",
-        "summary_en": "U.S. Ambassador to the UN Mike Waltz cited Cuba's drone program as a risk to refineries and vital shipping lanes to defend the strikes. Energy analysts see little threat, noting that Gulf Coast LNG and oil shipments pass near Cuban shores and Gulf waters hold roughly 15% of U.S. crude output.",
+        "summary_en": "Administration officials cited Cuba's alleged drone threat to U.S. refineries and shipping lanes, but energy analysts see little risk. The Gulf Coast accounts for about 15% of U.S. crude output and its largest refinery concentration, and many LNG export routes pass near Cuban waters.",
         "published_cst": "12-29 01:53",
         "importance": "featured",
         "tags": [
           "能源",
           "古巴",
-          "白宫"
-        ]
-      },
-      {
-        "id": "410a1e8d0d02",
-        "category": "politics_business",
-        "title_zh": "独家：2026 年多类仇恨犯罪上升，总体下降",
-        "summary_zh": "仇恨犯罪研究者布莱恩·莱文为 Axios 独家分析的 FBI 初步数据显示，今年 1 至 11 月警方共报告 9276 起仇恨犯罪，同比下降 9.1%；但针对穆斯林的事件上升 22.5% 至 234 起，为 2017 年以来同期最高，针对锡克教徒的事件上升 27.2% 至 206 起，创 2015 年有统计以来纪录。",
-        "title_en": "Exclusive: Hate crimes jump in multiple categories in 2026",
-        "url": "https://www.axios.com/2026/12/28/muslim-lds-sikh-hate-crimes-2026",
-        "source_id": "axios",
-        "source_name": "Axios",
-        "published_at": "2026-12-28T16:25:20Z",
-        "summary_en": "An analysis of preliminary 2026 FBI data shared exclusively with Axios found reported hate crimes fell 9.1% nationally to 9,276 from January through November. Yet anti-Muslim incidents rose 22.5% to 234, the highest for that period since 2017, and anti-Sikh cases jumped 27.2% to 206, a record.",
-        "published_cst": "12-29 00:25",
-        "importance": "featured",
-        "tags": [
-          "仇恨犯罪",
-          "FBI 数据",
-          "宗教少数群体"
+          "政策说辞"
         ]
       }
     ],
@@ -166,14 +166,14 @@
       {
         "id": "cff45173d541",
         "category": "tech",
-        "title_zh": "特朗普拒签 AI 芯片出口管制法案，但将允许其生效",
-        "summary_zh": "特朗普表示不会签署限制中国获取先进 AI 芯片的出口管制法案，但会允许其成为法律。他在 Truth Social 发文称该立法「方向错误」，将「严重损害」美中关系。CNBC 早前报道了这一决定。",
+        "title_zh": "特朗普拒签强化 AI 芯片出口管制法案，仍放行成法",
+        "summary_zh": "特朗普在 Truth Social 发文称，他不会签署限制中国获取先进 AI 芯片的出口管制法案，认为该立法「方向错误」，并将「严重损害美中关系」；但据 CNBC 报道，他仍允许法案在不经签署的情况下成为法律。这意味着出口管制条款将照常生效，同时暴露白宫内部在对华芯片管制上的分歧。",
         "title_en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
         "source_id": "the_verge",
         "source_name": "The Verge",
         "published_at": "2026-12-28T15:13:10Z",
-        "summary_en": "President Donald Trump said he will not sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law. In a Truth Social post, he called the legislation \"misguided\" and said it would do \"serious damage\" to US-China relations.",
+        "summary_en": "President Trump said he will not sign an export control bill limiting China's access to advanced AI chips, calling it 'misguided' and warning of 'serious damage' to US-China relations. According to CNBC, he will nonetheless let the legislation become law, so the restrictions take effect.",
         "published_cst": "12-28 23:13",
         "importance": "headline",
         "tags": [
@@ -185,18 +185,18 @@
       {
         "id": "c5b4fb10fdee",
         "category": "tech",
-        "title_zh": "涉 Nvidia 芯片案，Megaspeed 在新加坡遭刑事指控",
-        "summary_zh": "新加坡已就 Megaspeed 涉嫌非法转运约 1.62 亿美元、内含 Nvidia 芯片的服务器提起刑事指控。该公司与 Nvidia 相关丑闻有关联，此案独立于美国的出口调查，公司将于 2 月下旬再次出庭。",
+        "title_zh": "涉英伟达芯片走私案，Megaspeed 遭新加坡刑事起诉",
+        "summary_zh": "新加坡已对与英伟达丑闻相关联的公司 Megaspeed 提起刑事指控，指其非法转运价值约 1.62 亿美元、装载英伟达芯片的服务器。该刑事案件独立于美国方面的出口调查，公司定于二月下旬再次出庭。",
         "title_en": "Megaspeed now faces criminal charges in Singapore",
         "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-28T21:24:37Z",
-        "summary_en": "Singapore has charged Megaspeed, the company tied to an Nvidia-related scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the US export investigation, and the company is due back in court in late February.",
+        "summary_en": "Singapore has charged Megaspeed, the company tied to an Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The criminal case is separate from a US export investigation, and the company is due back in court in late February.",
         "published_cst": "12-29 05:24",
         "importance": "headline",
         "tags": [
-          "Nvidia",
+          "英伟达",
           "出口管制",
           "新加坡"
         ]
@@ -204,109 +204,106 @@
       {
         "id": "d4272dc551eb",
         "category": "tech",
-        "title_zh": "施普林格·自然遭网络攻击，旗下网站停摆三天",
-        "summary_zh": "出版巨头施普林格·自然于 12 月 24 日检测到网络攻击，旗下 Nature、BioMed Central 等网站已连续三天无法访问。公司在周五的领英发文中称已「主动暂停部分系统」以调查这起网络安全事件。Bleeping Computer 报道了此事。",
+        "title_zh": "施普林格·自然遭网络攻击，旗下网站离线已三天",
+        "summary_zh": "出版方施普林格·自然旗下《自然》、BioMed Central 等网站在 12 月 24 日检测到网络攻击后，已连续三天无法访问。公司周五在 LinkedIn 表示，其在调查这起网络安全事件期间「主动暂停了部分系统」，目前未披露更多细节。",
         "title_en": "Springer Nature’s websites have been offline for days after a cyberattack",
         "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
         "source_id": "the_verge",
         "source_name": "The Verge",
         "published_at": "2026-12-28T15:46:39Z",
-        "summary_en": "Nature, BioMed Central and other Springer Nature websites have been offline for three days after the publisher detected a cyberattack on December 24th. Springer Nature said it \"proactively suspended some systems\" while it investigated the cybersecurity incident, per Bleeping Computer.",
+        "summary_en": "Springer Nature, the publisher behind Nature and BioMed Central, has had its websites offline for three days after detecting a cyberattack on December 24th. The company said in a LinkedIn post that it had 'proactively suspended some systems' while investigating the cybersecurity incident.",
         "published_cst": "12-28 23:46",
         "importance": "featured",
         "tags": [
           "网络安全",
-          "科研出版",
-          "攻击事件"
+          "学术出版"
         ]
       },
       {
         "id": "f1ea883f1206",
         "category": "tech",
-        "title_zh": "Perplexity 用猜词游戏衡量前沿 AI 模型能力",
-        "summary_zh": "Perplexity 提出一种衡量前沿 AI 模型能力的方法，形式类似猜词游戏，但实际操作并不像听起来那么简单。报道指出，如何准确评估模型能力边界仍是行业难题，这类测试也被置于 AI 可控性的讨论框架之中。",
+        "title_zh": "Perplexity 推猜词游戏，用来衡量前沿 AI 模型能力",
+        "summary_zh": "Perplexity 提出一种以猜词游戏为基础的方法，用于更准确地衡量前沿 AI 模型的能力。不过该公司也指出，这种测量方式并不像听起来那么简单，其价值在于为模型能力提供可量化的评估手段。",
         "title_en": "Can a word-guessing game keep AI under control?",
         "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-28T21:27:00Z",
-        "summary_en": "Perplexity is offering a way to accurately measure the capabilities of frontier AI models via something like a word-guessing game. The approach is not as simple as it sounds, and it feeds into wider questions about keeping advanced AI under control.",
+        "summary_en": "Perplexity is offering a word-guessing game as a way to accurately measure the capabilities of frontier AI models. The approach promises a quantifiable capability benchmark, but the company notes that measurement is not as simple as it sounds.",
         "published_cst": "12-29 05:27",
         "importance": "featured",
         "tags": [
           "Perplexity",
-          "AI 评测",
-          "前沿模型"
+          "AI 评测"
         ]
       },
       {
         "id": "20ef8f16fc8b",
         "category": "tech",
-        "title_zh": "当 OpenAI 替你发路线图：给 2027 年 AI 创业者的 5 条经验",
-        "summary_zh": "随着 OpenAI 与 Anthropic 不断扩张进入新市场，一位风险投资人和两位科技公司高管分享了 5 条经验，供希望在 2027 年保持竞争力并取得成功的 AI 创业公司创始人参考。",
+        "title_zh": "当 OpenAI 覆盖了你的路线图：给 AI 创始人的 5 条建议",
+        "summary_zh": "随着 OpenAI 和 Anthropic 不断扩张进入新市场，一家风投机构和两位科技高管向 TechCrunch 分享了 5 条经验，供 AI 初创公司创始人参考，以在 2027 年保持竞争力并取得成功。",
         "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
         "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-28T20:33:01Z",
-        "summary_en": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027. The advice centers on what founders should do when incumbents ship products that overlap with their roadmaps.",
+        "summary_en": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders trying to stay competitive and succeed in 2027. The framing is blunt: OpenAI can end up shipping the roadmap a startup had planned.",
         "published_cst": "12-29 04:33",
         "importance": "featured",
         "tags": [
-          "AI 创业",
-          "OpenAI",
-          "创投"
+          "AI 创投",
+          "初创公司"
         ]
       },
       {
         "id": "758f553da310",
         "category": "tech",
-        "title_zh": "AI 给 2027 年劳动者的「礼物」：更多待修补的安全漏洞",
-        "summary_zh": "AI 尚未带来就业末日，但正在挤压初级程序员的岗位，同时创造出大量「施工」式工作，并可能推高对网络安全防御人员的需求。TechCrunch 指出，2027 年 AI 给劳动者带来的可能是更多需要修补的安全漏洞。",
+        "title_zh": "AI 还没抢走工作，但 2027 年修补漏洞的需求要涨",
+        "summary_zh": "TechCrunch 指出，AI 尚未带来「就业末日」，但正在挤压初级程序员的岗位，同时创造出新的「施工式」工作，并可能推高市场对防御网络威胁人员的需求。",
         "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
         "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-28T22:30:28Z",
-        "summary_en": "AI has not yet brought a job apocalypse, but it is squeezing junior programmers while creating construction-style work and potentially more demand for people defending against cyber threats. TechCrunch frames 2027 as a year when AI's gift to workers may be more security holes to patch.",
+        "summary_en": "AI has not brought a job apocalypse yet, but it is squeezing junior programmers while creating new construction-style work, TechCrunch argues. It may also generate more demand for people who defend against cyber threats.",
         "published_cst": "12-29 06:30",
         "importance": "featured",
         "tags": [
-          "AI 就业",
+          "就业",
           "网络安全",
-          "劳动力市场"
+          "AI 影响"
         ]
       },
       {
-        "id": "9cddf240f699",
+        "id": "dcea11a1bac5",
         "category": "tech",
-        "title_zh": "AI 写作无处不在：这一年，公众对文字的信任被打破",
-        "summary_zh": "AI 生成文字已遍布同人网站、主流报纸评论版、小型文学期刊与知名杂志。出版商开始撤下被可信指控使用 AI 的作者作品，文学奖项也被授予很可能由大语言模型生成或辅助完成的故事。",
-        "title_en": "The year AI broke our faith in the written world",
-        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-        "source_id": "the_verge",
-        "source_name": "The Verge",
-        "published_at": "2026-12-28T12:30:00Z",
-        "summary_en": "AI writing is now everywhere, from fanfiction sites and newspaper opinion pages to small literary journals and major magazines. Publishers are pulling books by authors credibly accused of using AI, and literary prizes are going to stories likely generated or assisted by large language models.",
-        "published_cst": "12-28 20:30",
+        "title_zh": "Hinge 逆势增长：用克制使用 AI 来争取 Z 世代",
+        "summary_zh": "约会应用行业整体承压之际，Hinge 仍在增长。CEO Jackie Jantos 称这源于聚焦用户需求：对 AI 持警惕态度的 Z 世代减少 AI 的介入、在印度加强安全措施，并让免费版保持核心地位。",
+        "title_en": "How Hinge is courting an AI-wary Gen Z",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-28T19:08:14Z",
+        "summary_en": "Hinge is still growing while the dating app business struggles, CEO Jackie Jantos says. She credits a focus on what users want: going easy on AI for an AI-wary Gen Z, beefing up safety in India, and keeping the free version front and center.",
+        "published_cst": "12-29 03:08",
         "importance": "featured",
         "tags": [
-          "AI 内容",
-          "出版业",
-          "版权与信任"
+          "Hinge",
+          "消费科技",
+          "AI 应用"
         ]
       },
       {
         "id": "180b74417917",
         "category": "tech",
-        "title_zh": "储能行业度过强劲 2026 年，未来前景更被看好",
-        "summary_zh": "锂离子电池已经改写了电网的运行规则，而一批新型储能技术有望把这场变革推向更远。TechCrunch 回顾称，储能刚度过了一个表现强劲的 2026 年，其未来前景看起来更加光明。",
+        "title_zh": "储能行业迎来高增长的一年，未来前景更被看好",
+        "summary_zh": "锂离子电池已经改写了电网的运行规则，并为储能行业带来强劲的 2026 年。TechCrunch 指出，一批新型储能技术有望把这场变革推得更远。",
         "title_en": "Energy storage had a big 2026. Its future looks even brighter.",
         "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-28T14:04:00Z",
-        "summary_en": "Lithium-ion batteries have rewritten the rules of the grid, and a fresh crop of energy-storage technologies could take those changes even further. After a big 2026, the sector's future looks even brighter, TechCrunch writes in its year-end look at the industry.",
+        "summary_en": "Lithium-ion batteries have rewritten the rules of the grid, handing energy storage a big 2026. A fresh crop of energy-storage technologies could take those changes even further, according to TechCrunch.",
         "published_cst": "12-28 22:04",
         "importance": "featured",
         "tags": [
@@ -318,115 +315,115 @@
     ],
     "markets": [
       {
+        "id": "a47ac396a5bf",
+        "category": "markets",
+        "title_zh": "美国收紧芯片出口管制，中美贸易休战面临考验",
+        "summary_zh": "美国推出更严格的芯片出口管制立法，而华盛顿与北京此前刚将双边贸易休战延长六个月。新规将考验两国贸易缓和能否维持，并可能重新点燃半导体与科技领域的紧张局势，市场关注北京方面的反应。",
+        "title_en": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+        "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-29T04:42:42Z",
+        "summary_en": "New U.S. legislation imposes tougher chip export curbs, following a six-month extension of the Washington-Beijing trade truce. The move tests whether the detente holds and could reignite technology and semiconductor tensions between the two countries.",
+        "published_cst": "12-29 12:42",
+        "importance": "headline",
+        "tags": [
+          "芯片管制",
+          "中美贸易",
+          "出口管制"
+        ]
+      },
+      {
+        "id": "8257b6ce9162",
+        "category": "markets",
+        "title_zh": "特朗普称美国“完全控制”霍尔木兹海峡，伊朗质疑谈判",
+        "summary_zh": "特朗普宣称美国对霍尔木兹海峡拥有“完全控制”，伊朗则质疑华盛顿对谈判的承诺。自 12 月 14 日以来，海峡内外已有数十艘船只遭袭；伊朗表示，直接谈判能否举行，取决于美方是否满足其要求。",
+        "title_en": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+        "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-29T05:17:31Z",
+        "summary_en": "Trump said the U.S. has 'total control' of the Strait of Hormuz, while Iran questioned Washington's commitment to talks. Dozens of vessels have been attacked in and around Hormuz since Dec. 14, and Tehran says direct negotiations hinge on its demands being met.",
+        "published_cst": "12-29 13:17",
+        "importance": "headline",
+        "tags": [
+          "地缘政治",
+          "原油",
+          "霍尔木兹海峡"
+        ]
+      },
+      {
         "id": "081c308b639a",
         "category": "markets",
-        "title_zh": "特朗普威胁 1 月 1 日将加拿大汽车关税上调至 50%",
-        "summary_zh": "特朗普此前于 8 月在 Truth Social 发帖设定 1 月 1 日期限，随着美加贸易谈判缺乏进展，美国可能自 1 月 1 日起将加拿大汽车及汽车零部件关税上调至 50%。若此举落地，将直接抬高北美汽车供应链成本，并冲击相关车企与零部件厂商。",
+        "title_zh": "特朗普拟 1 月 1 日上调加拿大汽车及零部件关税至 50%",
+        "summary_zh": "该 1 月 1 日的生效期限由特朗普在 8 月的 Truth Social 帖文中宣布，背景是美加贸易谈判缺乏进展。若措施落地，加拿大整车与汽车零部件对美出口关税将升至 50%，直接冲击北美汽车供应链。",
         "title_en": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
         "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
         "published_at": "2026-12-28T13:00:41Z",
-        "summary_en": "Trump set a Jan. 1 deadline in a Truth Social post in August, and with trade talks between the two countries stalled, tariffs on Canadian vehicles and auto parts could rise to 50%. The move would ripple through North American auto supply chains and raise costs for carmakers.",
+        "summary_en": "Trump could raise tariffs on Canadian vehicles and auto parts to 50% on Jan. 1, a deadline he announced in an August Truth Social post amid stalled trade talks between the countries. The move would hit North American auto supply chains.",
         "published_cst": "12-28 21:00",
-        "importance": "headline",
+        "importance": "featured",
         "tags": [
           "关税",
-          "汽车",
-          "贸易政策"
+          "北美贸易",
+          "汽车"
         ]
       },
       {
-        "id": "e815a67644e6",
+        "id": "63939dbf0d19",
         "category": "markets",
-        "title_zh": "2026 年美股复盘：AI 押注、油价冲击与货币政策转向",
-        "summary_zh": "CNBC 以六张图表回顾 2026 年：创纪录的股市上涨、剧烈震荡的 AI 交易、石油供应扰动以及货币政策转向，共同构成考验投资者风险偏好的一年。报道按图表梳理了贯穿全年的几条主线。",
-        "title_en": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-        "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-        "source_id": "cnbc_markets",
-        "source_name": "CNBC Markets",
-        "published_at": "2026-12-28T17:31:11Z",
-        "summary_en": "CNBC reviews 2026 in six charts, pointing to a record-breaking stock rally, a tumultuous AI trade, oil disruptions and a reversal in monetary policy. Together these shaped a year that tested investors' risk appetite.",
-        "published_cst": "12-29 01:31",
-        "importance": "headline",
-        "tags": [
-          "美股复盘",
-          "AI 交易",
-          "宏观"
-        ]
-      },
-      {
-        "id": "1af7c6b82776",
-        "category": "markets",
-        "title_zh": "特朗普称古巴构成“直接威胁”，不排除进一步军事行动",
-        "summary_zh": "美国对古巴实施军事打击后，特朗普称此次行动“完全成功”，并表示古巴对美国本土构成“直接威胁”，同时暗示进一步的军事行动仍在考虑之中。此番表态显示美方立场短期难以软化。",
-        "title_en": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-        "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+        "title_zh": "美股期货持平，三大指数以跌势开启年末最后交易周",
+        "summary_zh": "美国三大指数周一收低，使这一因假期缩短的 2026 年最后交易周以跌势开局。周二盘前标普 500 期货基本持平，投资者在年末交投中等待新的方向指引。",
+        "title_en": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+        "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-28T22:49:48Z",
-        "summary_en": "After U.S. strikes on Cuba, President Trump called the operation a \"complete success\" and said the island posed a \"direct threat to our homeland.\" He suggested further U.S. military action remained on the table.",
-        "published_cst": "12-29 06:49",
+        "published_at": "2026-12-29T06:06:26Z",
+        "summary_en": "The three major U.S. indexes closed lower on Monday, starting the holiday-shortened final trading week of 2026 in negative territory. S&P 500 futures were little changed, with investors awaiting fresh catalysts in thin year-end trading.",
+        "published_cst": "12-29 14:06",
         "importance": "featured",
         "tags": [
-          "地缘政治",
-          "古巴",
-          "特朗普"
-        ]
-      },
-      {
-        "id": "43df725d6cc8",
-        "category": "markets",
-        "title_zh": "数据中心遭遇监管反弹，超大规模云厂商被视为赢家",
-        "summary_zh": "随着数据中心遭遇的反对与监管阻力上升，投资者判断，最有能力驾驭新监管格局的公司将是超大规模云厂商，它们因而被视为这一轮数据中心争议中的最大赢家，相关监管变化正重塑 AI 基础设施投资的受益格局。",
-        "title_en": "The biggest winners of the data center backlash are hyperscalers. Here's why",
-        "url": "https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html",
-        "source_id": "cnbc_top",
-        "source_name": "CNBC Top News",
-        "published_at": "2026-12-28T19:33:35Z",
-        "summary_en": "Investors expect hyperscalers to be the biggest winners of the data center backlash, betting that the companies best able to navigate the new regulatory landscape will come out ahead.",
-        "published_cst": "12-29 03:33",
-        "importance": "featured",
-        "tags": [
-          "数据中心",
-          "超大规模云厂商",
-          "AI 基建"
+          "美股",
+          "标普 500",
+          "盘前"
         ]
       },
       {
         "id": "1e2e2d309c73",
         "category": "markets",
-        "title_zh": "油价小幅走低，市场消化美国打击古巴事件",
-        "summary_zh": "美国对古巴发动军事打击后，国际油价一度短线冲高，但周一最终仍小幅走低，回吐了消息公布后的涨幅。市场并未持续计入该事件可能引发的供应中断风险，油价走势显示地缘冲击对能源价格的推升作用有限。",
+        "title_zh": "油价小幅回落，未理会美国对古巴军事打击",
+        "summary_zh": "周一油价下跌，尽管美国对古巴发动军事打击后油价一度短线跳涨。交易员很快消化了这一地缘事件，油价重回跌势，市场继续权衡供需层面的影响。",
         "title_en": "Oil prices edge lower, shaking off U.S. strike on Cuba",
         "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
         "published_at": "2026-12-28T21:22:53Z",
-        "summary_en": "Oil prices fell on Monday even after a brief spike triggered by the U.S. military strike on Cuba. The muted reaction suggests traders did not price in a sustained supply disruption from the geopolitical event.",
+        "summary_en": "Oil prices dropped on Monday despite a brief spike following the U.S. military strike on Cuba. Traders quickly moved past the geopolitical event, with prices edging lower.",
         "published_cst": "12-29 05:22",
         "importance": "featured",
         "tags": [
           "油价",
-          "原油",
-          "地缘政治"
+          "地缘政治",
+          "古巴"
         ]
       },
       {
         "id": "08f24902e872",
         "category": "markets",
-        "title_zh": "美国楼市仍低迷但房价续涨，销售与房贷需求双降",
-        "summary_zh": "美国房地产市场依旧承压：成屋销售下滑、房贷需求走弱，同时房贷利率上行。按常理这些因素都应指向房价回落，但房价仍在继续上涨，这一背离成为当前楼市最受关注的现象。",
+        "title_zh": "美国楼市持续低迷，但房价却仍在上涨",
+        "summary_zh": "房屋销售下滑、按揭需求走弱、房贷利率上升，按常理这些都应推动房价下跌，但美国房价却继续走高。报道梳理了这一背离背后的原因，楼市降温更多体现在成交量而非价格上。",
         "title_en": "The housing market is still struggling, but prices keep rising. Here's why",
         "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
         "published_at": "2026-12-28T19:56:55Z",
-        "summary_en": "The U.S. housing market remains weak, with home sales falling, mortgage demand softening and mortgage rates rising -- conditions that would normally point to falling home prices. Yet prices keep rising.",
+        "summary_en": "U.S. home sales are dropping, mortgage demand is weakening and mortgage rates are rising -- all of which would normally point to falling home prices. Yet prices keep rising, a divergence at the heart of the housing market's struggle.",
         "published_cst": "12-29 03:56",
         "importance": "featured",
         "tags": [
-          "楼市",
+          "美国楼市",
           "房价",
           "房贷利率"
         ]
