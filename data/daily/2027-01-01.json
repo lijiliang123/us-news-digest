@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T04:25:33+08:00",
+  "generated_at": "2027-01-01T15:22:43+08:00",
   "llm_provider": "anthropic",
   "llm_model": "claude-3-5-haiku-latest",
   "source_status": [
@@ -48,132 +48,151 @@
   "categories": {
     "politics_business": [
       {
-        "id": "2573162cceec",
+        "id": "97900fb20e1d",
         "category": "politics_business",
-        "title_zh": "特朗普签行政令，禁止美国人向索马里汇款",
-        "summary_zh": "特朗普周三签署行政令，禁止美国人向索马里汇款，兑现本周早前的威胁。禁令涵盖从美国境内、经由美国或由海外美国人进行的个人与商业汇款，援助组织和企业须获财政部许可方可例外。禁令以青年党恐怖威胁为由，严厉程度超过对朝鲜、古巴的汇款限制，而索马里实为美国反恐伙伴，此举被视为对索马里裔群体的施压升级。",
-        "title_en": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
-        "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
+        "title_zh": "特朗普下令重启 1954 年《共产党控制法》，剑指国内政敌",
+        "summary_zh": "特朗普周四指示司法部重启长期休眠的红色恐慌时期法律，针对被指与古巴共产党政府有关联的个人与组织。他要求司法部长 Todd Blanche 依 1954 年《共产党控制法》锁定潜在执法对象，并指责古巴数十年渗透美国政府、招募共产主义活动人士、支持左翼恐怖主义。备忘录未点名具体美国组织。",
+        "title_en": "Trump revives a Red Scare law that sought to outlaw an American political party",
+        "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
         "source_id": "axios",
         "source_name": "Axios",
-        "published_at": "2026-12-31T18:09:36Z",
-        "summary_en": "Trump signed an executive order Wednesday barring Americans from sending money to Somalia, following through on a threat made earlier this week. The ban covers personal and commercial transfers from or through the U.S., goes further than restrictions on North Korea and Cuba, and cites the al-Shabaab threat despite Somalia being a U.S. counterterrorism partner.",
-        "published_cst": "01-01 02:09",
+        "published_at": "2026-12-31T23:44:32Z",
+        "summary_en": "Trump on Thursday directed the Justice Department to revive enforcement of the largely dormant Communist Control Act of 1954 against people and organizations with alleged ties to Cuba's communist government. The memorandum orders Attorney General Todd Blanche to identify potential targets but names no specific U.S. organizations. Trump framed the move as an escalation against domestic political opponents.",
+        "published_cst": "01-01 07:44",
         "importance": "headline",
         "tags": [
-          "特朗普",
-          "索马里",
-          "行政令"
+          "特朗普政府",
+          "司法部",
+          "对古巴政策"
         ]
       },
       {
         "id": "e142368b5579",
         "category": "politics_business",
-        "title_zh": "特朗普称尚未决定是否重启对伊朗大规模打击",
-        "summary_zh": "特朗普周四与 Axios 简短通话时表示，尚未决定是否重启对伊朗的大规模打击。美国官员称，他正考虑未来数日发动新的军事行动；周三他与最高国安顾问的会面引发外界对打击临近的猜测，两名了解会面的官员称总统权衡了选项但未拍板，会议讨论了备战必要性。",
+        "title_zh": "特朗普称尚未决定是否重启对伊朗的大规模打击",
+        "summary_zh": "特朗普周四在与 Axios 的简短通话中表示，是否重启对伊朗的大规模军事打击尚未决定。他周三与最高国家安全顾问举行会议，引发外界对新一轮打击临近的猜测。两名知情美国官员称，总统在会上权衡了多种选项但未做决定，会议讨论了保持战备的必要性。",
         "title_en": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
         "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-31T17:55:07Z",
-        "summary_en": "Trump told Axios in a brief phone call Thursday he has not decided whether to relaunch major strikes on Iran. U.S. officials say he is weighing a new military campaign in coming days; a Wednesday meeting with top national security advisers discussed preparedness but produced no decision.",
+        "summary_en": "Trump told Axios on Thursday he has not decided whether to relaunch major strikes against Iran, saying \"no decisions yet.\" Two U.S. officials briefed on his Wednesday meeting with top national security advisers said he weighed options and discussed preparedness but did not make up his mind.",
         "published_cst": "01-01 01:55",
         "importance": "headline",
         "tags": [
           "伊朗",
-          "特朗普",
-          "国家安全"
+          "军事行动",
+          "白宫"
+        ]
+      },
+      {
+        "id": "2573162cceec",
+        "category": "politics_business",
+        "title_zh": "特朗普签行政令禁止向索马里汇款，力度超对朝限制",
+        "summary_zh": "特朗普周三签署行政令，禁止美国人向索马里汇款，兑现本周稍早的威胁。该禁令范围甚至超过美国对朝鲜和古巴的汇款限制，而索马里本身是美国反恐合作伙伴。特朗普以极端组织索马里青年党的威胁为由，禁令涵盖个人与商业转账；援助团体和企业若获财政部许可仍可汇款。",
+        "title_en": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
+        "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-31T18:09:36Z",
+        "summary_en": "Trump signed an executive order Wednesday blocking Americans from sending money to Somalia, following through on a threat made earlier in the week. The ban, tied to the threat from al-Shabaab, covers personal and commercial transfers and goes further than U.S. restrictions on North Korea and Cuba, despite Somalia being a counterterrorism partner.",
+        "published_cst": "01-01 02:09",
+        "importance": "featured",
+        "tags": [
+          "行政令",
+          "索马里",
+          "汇款限制"
+        ]
+      },
+      {
+        "id": "fab69d999171",
+        "category": "politics_business",
+        "title_zh": "弗吉尼亚宣布网络紧急状态，本月第五个州",
+        "summary_zh": "弗吉尼亚州州长 Abigail Spanberger 在州政府机构遭系列攻击后宣布网络紧急状态，成为本月第五个动用紧急权力的州。命令称，自 12 月 1 日以来全球事件响应呼叫激增逾 30 倍，政府办公室疲于维持薪资、失业救济和福利系统运行。圣诞夜与圣诞节攻击影响该州社会服务部门及外包服务商。",
+        "title_en": "Virginia is the 5th state this month to declare a cyber emergency",
+        "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-31T20:41:50Z",
+        "summary_en": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, the fifth state to invoke emergency powers this month as AI supercharges hacking worldwide. Her order cites a more than 30-fold jump in global incident-response calls since Dec. 1, with Christmas attacks hitting state social services systems.",
+        "published_cst": "01-01 04:41",
+        "importance": "featured",
+        "tags": [
+          "网络安全",
+          "州政府",
+          "AI 风险"
+        ]
+      },
+      {
+        "id": "2ba80d1b72a2",
+        "category": "politics_business",
+        "title_zh": "特朗普宣布泽尔丁兼任美国常驻联合国代表",
+        "summary_zh": "特朗普周四宣布，美国环保署署长 Lee Zeldin 即刻起兼任美国常驻联合国代表。主导联邦气候监管大幅松绑的泽尔丁将代表美国登上世界舞台，此时特朗普扩大海外军事动用正遭遇日益增多的国际反对。他接替 Mike Waltz，后者周五将出任白宫新闻秘书。",
+        "title_en": "Trump names Lee Zeldin as new UN ambassador",
+        "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-31T22:25:50Z",
+        "summary_en": "Trump said Thursday that EPA Administrator Lee Zeldin will double as acting U.S. ambassador to the United Nations, effective immediately. Zeldin, who is spearheading the administration's overhaul of federal climate regulations, succeeds Mike Waltz, who joins the White House as press secretary.",
+        "published_cst": "01-01 06:25",
+        "importance": "featured",
+        "tags": [
+          "人事任命",
+          "联合国",
+          "外交"
         ]
       },
       {
         "id": "93fdb66a6051",
         "category": "politics_business",
-        "title_zh": "特朗普签署法案，民权冷案档案追查延至 2030 年",
-        "summary_zh": "特朗普周三签署两党法案，将联邦民权冷案记录审查委员会延长至 2030 年，避免其于 1 月 8 日停摆。该委员会负责调取私刑、种族主义凶杀等数十年未破案件的政府档案；自成立以来已批准公开 90 多起案件记录，今年 1 月年报称已调取 145 起事件档案，并识别出另涉 971 名受害者的 750 起事件。",
+        "title_zh": "特朗普签署两党法案，延长民权冷案记录调查至 2030 年",
+        "summary_zh": "特朗普周三签署两党法案，将联邦民权冷案记录审查委员会期限延至 2030 年，避免 1 月 8 日停摆，使其可继续调取私刑、种族主义谋杀等数十年未破案件的政府档案。该无党派委员会已批准公开 90 多起案件记录，并请求 145 起事件的文件、识别出涉及 971 名受害者的 750 起事件。",
         "title_en": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
         "url": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
         "source_id": "axios",
         "source_name": "Axios",
         "published_at": "2026-12-31T18:31:44Z",
-        "summary_en": "Trump signed a bipartisan bill Wednesday extending the federal Civil Rights Cold Case Records Review Board until 2030, averting a Jan. 8 shutdown. The board has authorized release of records on more than 90 cases and requested files on 145 incidents involving lynchings and other decades-old unsolved racist killings.",
+        "summary_en": "Trump signed a bipartisan bill Wednesday giving the federal Civil Rights Cold Case Records Review Board until 2030 to pry loose government records on lynchings, racist killings and other decades-old unsolved cases, averting a Jan. 8 shutdown. The board has authorized release of records on more than 90 cases since its formation.",
         "published_cst": "01-01 02:31",
         "importance": "featured",
         "tags": [
           "民权",
           "立法",
-          "司法档案"
-        ]
-      },
-      {
-        "id": "c0d890fa3256",
-        "category": "politics_business",
-        "title_zh": "美国凶杀率降至近半世纪最低，或改变一代人命运",
-        "summary_zh": "Axios 梳理联邦犯罪数据与研究发现，美国 18 至 34 岁人群 2025 年的凶杀被害率与作案率降至至少 1976 年以来最低，年轻人成长于近半个世纪最少的凶杀环境中。其中 18 至 24 岁人群被害率自 1976 年以来下降 48%。分析认为，暴力下降有望改善儿童在学业与职场的前景，帮助终结代际贫困。",
-        "title_en": "America's historic homicide decline could change the fortunes of a generation",
-        "url": "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026",
-        "source_id": "axios",
-        "source_name": "Axios",
-        "published_at": "2026-12-31T10:40:05Z",
-        "summary_en": "Americans aged 18–34 recorded their lowest homicide victimization and offending rates since at least 1976 in 2025, according to a Council on Criminal Justice analysis cited by Axios, with victimization among 18- to 24-year-olds down 48% since 1976. Researchers say falling violence could improve children's prospects in school and work and help break generational poverty.",
-        "published_cst": "12-31 18:40",
-        "importance": "featured",
-        "tags": [
-          "犯罪率",
-          "社会趋势",
-          "数据"
-        ]
-      },
-      {
-        "id": "999a5ae8cd2a",
-        "category": "politics_business",
-        "title_zh": "AI 通向新药研发：潜力巨大但证据仍有限",
-        "summary_zh": "今年科技公司与研究机构加速推进以 AI 催生新疗法的设想，但实际证据仍然有限。进展集中在具体环节：加快药物开发、缓解受试者招募瓶颈、设计能测试更多实验性疗法的临床试验；纪念斯隆-凯特琳癌症中心等机构的科学家正用 AI 研究新疗法。这为失控智能体与业内悲观警告之外提供了平衡视角。",
-        "title_en": "AI's road to new medical cures",
-        "url": "https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research",
-        "source_id": "axios",
-        "source_name": "Axios",
-        "published_at": "2026-12-31T10:20:05Z",
-        "summary_en": "Tech firms and researchers pushed hard in 2026 to turn AI into a source of new medical cures, though evidence remains limited. Real progress is concentrated in speeding drug development, easing patient recruitment and designing clinical trials, with institutions like Memorial Sloan Kettering using AI to research new treatments.",
-        "published_cst": "12-31 18:20",
-        "importance": "featured",
-        "tags": [
-          "人工智能",
-          "医疗",
-          "药物研发"
-        ]
-      },
-      {
-        "id": "42d805b7b7f6",
-        "category": "politics_business",
-        "title_zh": "Medicare for All 在民主党内的 2028 前景存变数",
-        "summary_zh": "民主党最激进医保改革方案的主要倡导者均未参选总统，令 2028 年由谁接过 Medicare for All 旗帜变得不明朗，该议题的势头可能在真正立法前消退。桑德斯、奥卡西奥-科尔特斯及即将上任的密歇根州参议员 El-Sayed 都是高调支持者，但目前 2028 年潜在人选名单以不愿全面改造私营保险体系者为主。",
-        "title_en": "Medicare for All faces an uncertain 2028 fate among Democrats",
-        "url": "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary",
-        "source_id": "axios",
-        "source_name": "Axios",
-        "published_at": "2026-12-30T10:15:06Z",
-        "summary_en": "The loudest champions of Medicare for All are skipping the presidential race, leaving unclear who will carry the plan in 2028 and whether the momentum fades before it can become law. The list of 2028 Democratic prospects is dominated by figures who oppose a full overhaul of private insurance.",
-        "published_cst": "12-30 18:15",
-        "importance": "featured",
-        "tags": [
-          "医保",
-          "民主党",
-          "2028 大选"
+          "政府档案"
         ]
       }
     ],
     "tech": [
       {
+        "id": "f1ae40b8f953",
+        "category": "tech",
+        "title_zh": "Meta 路易斯安那 AI 数据中心引发电力博弈",
+        "summary_zh": "2026 年初，Meta 在路易斯安那州农村新建的 AI 数据中心，预计年耗电量达到新奥尔良市的三倍。当地公用事业公司 Entergy 曾计划为这个 27 亿美元的项目新建三座燃气电厂，但相关计划此后遭遇更多波折，电力供给成为这一年最大的博弈之一。",
+        "title_en": "2026’s biggest power play",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2026-12-31T12:00:00Z",
+        "summary_en": "At the start of 2026, Meta's new AI data center in rural Louisiana was expected to consume triple the electricity the City of New Orleans uses annually. Local utility Entergy planned three new gas plants for the $27 billion project, but those plans later ran into further complications.",
+        "published_cst": "12-31 20:00",
+        "importance": "headline",
+        "tags": [
+          "AI 基础设施",
+          "数据中心",
+          "能源"
+        ]
+      },
+      {
         "id": "dff3dab105f1",
         "category": "tech",
-        "title_zh": "2026 年新诞生近 190 家独角兽，AI 主导投资热潮",
-        "summary_zh": "2026 年，AI 热潮引爆创投市场，几乎每个月都有新公司跻身独角兽行列，全年新增近 190 家。TechCrunch 汇总了这些公司在当年成为独角兽的完整名单，反映出资本对 AI 相关赛道的集中押注以及估值扩张的速度。",
+        "title_zh": "2026 年新增近 190 家独角兽，AI 点燃创投热潮",
+        "summary_zh": "2026 年 AI 点燃投资热潮，初创公司跻身独角兽的速度逐月加快，全年新增近 190 家独角兽企业。TechCrunch 公布了今年所有新晋独角兽的完整名单，折射出 AI 主导下的估值扩张节奏。",
         "title_en": "Nearly 190 new unicorns were minted in 2026 — here they are",
         "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-31T16:00:00Z",
-        "summary_en": "In 2026, AI ignited an investor frenzy, with more startups reaching unicorn status every month. TechCrunch compiled the full list of nearly 190 companies minted as unicorns during the year, underscoring how concentrated venture capital was in AI-related bets.",
+        "summary_en": "AI ignited an investor frenzy in 2026, with more startups reaching unicorn status every month. Nearly 190 companies became unicorns during the year, and TechCrunch published the full list of this year's newly minted unicorns.",
         "published_cst": "01-01 00:00",
         "importance": "headline",
         "tags": [
@@ -183,251 +202,213 @@
         ]
       },
       {
-        "id": "f1ae40b8f953",
+        "id": "1b8c5ced9b3e",
         "category": "tech",
-        "title_zh": "Meta 路易斯安那 AI 数据中心引发电力与监管争议",
-        "summary_zh": "Meta 在路易斯安那州农村投资 270 亿美元建设 AI 数据中心，其年耗电量预计达到新奥尔良市用电量的三倍。当地公用事业公司 Entergy 原计划新建三座燃气电厂来满足需求，但这些方案遭遇越来越多的阻力，成为 2026 年数据中心反对浪潮的缩影。",
-        "title_en": "2026’s biggest power play",
-        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-        "source_id": "the_verge",
-        "source_name": "The Verge",
-        "published_at": "2026-12-31T12:00:00Z",
-        "summary_en": "Meta's $27 billion AI data center in rural Louisiana was expected to consume three times the electricity the City of New Orleans uses annually. Utility Entergy planned three new gas plants to meet demand, but those plans faced mounting resistance amid 2026's data center backlash.",
-        "published_cst": "12-31 20:00",
-        "importance": "headline",
-        "tags": [
-          "数据中心",
-          "AI 能耗",
-          "Meta"
-        ]
-      },
-      {
-        "id": "f356e9c9ed6a",
-        "category": "tech",
-        "title_zh": "2026 年最严重黑客攻击与数据泄露事件盘点",
-        "summary_zh": "TechCrunch 梳理了 2026 年破坏性最强的网络安全事件与数据泄露，涉及 DOGE 的大规模数据泄露、关键基础设施遭入侵，以及联邦机构被黑客攻破。这些事件波及政府部门与民生系统，暴露出关键环节防护上的薄弱之处。",
-        "title_en": "The worst hacks, breaches, and cyberattacks of 2026",
-        "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
+        "title_zh": "FAA 拟入股 AI 初创公司，持股上限达 10%",
+        "summary_zh": "美国政府在跨入 2027 年前再落一笔初创企业股权。联邦航空管理局（FAA）已在付费使用这家 AI 初创公司的技术，帮助梳理空中交通管理，如今还有机会最多持有其 10% 的股份。这是政府在 2027 年前再度取得初创企业股权的举动。",
+        "title_en": "The government squeezes in one more startup stake before 2027",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
-        "published_at": "2026-12-30T17:05:00Z",
-        "summary_en": "TechCrunch rounded up 2026's most damaging security incidents and data breaches, including the massive DOGE data breach, the compromise of critical infrastructure, and hacks of federal agencies. The list highlights vulnerabilities across government and essential systems.",
-        "published_cst": "12-31 01:05",
+        "published_at": "2027-01-01T00:27:13Z",
+        "summary_en": "The FAA already pays this AI startup to help untangle air traffic management, and now it has a shot at owning up to 10% of the company. The move is one more government equity stake in a startup before 2027 begins.",
+        "published_cst": "01-01 08:27",
         "importance": "featured",
         "tags": [
-          "网络安全",
-          "数据泄露",
-          "关键基础设施"
-        ]
-      },
-      {
-        "id": "f6cbd15ca35f",
-        "category": "tech",
-        "title_zh": "AI 助力新一轮聚变初创企业，承诺更快更便宜",
-        "summary_zh": "新一代聚变能源初创企业承诺以更低成本、更快速度推进商业电站建设，而 AI 被认为将加速其计划落地。TechCrunch 报道指出，这些公司寄望 AI 帮助自己在商业化发电路线图上取得快速进展。",
-        "title_en": "The next wave of fusion power startups promise to do it cheaper and faster",
-        "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "published_at": "2026-12-31T16:10:00Z",
-        "summary_en": "A new wave of fusion power startups promise to build commercial power plants cheaper and faster, with AI expected to accelerate their progress. TechCrunch reports these companies are betting on AI to speed up execution of their commercialization plans.",
-        "published_cst": "01-01 00:10",
-        "importance": "featured",
-        "tags": [
-          "聚变能源",
-          "AI 应用",
-          "硬科技"
-        ]
-      },
-      {
-        "id": "34c9f6034f0e",
-        "category": "tech",
-        "title_zh": "AI 项目失败清单：追踪被关停与未达预期的产品",
-        "summary_zh": "TechCrunch 发布了一份持续更新的清单，记录被关停或未达预期的 AI 项目与企业，其中包括苹果多次延期的 Siri AI 功能，以及 OpenAI 表现混乱的“超级应用”发布。清单呈现了 AI 热潮中被淘汰或推迟落地的产品画面。",
-        "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
-        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "published_at": "2026-12-31T18:30:00Z",
-        "summary_en": "TechCrunch published a running list of AI projects and startups that shut down or missed expectations, citing Apple's repeatedly delayed Siri AI and OpenAI's messy \"super app\" launch. The tracker documents the failures and delays behind the AI boom.",
-        "published_cst": "01-01 02:30",
-        "importance": "featured",
-        "tags": [
-          "AI 产品",
-          "Siri",
-          "OpenAI"
+          "FAA",
+          "政府投资",
+          "AI 初创"
         ]
       },
       {
         "id": "0a9da094656c",
         "category": "tech",
-        "title_zh": "AI 正在产出连专家都觉得陌生的新数学",
-        "summary_zh": "TechCrunch 报道称，AI 或许已经开始提出属于自己的想法，其中包括一种令专家感到陌生的新数学。这一现象被视为 AI 在数学领域展现出超越既有框架的原创探索迹象。",
+        "title_zh": "报道称 AI 正推导出连专家都感到陌生的数学",
+        "summary_zh": "据 TechCrunch 报道，AI 似乎已开始提出属于自己的想法，其中包括一种连专家都感到陌生的新型数学。报道指出，这类由机器生成的数学概念正超出人类直觉的范畴，成为值得关注的新现象。",
         "title_en": "AI is coming up with math that even experts find strange",
         "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-31T19:27:58Z",
-        "summary_en": "AI may now be generating ideas of its own, including a strange new kind of math that even experts find unusual, TechCrunch reports. The observation points to AI systems producing mathematical concepts researchers describe as unfamiliar.",
+        "summary_en": "AI may now be generating ideas of its own, including a strange new kind of math that even experts find unfamiliar, according to TechCrunch. The report points to machine-generated mathematical concepts moving beyond human intuition.",
         "published_cst": "01-01 03:27",
         "importance": "featured",
         "tags": [
-          "前沿 AI",
-          "数学研究"
+          "AI 研究",
+          "数学",
+          "前沿模型"
         ]
       },
       {
-        "id": "abb9696488cc",
+        "id": "34c9f6034f0e",
         "category": "tech",
-        "title_zh": "地热发电去年大步前进，有望 2027 年重塑电网",
-        "summary_zh": "TechCrunch 报道，地热发电在过去一年取得重大进展，为 2027 年的更大规模发展奠定基础。随着技术持续突破，地热有望开始改变电网的供能结构，成为电力系统中的重要一环。",
-        "title_en": "Geothermal promises to start reshaping the grid in 2027",
-        "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
+        "title_zh": "TechCrunch 盘点 AI 墓园：关停与未达预期项目",
+        "summary_zh": "TechCrunch 维护了一份持续更新的“AI 墓园”名单，记录已关停或未达预期的 AI 项目与初创公司，其中包括苹果多次延期的 Siri AI，以及 OpenAI 一度混乱的“超级应用”发布。名单呈现出热潮之下产品交付的落差。",
+        "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
-        "published_at": "2026-12-30T16:45:00Z",
-        "summary_en": "Geothermal power made significant strides over the past year, setting it up for a bigger 2027, TechCrunch reports. The progress positions geothermal to begin reshaping the power grid as the technology advances.",
-        "published_cst": "12-31 00:45",
+        "published_at": "2026-12-31T18:30:00Z",
+        "summary_en": "TechCrunch is keeping a running list of AI projects and startups that shut down or missed expectations. Examples include Apple's repeatedly delayed Siri AI and OpenAI's messy \"super app\" launch, illustrating the gap between AI hype and delivery.",
+        "published_cst": "01-01 02:30",
         "importance": "featured",
         "tags": [
-          "地热能源",
-          "电网",
-          "清洁能源"
+          "AI 产品",
+          "行业盘点",
+          "科技巨头"
+        ]
+      },
+      {
+        "id": "f6cbd15ca35f",
+        "category": "tech",
+        "title_zh": "新一波聚变初创涌现：承诺更便宜更快建电站",
+        "summary_zh": "TechCrunch 报道称，新一波聚变能源初创公司正承诺以更低成本、更快速度推进商业化，而 AI 被视为帮助其加快商业电站计划的关键工具。这些公司试图压缩研发与工程周期，让聚变发电更接近落地。",
+        "title_en": "The next wave of fusion power startups promises to do it cheaper and faster",
+        "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2026-12-31T16:10:00Z",
+        "summary_en": "A new wave of fusion power startups promises to do it cheaper and faster, aiming to build commercial power plants. AI is expected to help them make rapid progress on their plans to deliver commercial fusion plants.",
+        "published_cst": "01-01 00:10",
+        "importance": "featured",
+        "tags": [
+          "聚变能源",
+          "清洁技术",
+          "创投"
         ]
       },
       {
         "id": "382131b26924",
         "category": "tech",
-        "title_zh": "Elizabeth Holmes 仍在抗争定罪，等待新年裁决",
-        "summary_zh": "已因欺诈被定罪的 Elizabeth Holmes 仍在设法推翻判决，希望获得重新审理的机会，但她要等到新的一年才能知道法院是否受理。TechCrunch 报道称，她的法律抗争将延续至 2027 年。",
+        "title_zh": "Elizabeth Holmes 带着定罪上诉进入 2027 年",
+        "summary_zh": "因欺诈案被定罪的 Elizabeth Holmes 仍在上诉，希望推翻原有判决，她将等到新年之后才能知道法院是否给予她重新审理或翻案的机会。这起硅谷标志性案件的法律程序仍未终结。",
         "title_en": "Elizabeth Holmes heads into 2027 still fighting her conviction",
         "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction",
         "source_id": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-31T18:13:23Z",
-        "summary_en": "Elizabeth Holmes, convicted of fraud, is still fighting her conviction and wants another chance. She will have to wait until the new year to learn whether she gets one, TechCrunch reports, with her legal battle continuing into 2027.",
+        "summary_en": "Elizabeth Holmes, convicted in the Theranos fraud case, wants a do-over and is still fighting her conviction as 2027 begins. She will have to wait until the new year to learn whether she gets another chance.",
         "published_cst": "01-01 02:13",
         "importance": "featured",
         "tags": [
-          "法律诉讼",
-          "Theranos",
-          "公司欺诈"
+          "法律",
+          "创投丑闻"
         ]
       }
     ],
     "markets": [
       {
-        "id": "0175ae01375f",
+        "id": "0de4a4ed8071",
         "category": "markets",
-        "title_zh": "铜价创 2025 年 7 月以来最大涨幅，特朗普加征 15% 关税",
-        "summary_zh": "特朗普宣布自 1 月 1 日起对进口精炼铜征收 15% 美国关税，该税率将于 2028 年升至 30%，铜期货随即大涨，创 2025 年 7 月以来最大涨幅。阶梯式加税路径直接抬升进口成本并重塑全球铜贸易流向，市场关注成本向制造业与建筑端的传导。",
-        "title_en": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "title_zh": "特朗普将加拿大汽车关税上调至 35%",
+        "summary_zh": "白宫表示，特朗普将加拿大汽车关税上调至 35%，并将此举解释为对加拿大行动削弱美国国家安全的回应。这是美方针对加拿大的最新一轮关税措施，令两国贸易紧张局势进一步升级，市场关注其对北美汽车供应链与车企成本的冲击。",
+        "title_en": "Trump hikes Canada auto tariffs to 35%",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-31T19:21:31Z",
-        "summary_en": "Copper futures rallied after President Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1, with the duty set to rise to 30% in 2028. The move marked the biggest jump since July 2025 as traders weighed higher import costs and shifting global trade flows.",
-        "published_cst": "01-01 03:21",
+        "published_at": "2026-12-31T23:22:08Z",
+        "summary_en": "The White House said Trump raised tariffs on Canadian autos to 35%, framing the action as a response to Canadian measures that undermine U.S. national security. It is the latest tariff move against Canada and threatens to further escalate trade tensions.",
+        "published_cst": "01-01 07:22",
         "importance": "headline",
         "tags": [
-          "铜关税",
-          "大宗商品",
-          "贸易政策"
+          "关税",
+          "美国宏观",
+          "汽车"
         ]
       },
       {
         "id": "ecb7b9c247ee",
         "category": "markets",
-        "title_zh": "2027 年开局承压：圣诞行情缺席，美股现死亡交叉",
-        "summary_zh": "美股以不利姿态迈入 2027 年：年末「圣诞行情」未如期出现，主要指数还形成「死亡交叉」技术形态。报道称，在若干关键问题获得明确答案之前，投资者正为新年开局可能出现的颠簸行情做准备。",
+        "title_zh": "无圣诞行情且现死亡交叉，2027 年美股开局承压",
+        "summary_zh": "2027 年交易将于下周开启，投资者正为艰难开局做准备--年末既未出现「圣诞行情」，还出现了被视为看空技术信号的「死亡交叉」。在若干关键问题明朗化之前，市场情绪偏向谨慎。",
         "title_en": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
         "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-31T19:05:04Z",
-        "summary_en": "U.S. stocks are heading into 2027 on weak footing after a missing Santa Claus rally and a so-called death cross in the major indexes. Investors are bracing for a rough start to the new year until they get clarity on several fronts.",
-        "published_cst": "01-01 03:05",
+        "published_at": "2026-12-31T21:03:49Z",
+        "summary_en": "Investors are bracing for a rough start to 2027 as trading resumes next week, with no year-end Santa Claus rally and a 'death cross' technical signal in place. Participants say they need clarity on several fronts before sentiment improves.",
+        "published_cst": "01-01 05:03",
         "importance": "headline",
         "tags": [
           "美股",
-          "技术面",
-          "2027 展望"
+          "市场情绪",
+          "技术面"
         ]
       },
       {
-        "id": "77d376f029bc",
+        "id": "0175ae01375f",
         "category": "markets",
-        "title_zh": "中国工厂活动连续第三个月收缩，非制造业 PMI 回升至 50",
-        "summary_zh": "中国制造业活动连续第三个月收缩，而非制造业 PMI 录得 50，高于 11 月的 49.7，结束此前连续两个月的收缩态势。数据公布之际，市场正评估中国增长动能变化对全球需求与风险资产的影响。",
-        "title_en": "China's factory activity contracts for a third straight month",
-        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+        "title_zh": "特朗普加征 15% 铜关税，铜价创 2025 年 7 月以来最大涨幅",
+        "summary_zh": "特朗普宣布自 1 月 1 日起对美国进口的精炼铜征收 15% 关税，该税率将在 2028 年升至 30%。消息公布后铜期货大幅走高，创 2025 年 7 月以来最大涨幅，市场关注关税对铜贸易流向与价格的持续影响。",
+        "title_en": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-31T02:42:53Z",
-        "summary_en": "China's factory activity contracted for a third straight month, while the non-manufacturing PMI came in at 50 versus 49.7 in November, snapping two consecutive months of contraction. The mixed reading came as investors gauge Chinese growth momentum heading into 2027.",
-        "published_cst": "12-31 10:42",
+        "published_at": "2026-12-31T19:21:31Z",
+        "summary_en": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports starting Jan. 1, with the duty rising to 30% in 2028. The move produced the biggest copper price jump since July 2025.",
+        "published_cst": "01-01 03:21",
         "importance": "featured",
         "tags": [
-          "中国宏观",
-          "PMI",
-          "全球需求"
+          "铜",
+          "大宗商品",
+          "关税"
         ]
       },
       {
-        "id": "336d5bd8163e",
+        "id": "0ade595d38b0",
         "category": "markets",
-        "title_zh": "纽约法院中止审批，加密最热门交易之一受挫",
-        "summary_zh": "纽约一名联邦法官在相关法律诉讼继续推进期间，中止了 Kalshi、Coinbase Derivatives 与 Bitnomial 的个股永续期货产品审批。该裁决被称为「重磅」，直接冲击加密领域近年最热门的交易品类之一，市场关注受监管衍生品创新的推进节奏。",
-        "title_en": "Bombshell court ruling takes down one of crypto’s hottest trades",
-        "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+        "title_zh": "油价创五年来最大年度涨幅，特朗普考虑再打伊朗",
+        "summary_zh": "《纽约时报》报道特朗普正考虑对伊朗发动重大新打击后，布伦特与 WTI 原油期货走高。油价年内录得五年来最大年度涨幅，中东局势若再升级将影响原油供应，地缘政治风险成为左右能源价格的关键变量。",
+        "title_en": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-31T12:27:24Z",
-        "summary_en": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds. The ruling strikes at one of crypto's hottest trades and raises questions over the pace of regulated derivatives innovation.",
-        "published_cst": "12-31 20:27",
+        "published_at": "2026-12-31T20:07:56Z",
+        "summary_en": "Brent and WTI crude futures rose after The New York Times reported that President Trump was considering major new strikes on Iran. Oil prices posted their biggest annual gain in five years as geopolitical risk returned to the fore.",
+        "published_cst": "01-01 04:07",
         "importance": "featured",
         "tags": [
-          "加密监管",
-          "衍生品",
-          "法院裁决"
+          "原油",
+          "地缘政治",
+          "伊朗"
         ]
       },
       {
         "id": "5afb1769ecb4",
         "category": "markets",
         "title_zh": "预测市场交易员对 2027 年利率路径分歧明显",
-        "summary_zh": "预测市场交易员对 2027 年利率前景看法分裂，认为央行明年恰好加息 25、50 或 75 个基点的概率大致相当。押注分散本身说明市场对政策紧缩节奏缺乏共识，利率预期不确定性将继续扰动资产定价。",
+        "summary_zh": "预测市场交易员对 2027 年利率走向看法分裂：他们认为该央行明年恰好加息 25、50 或 75 个基点的概率大致相当。分歧显示市场对政策方向仍缺共识，利率路径的不确定性仍是资产定价的重要变量。",
         "title_en": "Prediction market traders are split on rate outlook for 2027",
         "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
         "source_id": "cnbc_markets",
         "source_name": "CNBC Markets",
         "published_at": "2026-12-30T19:47:49Z",
-        "summary_en": "Prediction market traders are split on the 2027 rate outlook, assigning similar odds to rate hikes of exactly 25, 50 or 75 basis points next year. The lack of consensus highlights uncertainty over the pace of policy tightening.",
+        "summary_en": "Prediction market traders are split on the 2027 rate outlook, assigning similar odds to the central bank raising rates by exactly 25, 50 or 75 basis points next year. The divergence underscores how little consensus exists on the policy path.",
         "published_cst": "12-31 03:47",
         "importance": "featured",
         "tags": [
-          "利率预期",
+          "利率",
           "预测市场",
           "美联储"
         ]
       },
       {
-        "id": "7491145333cb",
+        "id": "336d5bd8163e",
         "category": "markets",
-        "title_zh": "美国餐饮业破产申请至少 790 起，创历史新高",
-        "summary_zh": "据 BankruptcyData 数据，2026 年美国餐饮业破产申请至少达到 790 起，创下历史新高。该数字凸显餐饮行业在这一年承受的经营压力，市场关注相关压力是否向其他消费板块与商业地产扩散。",
-        "title_en": "Restaurant bankruptcies hit record high in 2026",
-        "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+        "title_zh": "纽约联邦法官暂缓批准 Kalshi 等单股永续期货",
+        "summary_zh": "纽约一名联邦法官在相关法律挑战继续进行期间，暂缓批准 Kalshi、Coinbase Derivatives 与 Bitnomial 的单只股票永续期货产品。这一被形容为爆炸性的裁决，使加密领域最热门的交易之一受挫。",
+        "title_en": "Bombshell court ruling takes down one of crypto’s hottest trades",
+        "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
         "source_id": "cnbc_top",
         "source_name": "CNBC Top News",
-        "published_at": "2026-12-30T17:39:28Z",
-        "summary_en": "U.S. restaurant bankruptcies hit a record high in 2026, with at least 790 filings, according to BankruptcyData. The surge underscores the operating strain on the sector and draws attention to potential spillovers for consumer-facing industries.",
-        "published_cst": "12-31 01:39",
+        "published_at": "2026-12-31T12:27:24Z",
+        "summary_en": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds. The ruling is a major blow to one of crypto's hottest trades.",
+        "published_cst": "12-31 20:27",
         "importance": "featured",
         "tags": [
-          "餐饮业",
-          "破产",
-          "信用风险"
+          "加密",
+          "监管",
+          "衍生品"
         ]
       }
     ]
