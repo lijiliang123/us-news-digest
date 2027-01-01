@@ -1,0 +1,379 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T04:40:28+08:00",
+  "llm_provider": "anthropic",
+  "llm_model": "claude-3-5-haiku-latest",
+  "source_status": [
+    {
+      "source_id": "axios",
+      "source_name": "Axios",
+      "category": "politics_business",
+      "ok": true,
+      "fetched_count": 100,
+      "error": ""
+    },
+    {
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 20,
+      "error": ""
+    },
+    {
+      "source_id": "the_verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 10,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_markets",
+      "source_name": "CNBC Markets",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_top",
+      "source_name": "CNBC Top News",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    }
+  ],
+  "categories": {
+    "politics_business": [
+      {
+        "id": "3262735e5902",
+        "category": "politics_business",
+        "title_zh": "特朗普与以色列总理通话，元旦再议对伊朗动武",
+        "summary_zh": "两名美国官员及知情人士称，特朗普周四与以色列总理艾森科特通话，讨论伊朗问题。特朗普周三已与高级顾问商讨包括发动新一轮打击在内的对伊选项，并预计在元旦当天再度召集国安团队开会。若他决定恢复大规模作战，以色列预计将参与打击。",
+        "title_en": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+        "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-01T17:41:06Z",
+        "summary_en": "Trump spoke Thursday with Israeli Prime Minister Eisenkot about Iran, according to U.S. officials and another source. He met senior advisers Wednesday on options including new strikes and is expected to convene his national security team Friday despite the holiday. Israel is expected to join if Trump resumes major combat operations.",
+        "published_cst": "01-02 01:41",
+        "importance": "headline",
+        "tags": [
+          "伊朗",
+          "中东局势",
+          "白宫"
+        ]
+      },
+      {
+        "id": "3d0fd9285950",
+        "category": "politics_business",
+        "title_zh": "司法部拟在南佛州设专案，追查泄密者与亲古巴人士",
+        "summary_zh": "特朗普政府高级官员向 Axios 透露，司法部将在南佛罗里达州启动大规模刑事调查，针对疑似泄密者与亲古巴共产党活动人士。此举是其对古巴施压行动的延伸，此前特朗普下令打击哈瓦那攻击型无人机仓库并遭到批评。一名高级官员称这将是「我们自己的非美活动委员会」。",
+        "title_en": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
+        "url": "https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-01T18:45:46Z",
+        "summary_en": "Senior administration officials told Axios the DOJ is launching a large South Florida criminal investigation into suspected leakers and pro-Cuba communist activists, tied to Trump's Thursday memorandum directing the attorney general to prioritize enforcement. It extends Trump's Cuba pressure campaign after his order to strike drone warehouses in Havana.",
+        "published_cst": "01-02 02:45",
+        "importance": "headline",
+        "tags": [
+          "司法部",
+          "古巴",
+          "移民与执法"
+        ]
+      },
+      {
+        "id": "34a2e2685a16",
+        "category": "politics_business",
+        "title_zh": "美情报首脑致信国会：古巴无人机能力构成威胁",
+        "summary_zh": "美国四大情报机构负责人 12 月 31 日致信国会，披露新解密情报评估认为古巴正发展军用无人机能力，并与美国对手加强安全合作，为可能的美国军事行动做准备。信件在美方对古巴打击数日后发出，正值民主党人质疑古巴是否真拥有足以构成威胁的攻击型无人机项目。",
+        "title_en": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+        "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-01T16:33:54Z",
+        "summary_en": "The heads of four U.S. intelligence agencies told Congress in a Dec. 31 letter that newly declassified intelligence shows Cuba building military drone capabilities and deepening security ties with U.S. adversaries. The letter appears to answer Democratic criticism questioning whether Cuba's drone program justified the strike.",
+        "published_cst": "01-02 00:33",
+        "importance": "featured",
+        "tags": [
+          "情报界",
+          "古巴",
+          "国会"
+        ]
+      },
+      {
+        "id": "06eadc98ab6f",
+        "category": "politics_business",
+        "title_zh": "医疗补助工作门槛生效，重病患者或面临失保风险",
+        "summary_zh": "新的医疗补助工作要求周五生效，患有严重疾病者可能因各州豁免标准不一而失去医保。各州在司法不确定性高、联邦细则缺位的情况下自行摸索。法律本应豁免病人每月 80 小时工作或其他合格活动要求，但患者维权人士警告许多病人拿不到豁免，且已有两项法院裁决不利于政府。",
+        "title_en": "Sick people face stress test from Medicaid work rules",
+        "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-01T12:20:07Z",
+        "summary_en": "New Medicaid work requirements taking effect Friday could cost people with serious medical conditions their coverage, as states improvise amid legal uncertainty and scant federal guidance. Advocates warn exemptions meant to protect the sick will vary widely by state, and two court rulings have already gone against the administration.",
+        "published_cst": "01-01 20:20",
+        "importance": "featured",
+        "tags": [
+          "医疗补助",
+          "医保政策",
+          "州政府"
+        ]
+      },
+      {
+        "id": "2b59b10e77d5",
+        "category": "politics_business",
+        "title_zh": "民调：过半美国人预期新的一年个人境况更好",
+        "summary_zh": "AP-NORC 12 月调查显示，56% 的美国成年人预期新一年个人生活好于今年，一年前仅约三分之一；近四成认为国家前景更光明，此前约为四分之一。这是 2020 年疫苗利好出现以来首次多数人对新年乐观，背景是党派对立、中期选举与生活成本压力。",
+        "title_en": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
+        "url": "https://www.axios.com/2026/12/31/american-optimism-2027-polling",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2026-12-31T10:30:05Z",
+        "summary_en": "Per an AP-NORC December survey, 56% of U.S. adults expect a better year ahead for themselves, up from about a third a year ago, and nearly two in five see brighter days for the country. It marks the first time since 2020 that most Americans feel optimistic about the new year.",
+        "published_cst": "12-31 18:30",
+        "importance": "featured",
+        "tags": [
+          "民调",
+          "中期选举",
+          "民意"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "84992e71ae9f",
+        "category": "tech",
+        "title_zh": "Anthropic 承认误将聊天与位置数据发给第三方",
+        "summary_zh": "Anthropic 表示，其“无意中”向第三方反欺诈平台 Sift 发送了 Claude 的聊天标题与位置数据，持续时间超过两年。公司在周五的更新中称，“Sift 并不需要这些数据，我们也不应该发送这些数据”，Axios 与 Business Insider 此前已报道此事。",
+        "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2027-01-01T16:56:47Z",
+        "summary_en": "Anthropic said it unintentionally sent Claude chat titles and location data to third-party fraud prevention platform Sift for more than two years. In a Friday update, the company said Sift \"doesn't need all this data, and we shouldn't have sent it,\" following reports from Axios and Business Insider.",
+        "published_cst": "01-02 00:56",
+        "importance": "headline",
+        "tags": [
+          "Anthropic",
+          "数据隐私",
+          "AI 合规"
+        ]
+      },
+      {
+        "id": "739a2bee4202",
+        "category": "tech",
+        "title_zh": "美国多州科技新规生效，AI 与青少年社媒受约束",
+        "summary_zh": "自 1 月 1 日起，美国多州一批科技新规生效，包括禁止面向儿童的算法社媒信息流、要求前沿 AI 模型公司提高透明度、限制 AI 的相关使用，并针对网络心理健康风险、能源成本上涨与未披露的 AI 深度伪造等问题作出规定。",
+        "title_en": "Meet the new tech laws of 2027",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2027-01-01T13:00:00Z",
+        "summary_en": "New state laws took effect on January 1 across the US, including bans on algorithmic social media feeds for kids and transparency demands on frontier AI model companies. The rules also target online mental health hazards, rising energy costs and undisclosed AI deepfakes.",
+        "published_cst": "01-01 21:00",
+        "importance": "headline",
+        "tags": [
+          "科技监管",
+          "AI 立法",
+          "青少年保护"
+        ]
+      },
+      {
+        "id": "da8f3a969db5",
+        "category": "tech",
+        "title_zh": "SPAC 通道回暖，机器人厂商排队借道上市",
+        "summary_zh": "TechCrunch 报道称，与特殊目的收购公司（SPAC）合并是 2026 年通往公开市场的一条受青睐路径。如今机器人制造商正排队借助 SPAC 上市，显示这一上市通道在经历数年冷淡后重新活跃。",
+        "title_en": "SPACs are back, and robot makers are lining up to use them",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2027-01-01T17:00:00Z",
+        "summary_en": "Mergers with special purpose acquisition companies were a favored route to public markets in 2026, and robot makers are now lining up to use them. The shift signals renewed appetite for the SPAC listing route after a long cool-down.",
+        "published_cst": "01-02 01:00",
+        "importance": "featured",
+        "tags": [
+          "SPAC",
+          "机器人",
+          "创投"
+        ]
+      },
+      {
+        "id": "36acc1d65773",
+        "category": "tech",
+        "title_zh": "Google 上调 Pixel 11 全系售价，最高涨 350 美元",
+        "summary_zh": "Google 上调 Pixel 11 系列售价，512GB 版本由 1019 美元涨至 1099 美元。Pro 机型受影响最大，256GB 基础版 Pixel 11 Pro 的价格亦从 1099 美元上调。此次调价由 Tom's Guide 与 Droid Life 率先发现。",
+        "title_en": "Google raises Pixel 11 prices by up to $350",
+        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2027-01-01T18:03:32Z",
+        "summary_en": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099. Pixel 11 Pro models are affected most, including the base 256GB version, whose price rose from $1,099. Tom's Guide and Droid Life spotted the increases.",
+        "published_cst": "01-02 02:03",
+        "importance": "featured",
+        "tags": [
+          "Google",
+          "Pixel 11",
+          "硬件定价"
+        ]
+      },
+      {
+        "id": "bd284e6c4ff1",
+        "category": "tech",
+        "title_zh": "CES 2027 下周开幕，年度最大科技展前瞻",
+        "summary_zh": "年度最大科技展 CES 2027 将于下周在拉斯维加斯开幕，行业主要厂商将集中亮相。The Verge 将现场报道最具看点的产品演示、新奇特设备以及令人困惑的失败之作，提前预览这些公司希望推向市场的技术。",
+        "title_en": "What to expect at CES 2027",
+        "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2027-01-01T13:00:00Z",
+        "summary_en": "CES 2027 kicks off next week in Las Vegas, bringing the industry's main players together. The Verge will be on site to catch the standout product demos, unusual gadgets and notable flops previewing the technology companies hope to ship.",
+        "published_cst": "01-01 21:00",
+        "importance": "featured",
+        "tags": [
+          "CES 2027",
+          "消费电子",
+          "展会"
+        ]
+      },
+      {
+        "id": "218057cd2064",
+        "category": "tech",
+        "title_zh": "新年版权到期，1931 年经典影片进入公有领域",
+        "summary_zh": "随着新年版权到期，1931 年的多部知名电影、书籍、歌曲与艺术作品，以及 1926 年的录音制品在美国进入公有领域，可自由使用和再创作。Bela Lugosi 主演的《吸血鬼》与 Boris Karloff 主演的《科学怪人》均在列。",
+        "title_en": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+        "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2027-01-01T14:00:00Z",
+        "summary_en": "Works from 1931, including notable films, books, songs and artworks, plus sound recordings from 1926, entered the US public domain on New Year's Day. Among them are Bela Lugosi's Dracula and Boris Karloff's Frankenstein, free to reuse and repurpose.",
+        "published_cst": "01-01 22:00",
+        "importance": "featured",
+        "tags": [
+          "公有领域",
+          "版权",
+          "文化"
+        ]
+      }
+    ],
+    "markets": [
+      {
+        "id": "8e5c763ac806",
+        "category": "markets",
+        "title_zh": "纽约 AI 安全法 RAISE Act 生效，六大 AI 实验室受约束",
+        "summary_zh": "纽约州 2025 年通过的 AI 安全法 RAISE Act 于 1 月 1 日正式生效，OpenAI、Anthropic、Google、Meta 等六家主要 AI 实验室将面临更严格的安全事故报告要求。该法标志着州层面首次对前沿 AI 企业施加实质性合规义务。",
+        "title_en": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-01T17:22:10Z",
+        "summary_en": "New York's RAISE Act, an AI safety law passed in 2025, took effect on Friday. Six major AI labs, including OpenAI, Anthropic, Google and Meta, will face stricter safety incident reporting requirements.",
+        "published_cst": "01-02 01:22",
+        "importance": "headline",
+        "tags": [
+          "AI 监管",
+          "纽约州",
+          "合规"
+        ]
+      },
+      {
+        "id": "7df384143365",
+        "category": "markets",
+        "title_zh": "比亚迪销量增速创六年最低，海外竞争与贸易壁垒施压",
+        "summary_zh": "比亚迪公布六年来最弱的销售增速。中国车企加速出海令国际市场竞争加剧，同时上升的贸易壁垒威胁到这一关键增长来源。",
+        "title_en": "China's BYD posts weakest sales growth in six years as competition intensifies",
+        "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-01T10:53:21Z",
+        "summary_en": "BYD posted its weakest sales growth in six years as competition intensifies. Chinese automakers' broader push abroad is heating up international markets, while rising trade barriers threaten a key source of growth.",
+        "published_cst": "01-01 18:53",
+        "importance": "headline",
+        "tags": [
+          "比亚迪",
+          "电动车",
+          "出海"
+        ]
+      },
+      {
+        "id": "e5f60722a77b",
+        "category": "markets",
+        "title_zh": "伊朗称已准备重返战争，特朗普被指考虑恢复打击",
+        "summary_zh": "伊朗周四表示已准备好重返公开战争状态。此前有报道称特朗普与高级安全官员会面，讨论下一步行动。此前 6 月达成的协议已破裂，美伊在制裁与海上封锁问题上持续对立。",
+        "title_en": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+        "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-31T12:29:06Z",
+        "summary_en": "Iran said on Thursday it is ready for a return to open warfare after President Donald Trump reportedly met top security officials to discuss next steps. An earlier deal has unraveled, leaving Washington and Tehran at odds over sanctions and a naval blockade.",
+        "published_cst": "12-31 20:29",
+        "importance": "featured",
+        "tags": [
+          "伊朗",
+          "地缘政治",
+          "原油"
+        ]
+      },
+      {
+        "id": "fc710583c111",
+        "category": "markets",
+        "title_zh": "美国医疗补助新工作要求 1 月 1 日生效，多州未准备好",
+        "summary_zh": "美国医疗补助（Medicaid）新的工作要求将于 1 月 1 日生效，但许多州在行政执行上面临挑战，可能使符合资格美国人的医保覆盖面临风险。",
+        "title_en": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+        "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2026-12-31T16:20:58Z",
+        "summary_en": "New Medicaid work requirements take effect Jan. 1, but many states are not ready. Administrative challenges could put eligible Americans' health coverage at risk.",
+        "published_cst": "01-01 00:20",
+        "importance": "featured",
+        "tags": [
+          "医保",
+          "财政政策",
+          "美国宏观"
+        ]
+      },
+      {
+        "id": "531990276497",
+        "category": "markets",
+        "title_zh": "黄金 2026 年表现惨淡，华尔街展望 2027 年走势",
+        "summary_zh": "黄金在 2026 年经历了糟糕的一年，华尔街预计若当前部分压力缓解，这种贵金属的价格可能在 2027 年下半年回升。",
+        "title_en": "Gold had a terrible year in 2026. What the Street expects in 2027",
+        "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-01T14:12:09Z",
+        "summary_en": "Gold had a terrible year in 2026. The precious metal could recover in the second half of next year if some of the current pressures abate, according to the Street's expectations.",
+        "published_cst": "01-01 22:12",
+        "importance": "featured",
+        "tags": [
+          "黄金",
+          "大宗商品",
+          "2027 展望"
+        ]
+      },
+      {
+        "id": "030f0c86f67f",
+        "category": "markets",
+        "title_zh": "数十年来最强厄尔尼诺或推高 2027 年航运与食品价格",
+        "summary_zh": "自 1950 年以来最强的厄尔尼诺现象预计将在 2027 年推高航运成本与食品价格，因恶劣天气扰动农作物生产，并使货运路线复杂化。",
+        "title_en": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+        "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-01T05:01:01Z",
+        "summary_en": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as severe weather disrupts crop production and complicates freight routes.",
+        "published_cst": "01-01 13:01",
+        "importance": "featured",
+        "tags": [
+          "厄尔尼诺",
+          "通胀",
+          "航运"
+        ]
+      }
+    ]
+  }
+}
