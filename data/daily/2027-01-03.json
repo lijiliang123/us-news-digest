@@ -1,0 +1,319 @@
+{
+  "date": "2027-01-03",
+  "generated_at": "2027-01-03T02:51:51+08:00",
+  "llm_provider": "anthropic",
+  "llm_model": "claude-3-5-haiku-latest",
+  "source_status": [
+    {
+      "source_id": "axios",
+      "source_name": "Axios",
+      "category": "politics_business",
+      "ok": true,
+      "fetched_count": 100,
+      "error": ""
+    },
+    {
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 20,
+      "error": ""
+    },
+    {
+      "source_id": "the_verge",
+      "source_name": "The Verge",
+      "category": "tech",
+      "ok": true,
+      "fetched_count": 10,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_markets",
+      "source_name": "CNBC Markets",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    },
+    {
+      "source_id": "cnbc_top",
+      "source_name": "CNBC Top News",
+      "category": "markets",
+      "ok": true,
+      "fetched_count": 30,
+      "error": ""
+    }
+  ],
+  "categories": {
+    "politics_business": [
+      {
+        "id": "ff98d4c61dc3",
+        "category": "politics_business",
+        "title_zh": "特朗普称伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
+        "summary_zh": "特朗普周六表示，伊朗最高领袖穆杰塔巴·哈梅内伊已在以色列对伊朗东北部的空袭中身亡，称这是“战争中最重大、最重要的时刻”，并称多名伊朗高级将领同时被击毙。其父、前任最高领袖阿里·哈梅内伊在战争初期美以空袭中死亡，伊朗领导层再度陷入争夺。特朗普重申不允许伊朗拥有核武器。",
+        "title_en": "Iran's supreme leader Mojtaba Khamenei is dead, Trump says",
+        "url": "https://www.axios.com/2027/01/02/iran-khamenei-dead-trump",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-02T17:48:27Z",
+        "summary_en": "President Trump said Saturday that Iran's supreme leader, Mojtaba Khamenei, was killed in an Israeli strike in northeastern Iran, calling it the biggest and most important moment of the war. He said senior Iranian generals also died. The death triggers another scramble for Iran's leadership after his father Ali Khamenei was killed at the war's outset.",
+        "published_cst": "01-03 01:48",
+        "importance": "headline",
+        "tags": [
+          "伊朗战争",
+          "伊朗政局",
+          "特朗普"
+        ]
+      },
+      {
+        "id": "07f1a4ebb00b",
+        "category": "politics_business",
+        "title_zh": "美以对伊朗发动大规模空袭，重启主要作战",
+        "summary_zh": "美国与以色列军方周五对伊朗多处目标发动打击，一名以色列官员称行动代号为“真实联盟”。伊朗国家媒体报道，德黑兰、库姆、伊斯法罕、卡拉季等城市均遭袭。此举发生在特朗普与国安团队会商后、民主党掌控的新一届国会开幕前不足 48 小时；美方官员称 B-1 战略轰炸机自美国本土秘密飞行 15 小时以上参战。",
+        "title_en": "U.S. and Israel launch major strikes against Iran",
+        "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-02T06:27:51Z",
+        "summary_en": "The U.S. and Israeli militaries struck multiple targets across Iran on Friday, resuming major combat after months of failed economic pressure and diplomacy. An Israeli official dubbed the operation 'True Alliance.' Iranian state media reported strikes in Tehran, Qom, Isfahan and Karaj, less than 48 hours before the new Democratic-controlled Congress convenes.",
+        "published_cst": "01-02 14:27",
+        "importance": "headline",
+        "tags": [
+          "伊朗战争",
+          "美以军事行动"
+        ]
+      },
+      {
+        "id": "892a104289af",
+        "category": "politics_business",
+        "title_zh": "民主党威胁就伊朗动武弹劾特朗普并关闭政府",
+        "summary_zh": "国会民主党人威胁就政府最新对伊朗动武弹劾特朗普，并推动政府停摆。特朗普在周六记者会上称，民主党的反对是伊朗“最好的武器”；国务卿鲁比奥指责民主党“在欺骗你们”。即将出任众议院情报委员会主席的希姆斯表示，特朗普未能通过国防授权法案，民主党掌控国会后将推动此事。",
+        "title_en": "Trump faces impeachment, government shutdown threats from Democrats over Iran",
+        "url": "https://www.axios.com/2027/01/02/trump-iran-democrats-congress-impeach-shutdown",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-02T17:02:40Z",
+        "summary_en": "Congressional Democrats are threatening to impeach President Trump and shut down the government over his administration's renewed strikes on Iran. Trump called Democratic opposition Iran's 'best weapon,' while Secretary of State Marco Rubio accused Democrats of lying. Incoming House Intelligence chair Jim Himes said Democrats will pass a defense authorization bill.",
+        "published_cst": "01-03 01:02",
+        "importance": "featured",
+        "tags": [
+          "国会民主党",
+          "弹劾",
+          "政府停摆"
+        ]
+      },
+      {
+        "id": "ee5cbb35626d",
+        "category": "politics_business",
+        "title_zh": "中东战事重启，美国汽油价格预计再度上涨",
+        "summary_zh": "伊朗战事重启给能源供应带来新的中断与威胁，美国汽油价格在连续数周回落后预计再度攀升。燃料市场情报机构 GasBuddy 的帕特里克·德哈恩表示，明日油价可能是未来数月的最低点，周一将开始上涨。伊朗革命卫队已对装载原油的码头发出新威胁，油气作业与运输已受扰乱。",
+        "title_en": "Gasoline prices likely to rise again as Middle East war reignites",
+        "url": "https://www.axios.com/2027/01/02/iran-war-strikes-gas-prices-energy-supplies",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-02T17:09:44Z",
+        "summary_en": "Renewed fighting with Iran is threatening energy supplies, with U.S. gasoline prices expected to climb after weeks of declines. GasBuddy's Patrick De Haan said tomorrow's prices may be the lowest for months. The IRGC issued new threats against terminals that load oil onto tankers, and oil and gas operations and shipments have already been disrupted.",
+        "published_cst": "01-03 01:09",
+        "importance": "featured",
+        "tags": [
+          "油价",
+          "能源供应"
+        ]
+      },
+      {
+        "id": "7b25275605c0",
+        "category": "politics_business",
+        "title_zh": "IAEA：美以打击伊朗多处核设施，未见辐射升高",
+        "summary_zh": "国际原子能机构周六上午表示，美国和以色列的打击命中多处伊朗核设施，目前没有辐射扩散的证据。伊朗方面通报福尔道和伊斯法罕设施遭袭，并称场外辐射水平未上升；以色列国防军另确认对纳坦兹浓缩设施进行“大规模打击”。摧毁伊朗核能力仍是特朗普的首要目标。",
+        "title_en": "Iran nuclear sites hit, but no radiation spikes, IAEA says",
+        "url": "https://www.axios.com/2027/01/02/iran-nuclear-us-israel",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-02T12:11:24Z",
+        "summary_en": "The IAEA said U.S. and Israeli strikes hit multiple Iranian nuclear sites on Saturday, with no evidence of any radiation spread. Iran reported strikes on Fordow and Isfahan and said off-site radiation levels had not risen. Israel's military separately confirmed an 'extensive strike' on the Natanz enrichment facility.",
+        "published_cst": "01-02 20:11",
+        "importance": "featured",
+        "tags": [
+          "伊朗核设施",
+          "IAEA",
+          "核不扩散"
+        ]
+      },
+      {
+        "id": "312f5a9b865e",
+        "category": "politics_business",
+        "title_zh": "众议院民主党公布复会首批 25 项优先法案",
+        "summary_zh": "众议院民主党周五公布第 120 届国会开幕后将获优先审议的 25 项法案与决议，议题涵盖伊朗、人工智能与胰岛素价格等。部分法案具两党支持，另一些将在医保与外交政策上与特朗普政府形成早期对峙。该清单纳入规则方案，将在选出杰弗里斯为议长后绕过程序性表决直送院会。",
+        "title_en": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
+        "url": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
+        "source_id": "axios",
+        "source_name": "Axios",
+        "published_at": "2027-01-02T03:48:37Z",
+        "summary_en": "House Democrats unveiled 25 bills and resolutions that will get priority status when the 120th Congress convenes Sunday, covering Iran, AI and insulin prices. Some have drawn Republican support, while others set up early showdowns with the Trump administration. The list is part of a rules package fast-tracking the measures after Hakeem Jeffries is elected speaker.",
+        "published_cst": "01-02 11:48",
+        "importance": "featured",
+        "tags": [
+          "众议院",
+          "立法议程"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "866a936d2cbc",
+        "category": "tech",
+        "title_zh": "Plaud 承认数据泄露：黑客或已获取用户私密录音",
+        "summary_zh": "AI 语音记录设备厂商 Plaud 宣布发生数据泄露，并确认黑客实际访问了用户数据。这意味着部分用户被录下的对话、转写文本乃至 AI 生成的摘要可能已被他人获取。Plaud 是独立式 AI 录音硬件领域最受欢迎的品牌之一，此次事件凸显随身录音与 AI 转写类产品在隐私合规上的风险敞口。",
+        "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "source_id": "the_verge",
+        "source_name": "The Verge",
+        "published_at": "2027-01-01T21:08:31Z",
+        "summary_en": "Plaud, one of the most popular standalone AI voice recorder brands, has disclosed a data breach in which a hacker actually accessed user data. Recordings, transcriptions and AI-generated summaries of conversations people had may now be in a hacker's hands.",
+        "published_cst": "01-02 05:08",
+        "importance": "headline",
+        "tags": [
+          "数据泄露",
+          "隐私安全",
+          "AI 硬件"
+        ]
+      },
+      {
+        "id": "583f7059cb3c",
+        "category": "tech",
+        "title_zh": "TechCrunch 评述：Anthropic 与隐私议题的糟糕一周",
+        "summary_zh": "TechCrunch 发布评论文章，称这是 Anthropic 与隐私议题「糟糕的一周」，导语仅以一句「Oops.」作评。原文标题与导语未展开具体事件细节与涉及方，但将其与隐私问题并列，指向围绕 Anthropic 的隐私相关争议。具体数据、涉事主体与官方回应在给定信息中均未披露。",
+        "title_en": "A bad week for Anthropic and privacy",
+        "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "published_at": "2027-01-02T18:12:30Z",
+        "summary_en": "TechCrunch published commentary describing it as a bad week for Anthropic and for privacy, with the piece opening simply with the word 'Oops.' The supplied headline and lede give no further specifics on the incident, the parties involved, or any Anthropic response.",
+        "published_cst": "01-03 02:12",
+        "importance": "featured",
+        "tags": [
+          "Anthropic",
+          "隐私",
+          "行业评论"
+        ]
+      }
+    ],
+    "markets": [
+      {
+        "id": "441f9c2bad14",
+        "category": "markets",
+        "title_zh": "特朗普称伊朗战事将持续至“全面胜利”",
+        "summary_zh": "特朗普在佛罗里达海湖庄园举行的记者会上表示，美国对伊朗的军事行动将继续，直到所有军事目标完成，并称将持续到达成“全面胜利”。伊朗国家媒体此前报道德黑兰等多地发生爆炸，美伊紧张局势升级，英国已撤出驻伊朗使馆人员。",
+        "title_en": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+        "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-02T16:47:40Z",
+        "summary_en": "President Trump said at a press conference at his Mar-a-Lago home in Florida that the U.S. campaign against Iran will continue until all military objectives are completed and until “total victory.” The remarks came as Iranian state media reported explosions in Tehran and other cities amid escalating U.S.-Iran tensions.",
+        "published_cst": "01-03 00:47",
+        "importance": "headline",
+        "tags": [
+          "地缘政治",
+          "伊朗",
+          "宏观风险"
+        ]
+      },
+      {
+        "id": "d4f1d8ef1e69",
+        "category": "markets",
+        "title_zh": "伯克希尔 2026 年跑赢标普 500，领先幅度四年最大",
+        "summary_zh": "在 Greg Abel 出任 CEO 的首个年度，伯克希尔哈撒韦 A 类股 2026 年含股息表现跑赢标普 500 指数 9.1 个百分点，创四年来最大领先幅度。这是巴菲特交棒后公司的首个完整年度成绩单，其相对大盘的超额收益受到市场关注。",
+        "title_en": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+        "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-02T16:18:39Z",
+        "summary_en": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 by 9.1 percentage points in 2026, including dividends -- the biggest margin in four years. It marks the first full-year scorecard since Warren Buffett handed over the chief executive role.",
+        "published_cst": "01-03 00:18",
+        "importance": "headline",
+        "tags": [
+          "伯克希尔",
+          "美股",
+          "财报"
+        ]
+      },
+      {
+        "id": "ff55a8ee2bc7",
+        "category": "markets",
+        "title_zh": "特斯拉四季度交付 51.1 万辆，2026 全年 184 万辆",
+        "summary_zh": "特斯拉公布 2026 年第四季度交付量 51.1 万辆，全年交付 184 万辆。该股正经历自 2022 年以来的首次年度下跌，电动车竞争持续加剧，尤其在中国市场。交付数据是投资者评估其需求与盈利前景的关键指标。",
+        "title_en": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+        "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-02T14:44:45Z",
+        "summary_en": "Tesla reported fourth-quarter deliveries of 511,000 vehicles and 1.84 million for all of 2026. The stock is coming off its first annual decline since 2022 as EV competition intensifies, particularly in China.",
+        "published_cst": "01-02 22:44",
+        "importance": "featured",
+        "tags": [
+          "特斯拉",
+          "交付量",
+          "电动车"
+        ]
+      },
+      {
+        "id": "d2d52eaafa82",
+        "category": "markets",
+        "title_zh": "圣诞行情熄火：美股年末走软，AI 担忧升温",
+        "summary_zh": "美股在年末走弱，传统的“圣诞老人行情”未能兑现，市场对人工智能的担忧升温。CNBC 投资俱乐部撰文称，正买入两只 AI 领域的行业龙头并长期持有，押注的是行业领导者而非短期波动。",
+        "title_en": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
+        "url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-02T17:28:55Z",
+        "summary_en": "Stocks stumbled into year-end, with Wall Street's traditional Santa Claus rally fizzling and concerns about AI mounting. CNBC's Investing Club said it is buying two AI industry leaders for the long haul.",
+        "published_cst": "01-03 01:28",
+        "importance": "featured",
+        "tags": [
+          "美股大盘",
+          "AI",
+          "年末行情"
+        ]
+      },
+      {
+        "id": "108638f49d5e",
+        "category": "markets",
+        "title_zh": "美以恢复打击伊朗，中东多地航班受阻",
+        "summary_zh": "美国和以色列恢复对伊朗的军事打击后，中东航班出现中断。阿联酋航空暂时暂停迪拜出发航班的办理登机手续，多架飞往阿联酋的航班改降阿曼马斯喀特。区域航空与物流受到冲突外溢影响。",
+        "title_en": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+        "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-02T15:22:08Z",
+        "summary_en": "Flights across the Middle East were disrupted after the U.S. and Israel resumed strikes on Iran. Emirates temporarily suspended check-in for flights departing Dubai, and several UAE-bound flights landed in neighboring Muscat, Oman.",
+        "published_cst": "01-02 23:22",
+        "importance": "featured",
+        "tags": [
+          "航空",
+          "中东",
+          "冲突外溢"
+        ]
+      },
+      {
+        "id": "d2eda87f3442",
+        "category": "markets",
+        "title_zh": "美情报：古巴、尼加拉瓜依赖中国无人机系统",
+        "summary_zh": "美国情报部门称，古巴与尼加拉瓜的无人机系统依赖中国供应。此前特朗普本周下令对古巴采取打击行动，指其推进“进攻性无人机与导弹计划”，民主党人则质疑古巴实际构成的威胁程度。",
+        "title_en": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+        "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+        "source_id": "cnbc_top",
+        "source_name": "CNBC Top News",
+        "published_at": "2027-01-01T17:29:19Z",
+        "summary_en": "U.S. intelligence says Cuba and Nicaragua are relying on China for drone systems. The finding follows Trump's order this week for strikes against what he called Havana's “offensive drone and missile program,” while Democrats have questioned the threat Cuba actually poses.",
+        "published_cst": "01-02 01:29",
+        "importance": "featured",
+        "tags": [
+          "中美",
+          "拉美",
+          "国防"
+        ]
+      }
+    ]
+  }
+}
